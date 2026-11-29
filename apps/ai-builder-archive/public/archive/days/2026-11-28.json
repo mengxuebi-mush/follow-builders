@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-29T21:14:58.908Z",
+  "feedGeneratedAt": "2026-11-29T06:28:12.954Z",
+  "snippets": [
+    {
+      "id": "2026-11-28-x-87d0cc8b4370",
+      "date": "2026-11-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on models and costs",
+      "takeaway": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design...",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of \"normal\" app work.",
+      "url": "https://x.com/swyx/status/2126892227586863557",
+      "publishedAt": "2026-11-29T04:13:17.000Z",
+      "tags": [
+        "models",
+        "costs",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Swyx",
+        "Claude"
+      ],
+      "createdAt": "2026-11-29T21:14:58.908Z"
+    },
+    {
+      "id": "2026-11-28-x-edfc5e757d57",
+      "date": "2026-11-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on models and product",
+      "takeaway": "What is the new business model for software? Especially something that a solopreneur / bootstrapper can build.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. What is the new business model for software? Especially something that a solopreneur / bootstrapper can build. Selling a subscription behind some website or app with a login and a database doesn't work anymore (at least for people who are familiar with AI harnesses). I think there's a new business model where you give out the software for free and then maybe sell some sort of hosted solution of services on top?",
+      "url": "https://x.com/petergyang/status/2126744236087468258",
+      "publishedAt": "2026-11-28T18:25:13.000Z",
+      "tags": [
+        "models",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Peter Yang",
+        "Claude"
+      ],
+      "createdAt": "2026-11-29T21:14:58.908Z"
+    },
+    {
+      "id": "2026-11-28-x-f3e988b25141",
+      "date": "2026-11-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nan Yu",
+      "title": "Nan Yu on tools",
+      "takeaway": "A trillion dollars of capital investment for this Every couple of months I unhide the \"for you\" tab on this site, get a minor brain hemorrhage, and go back to chronological...",
+      "summary": "Nan Yu (thenanyu on X) shared 3 recent updates. A trillion dollars of capital investment for this Every couple of months I unhide the \"for you\" tab on this site, get a minor brain hemorrhage, and go back to chronological following-only. It was good once during @nikitabier's reign but sadly that time has ended Re-endorement of @ControlPanelFT",
+      "url": "https://x.com/thenanyu/status/2126814733441589457",
+      "publishedAt": "2026-11-28T23:05:21.000Z",
+      "tags": [
+        "coding",
+        "tools"
+      ],
+      "entities": [
+        "Nan Yu"
+      ],
+      "createdAt": "2026-11-29T21:14:58.908Z"
+    },
+    {
+      "id": "2026-11-28-x-4d80fa39abe2",
+      "date": "2026-11-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thariq",
+      "title": "Thariq on agents and coding",
+      "takeaway": "The margin of error we give AIs is 100x less than that of a human. A single waymo crash will be in the news.",
+      "summary": "Thariq (trq212 on X) shared 3 recent updates. The margin of error we give AIs is 100x less than that of a human. A single waymo crash will be in the news. A coding agent has to ask for your decision 5x loudly, despite you ignoring it and not reading the code over and over again. This is a key part of the intelligence explosion.",
+      "url": "https://x.com/trq212/status/2126714525894533192",
+      "publishedAt": "2026-11-28T16:27:10.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models"
+      ],
+      "entities": [
+        "Thariq"
+      ],
+      "createdAt": "2026-11-29T21:14:58.908Z"
+    },
+    {
+      "id": "2026-11-28-x-175a3b2de933",
+      "date": "2026-11-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on models and product",
+      "takeaway": "I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad. Hal9000 bad.",
+      "summary": "Amjad Masad (amasad on X) shared 2 recent updates. I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad. Hal9000 bad. I hope this is some weird artifact of safety training and not some intentional design decision. Update from Edwin at Anthropic:",
+      "url": "https://x.com/amasad/status/2126732153560170710",
+      "publishedAt": "2026-11-28T17:37:12.000Z",
+      "tags": [
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Amjad Masad",
+        "Anthropic",
+        "Claude"
+      ],
+      "createdAt": "2026-11-29T21:14:58.908Z"
+    },
+    {
+      "id": "2026-11-28-x-5377c0cfffc9",
+      "date": "2026-11-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on models and costs",
+      "takeaway": "There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of...",
+      "summary": "Aaron Levie (levie on X) shared 1 recent update. There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating at a crazy pace.",
+      "url": "https://x.com/levie/status/2126799282208710821",
+      "publishedAt": "2026-11-28T22:03:57.000Z",
+      "tags": [
+        "models",
+        "costs",
+        "research"
+      ],
+      "entities": [
+        "Aaron Levie"
+      ],
+      "createdAt": "2026-11-29T21:14:58.908Z"
+    },
+    {
+      "id": "2026-11-28-x-4dbc2401d619",
+      "date": "2026-11-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on ai",
+      "takeaway": "YC is already this ✌️",
+      "summary": "Garry Tan (garrytan on X) shared 1 recent update. YC is already this ✌️",
+      "url": "https://x.com/garrytan/status/2126917621669101575",
+      "publishedAt": "2026-11-29T05:54:11.000Z",
+      "tags": [
+        "product"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2026-11-29T21:14:58.908Z"
+    },
+    {
+      "id": "2026-11-28-x-45c80edbbb87",
+      "date": "2026-11-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on ai",
+      "takeaway": "Best hope for France’s next president. Not perfect but no-nonsense and liberal in the right ways. Let’s go.",
+      "summary": "Matt Turck (mattturck on X) shared 1 recent update. Best hope for France’s next president. Not perfect but no-nonsense and liberal in the right ways. Let’s go.",
+      "url": "https://x.com/mattturck/status/2126711130697703808",
+      "publishedAt": "2026-11-28T16:13:40.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Matt Turck"
+      ],
+      "createdAt": "2026-11-29T21:14:58.908Z"
+    },
+    {
+      "id": "2026-11-28-x-61ccba78dc4a",
+      "date": "2026-11-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on models",
+      "takeaway": "Read through the SALP letter last night and worked with Claude to paint the most salient points into a deck 🎨 Hope you got out today ✌️",
+      "summary": "Nikunj Kothari (nikunj on X) shared 2 recent updates. Read through the SALP letter last night and worked with Claude to paint the most salient points into a deck 🎨 Hope you got out today ✌️",
+      "url": "https://x.com/nikunj/status/2126703532082639356",
+      "publishedAt": "2026-11-28T15:43:28.000Z",
+      "tags": [
+        "models"
+      ],
+      "entities": [
+        "Nikunj Kothari",
+        "Claude"
+      ],
+      "createdAt": "2026-11-29T21:14:58.908Z"
+    },
+    {
+      "id": "2026-11-28-x-ff9ab79d6ea5",
+      "date": "2026-11-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on ai",
+      "takeaway": "agree",
+      "summary": "Dan Shipper (danshipper on X) shared 1 recent update. agree",
+      "url": "https://x.com/danshipper/status/2126858909289947276",
+      "publishedAt": "2026-11-29T02:00:53.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Dan Shipper"
+      ],
+      "createdAt": "2026-11-29T21:14:58.908Z"
+    },
+    {
+      "id": "2026-11-28-podcast-48b2063c04e7",
+      "date": "2026-11-28",
+      "sourceType": "podcast",
+      "sourceName": "Latent Space",
+      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+      "takeaway": "Enterprise AI is moving from chat rollout toward agentic workflows, with token budgets, rollout speed, and workflow integration becoming the practical bottlenecks.",
+      "summary": "We explicitly don't want our agent to be markedly better than just using Clay and CloudCode. Um, but they hadn't really moved into mid-market or enterprise sales yet, and I think that was something that we, we really knew how to do, uh, at, at Avenue, was, hey, build systems that could go into DoorDash and, and AngelList and Valin, and all these kind of more scaled outcome companies. And you can imagine that, I don't know, every company's LinkedIn is maybe, like, 1,000 tokens.",
+      "url": "https://www.youtube.com/watch?v=qjPcaZf_plo",
+      "publishedAt": "2026-11-26T22:44:44.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Latent Space",
+        "OpenAI",
+        "Claude",
+        "Codex",
+        "Cursor",
+        "Vercel",
+        "Google",
+        "Box"
+      ],
+      "createdAt": "2026-11-29T21:14:58.908Z"
+    }
+  ]
+}
