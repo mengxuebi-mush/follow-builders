@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-28",
-  "generatedAt": "2026-11-29T21:14:58.908Z",
+  "generatedAt": "2026-11-29T22:07:00.550Z",
   "feedGeneratedAt": "2026-11-29T06:28:12.954Z",
   "snippets": [
     {
@@ -25,7 +25,7 @@
         "Swyx",
         "Claude"
       ],
-      "createdAt": "2026-11-29T21:14:58.908Z"
+      "createdAt": "2026-11-29T22:07:00.550Z"
     },
     {
       "id": "2026-11-28-x-edfc5e757d57",
@@ -47,7 +47,7 @@
         "Peter Yang",
         "Claude"
       ],
-      "createdAt": "2026-11-29T21:14:58.908Z"
+      "createdAt": "2026-11-29T22:07:00.550Z"
     },
     {
       "id": "2026-11-28-x-f3e988b25141",
@@ -67,7 +67,7 @@
       "entities": [
         "Nan Yu"
       ],
-      "createdAt": "2026-11-29T21:14:58.908Z"
+      "createdAt": "2026-11-29T22:07:00.550Z"
     },
     {
       "id": "2026-11-28-x-4d80fa39abe2",
@@ -89,7 +89,7 @@
       "entities": [
         "Thariq"
       ],
-      "createdAt": "2026-11-29T21:14:58.908Z"
+      "createdAt": "2026-11-29T22:07:00.550Z"
     },
     {
       "id": "2026-11-28-x-175a3b2de933",
@@ -111,7 +111,7 @@
         "Anthropic",
         "Claude"
       ],
-      "createdAt": "2026-11-29T21:14:58.908Z"
+      "createdAt": "2026-11-29T22:07:00.550Z"
     },
     {
       "id": "2026-11-28-x-5377c0cfffc9",
@@ -132,7 +132,7 @@
       "entities": [
         "Aaron Levie"
       ],
-      "createdAt": "2026-11-29T21:14:58.908Z"
+      "createdAt": "2026-11-29T22:07:00.550Z"
     },
     {
       "id": "2026-11-28-x-4dbc2401d619",
@@ -151,7 +151,7 @@
       "entities": [
         "Garry Tan"
       ],
-      "createdAt": "2026-11-29T21:14:58.908Z"
+      "createdAt": "2026-11-29T22:07:00.550Z"
     },
     {
       "id": "2026-11-28-x-45c80edbbb87",
@@ -170,7 +170,7 @@
       "entities": [
         "Matt Turck"
       ],
-      "createdAt": "2026-11-29T21:14:58.908Z"
+      "createdAt": "2026-11-29T22:07:00.550Z"
     },
     {
       "id": "2026-11-28-x-61ccba78dc4a",
@@ -190,7 +190,7 @@
         "Nikunj Kothari",
         "Claude"
       ],
-      "createdAt": "2026-11-29T21:14:58.908Z"
+      "createdAt": "2026-11-29T22:07:00.550Z"
     },
     {
       "id": "2026-11-28-x-ff9ab79d6ea5",
@@ -209,7 +209,7 @@
       "entities": [
         "Dan Shipper"
       ],
-      "createdAt": "2026-11-29T21:14:58.908Z"
+      "createdAt": "2026-11-29T22:07:00.550Z"
     },
     {
       "id": "2026-11-28-podcast-48b2063c04e7",
@@ -238,7 +238,7 @@
         "Google",
         "Box"
       ],
-      "createdAt": "2026-11-29T21:14:58.908Z"
+      "createdAt": "2026-11-29T22:07:00.550Z"
     }
   ]
 }
