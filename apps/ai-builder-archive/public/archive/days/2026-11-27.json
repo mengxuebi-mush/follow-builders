@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-27",
-  "generatedAt": "2026-11-28T22:44:19.719Z",
+  "generatedAt": "2026-11-29T00:29:17.969Z",
   "feedGeneratedAt": "2026-11-28T06:27:35.385Z",
   "snippets": [
     {
@@ -21,7 +21,7 @@
       "entities": [
         "Swyx"
       ],
-      "createdAt": "2026-11-28T22:44:19.719Z"
+      "createdAt": "2026-11-29T00:29:17.969Z"
     },
     {
       "id": "2026-11-27-x-8bb8c6b9d32b",
@@ -44,7 +44,7 @@
         "Peter Yang",
         "Claude"
       ],
-      "createdAt": "2026-11-28T22:44:19.719Z"
+      "createdAt": "2026-11-29T00:29:17.969Z"
     },
     {
       "id": "2026-11-27-x-74bb9b8a093f",
@@ -63,7 +63,7 @@
       "entities": [
         "Nan Yu"
       ],
-      "createdAt": "2026-11-28T22:44:19.719Z"
+      "createdAt": "2026-11-29T00:29:17.969Z"
     },
     {
       "id": "2026-11-27-x-0dc16d588fd6",
@@ -86,7 +86,7 @@
         "Claude",
         "Codex"
       ],
-      "createdAt": "2026-11-28T22:44:19.719Z"
+      "createdAt": "2026-11-29T00:29:17.969Z"
     },
     {
       "id": "2026-11-27-x-742790dc9ffa",
@@ -105,7 +105,7 @@
       "entities": [
         "Guillermo Rauch"
       ],
-      "createdAt": "2026-11-28T22:44:19.719Z"
+      "createdAt": "2026-11-29T00:29:17.969Z"
     },
     {
       "id": "2026-11-27-x-28fc5d7df67e",
@@ -127,7 +127,7 @@
       "entities": [
         "Aaron Levie"
       ],
-      "createdAt": "2026-11-28T22:44:19.719Z"
+      "createdAt": "2026-11-29T00:29:17.969Z"
     },
     {
       "id": "2026-11-27-x-033988910bcd",
@@ -150,7 +150,7 @@
       "entities": [
         "Ryo Lu"
       ],
-      "createdAt": "2026-11-28T22:44:19.719Z"
+      "createdAt": "2026-11-29T00:29:17.969Z"
     },
     {
       "id": "2026-11-27-x-5017a8cbce1c",
@@ -169,7 +169,7 @@
       "entities": [
         "Matt Turck"
       ],
-      "createdAt": "2026-11-28T22:44:19.719Z"
+      "createdAt": "2026-11-29T00:29:17.969Z"
     },
     {
       "id": "2026-11-27-x-38eaad785f4d",
@@ -189,7 +189,7 @@
       "entities": [
         "Nikunj Kothari"
       ],
-      "createdAt": "2026-11-28T22:44:19.719Z"
+      "createdAt": "2026-11-29T00:29:17.969Z"
     },
     {
       "id": "2026-11-27-x-b78a7ca5328c",
@@ -208,7 +208,7 @@
       "entities": [
         "Dan Shipper"
       ],
-      "createdAt": "2026-11-28T22:44:19.719Z"
+      "createdAt": "2026-11-29T00:29:17.969Z"
     },
     {
       "id": "2026-11-27-podcast-1caac1653ecb",
@@ -232,7 +232,7 @@
         "OpenAI",
         "Anthropic"
       ],
-      "createdAt": "2026-11-28T22:44:19.719Z"
+      "createdAt": "2026-11-29T00:29:17.969Z"
     }
   ]
 }
