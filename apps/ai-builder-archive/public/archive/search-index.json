@@ -1,7 +1,258 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T01:15:32.570Z",
+  "generatedAt": "2026-12-01T03:45:31.139Z",
   "snippets": [
+    {
+      "id": "2026-11-29-x-da195e890150",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on ai",
+      "takeaway": "tweeting this chart on thanksgiving week is wild. wild ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to do the...",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. tweeting this chart on thanksgiving week is wild. wild ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to do the math. “past predicts future” charts are childish, ignorant and you can do/deserve better talk to a finance guy for 2 seconds",
+      "url": "https://x.com/swyx/status/2127227032551792874",
+      "publishedAt": "2026-11-30T02:23:41.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Swyx"
+      ],
+      "createdAt": "2026-12-01T03:45:31.139Z"
+    },
+    {
+      "id": "2026-11-29-x-0144fcb839f7",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on agents",
+      "takeaway": "Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot more popular if they weren't called Trump accounts I think the type of...",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot more popular if they weren't called Trump accounts I think the type of newsletter posts I want to read (vs get my agent to read) are really personal and vulnerable essays that create some emotional response in me.",
+      "url": "https://x.com/petergyang/status/2127103998767579172",
+      "publishedAt": "2026-11-29T18:14:47.000Z",
+      "tags": [
+        "agents"
+      ],
+      "entities": [
+        "Peter Yang"
+      ],
+      "createdAt": "2026-12-01T03:45:31.139Z"
+    },
+    {
+      "id": "2026-11-29-x-2a7a46e5be92",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nan Yu",
+      "title": "Nan Yu on ai",
+      "takeaway": "Is the google banhammer problem mitigated by creating a dedicated Gmail act?",
+      "summary": "Nan Yu (thenanyu on X) shared 1 recent update. Is the google banhammer problem mitigated by creating a dedicated Gmail act?",
+      "url": "https://x.com/thenanyu/status/2127097685966819830",
+      "publishedAt": "2026-11-29T17:49:42.000Z",
+      "tags": [
+        "coding"
+      ],
+      "entities": [
+        "Nan Yu",
+        "Google"
+      ],
+      "createdAt": "2026-12-01T03:45:31.139Z"
+    },
+    {
+      "id": "2026-11-29-x-85c62f446207",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thariq",
+      "title": "Thariq on coding",
+      "takeaway": "videos like this but for explaining a legacy codebase",
+      "summary": "Thariq (trq212 on X) shared 1 recent update. videos like this but for explaining a legacy codebase",
+      "url": "https://x.com/trq212/status/2127117052590891357",
+      "publishedAt": "2026-11-29T19:06:39.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thariq"
+      ],
+      "createdAt": "2026-12-01T03:45:31.139Z"
+    },
+    {
+      "id": "2026-11-29-x-e880143cb085",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on models and tools",
+      "takeaway": "The Paradox of AI-Accelerated Science My current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge.",
+      "summary": "Amjad Masad (amasad on X) shared 2 recent updates. The Paradox of AI-Accelerated Science My current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge. They can combine ideas across seemingly unrelated fields to arrive at solutions that would be exceedingly hard for humans to discover (especially given how siloed academia is today).",
+      "url": "https://x.com/amasad/status/2127126504438214988",
+      "publishedAt": "2026-11-29T19:44:13.000Z",
+      "tags": [
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Amjad Masad"
+      ],
+      "createdAt": "2026-12-01T03:45:31.139Z"
+    },
+    {
+      "id": "2026-11-29-x-28779f12981e",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on agents and coding",
+      "takeaway": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence.",
+      "summary": "Guillermo Rauch (rauchg on X) shared 2 recent updates. Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence. Not that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical computer” on their shoulders.",
+      "url": "https://x.com/rauchg/status/2127185069630713936",
+      "publishedAt": "2026-11-29T23:36:56.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "costs",
+        "tools"
+      ],
+      "entities": [
+        "Guillermo Rauch"
+      ],
+      "createdAt": "2026-12-01T03:45:31.139Z"
+    },
+    {
+      "id": "2026-11-29-x-e3baf331364d",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on agents and coding",
+      "takeaway": "This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general...",
+      "summary": "Aaron Levie (levie on X) shared 1 recent update. This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general purpose way. Integrations, upgrades, evals, context rot, human in the loop decisions, and so on all become challenges that need to be thoughtfully figured out almost every time for each use-case you have with AI.",
+      "url": "https://x.com/levie/status/2127123010494865813",
+      "publishedAt": "2026-11-29T19:30:20.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "models",
+        "research",
+        "tools"
+      ],
+      "entities": [
+        "Aaron Levie"
+      ],
+      "createdAt": "2026-12-01T03:45:31.139Z"
+    },
+    {
+      "id": "2026-11-29-x-8786e6488590",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on agents and enterprise",
+      "takeaway": "Switched my agent swarm to Neon but hitting rate limits even on our enterprise key *sigh* You can just find planets now The era of the gentleman scientist is here Hats off to the...",
+      "summary": "Garry Tan (garrytan on X) shared 3 recent updates. Switched my agent swarm to Neon but hitting rate limits even on our enterprise key *sigh* You can just find planets now The era of the gentleman scientist is here Hats off to the Gemini model training team to be sure Neon is special",
+      "url": "https://x.com/garrytan/status/2127257333114036375",
+      "publishedAt": "2026-11-30T04:24:05.000Z",
+      "tags": [
+        "agents",
+        "enterprise",
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2026-12-01T03:45:31.139Z"
+    },
+    {
+      "id": "2026-11-29-x-32b274782740",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on enterprise",
+      "takeaway": "Curious: how many people want to make talking videos but have procrastinated forever because - you’re self-conscious about how you look on camera - you’re worried about not having...",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 1 recent update. Curious: how many people want to make talking videos but have procrastinated forever because - you’re self-conscious about how you look on camera - you’re worried about not having a great environment/lighting to film in - you think it requires professional equipment that you don’t have",
+      "url": "https://x.com/zarazhangrui/status/2127090614806393265",
+      "publishedAt": "2026-11-29T17:21:36.000Z",
+      "tags": [
+        "enterprise"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-01T03:45:31.139Z"
+    },
+    {
+      "id": "2026-11-29-x-34aad3150622",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on agents and enterprise",
+      "takeaway": "Excited to have @jeff_weinstein, product extraordinaire at @stripe this Wednesday, Dec 2nd at noon for our next event! For this session, we'll be chatting about all money..",
+      "summary": "Nikunj Kothari (nikunj on X) shared 2 recent updates. Excited to have @jeff_weinstein, product extraordinaire at @stripe this Wednesday, Dec 2nd at noon for our next event! For this session, we'll be chatting about all money.. agent payments, commerce, company formation, taxes and more.",
+      "url": "https://x.com/nikunj/status/2127051541094002935",
+      "publishedAt": "2026-11-29T14:46:20.000Z",
+      "tags": [
+        "agents",
+        "enterprise",
+        "product"
+      ],
+      "entities": [
+        "Nikunj Kothari"
+      ],
+      "createdAt": "2026-12-01T03:45:31.139Z"
+    },
+    {
+      "id": "2026-11-29-x-bb863b5f55f9",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aditya Agarwal",
+      "title": "Aditya Agarwal on tools",
+      "takeaway": "The universe does not owe us anything. This root thought that the universe should be governed by simple laws/interactions is just human cope.",
+      "summary": "Aditya Agarwal (adityaag on X) shared 1 recent update. The universe does not owe us anything. This root thought that the universe should be governed by simple laws/interactions is just human cope. I think the real beauty is in our ability to construct machines/tools/abstractions to actually understand something of such complexity",
+      "url": "https://x.com/adityaag/status/2127254094570029210",
+      "publishedAt": "2026-11-30T04:11:13.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Aditya Agarwal"
+      ],
+      "createdAt": "2026-12-01T03:45:31.139Z"
+    },
+    {
+      "id": "2026-11-29-podcast-3b007f02f406",
+      "date": "2026-11-29",
+      "sourceType": "podcast",
+      "sourceName": "No Priors",
+      "title": "Superintelligence Needs the Physical World with CEO and Co-Founder of Arda Bob McGrew",
+      "takeaway": "Enterprise AI is moving from chat rollout toward agentic workflows, with token budgets, rollout speed, and workflow integration becoming the practical bottlenecks.",
+      "summary": "We've seen a huge amount of improvement from ChatGPT, from agents. You know, we wanted to build the enterprise platform for the intelligence community, which ultimately became, you know, the enterprise platform for all enterprises. You know, the way I like to think about it is, you know, back in 2005, I spent a lot of time in secure spaces in Northern Virginia, working with people with secret workflows that couldn't leave the building, and had to figure out how to build a product for them, right?",
+      "url": "https://www.youtube.com/watch?v=_wLzJINt9iQ",
+      "publishedAt": "2026-11-19T11:44:00.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "No Priors",
+        "OpenAI",
+        "Anthropic",
+        "Cursor",
+        "Google",
+        "Box"
+      ],
+      "createdAt": "2026-12-01T03:45:31.139Z"
+    },
     {
       "id": "2026-11-28-x-87d0cc8b4370",
       "date": "2026-11-28",
