@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T08:54:59.861Z",
+  "feedGeneratedAt": "2026-12-01T06:40:55.876Z",
+  "snippets": [
+    {
+      "id": "2026-11-30-x-3a0976bf417f",
+      "date": "2026-11-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on models and research",
+      "takeaway": "4 years of chatgpt. i remember exactly where i was and what i was wearing. “low key research preview” my ass",
+      "summary": "Swyx (swyx on X) shared 1 recent update. 4 years of chatgpt. i remember exactly where i was and what i was wearing. “low key research preview” my ass",
+      "url": "https://x.com/swyx/status/2127626224759714115",
+      "publishedAt": "2026-12-01T04:49:56.000Z",
+      "tags": [
+        "models",
+        "research"
+      ],
+      "entities": [
+        "Swyx"
+      ],
+      "createdAt": "2026-12-01T08:54:59.861Z"
+    },
+    {
+      "id": "2026-11-30-x-30078578491e",
+      "date": "2026-11-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on coding and enterprise",
+      "takeaway": "Should we rebrand Codex to Cursor Global reset tomorrow around 4pm PST. We're so back 2027 will be the year of codex cloud.",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 3 recent updates. Should we rebrand Codex to Cursor Global reset tomorrow around 4pm PST. We're so back 2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
+      "url": "https://x.com/thsottiaux/status/2127632122823549130",
+      "publishedAt": "2026-12-01T05:13:22.000Z",
+      "tags": [
+        "coding",
+        "enterprise",
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Thibault Sottiaux",
+        "Codex",
+        "Cursor"
+      ],
+      "createdAt": "2026-12-01T08:54:59.861Z"
+    },
+    {
+      "id": "2026-11-30-x-87ac96acb999",
+      "date": "2026-11-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on agents and coding",
+      "takeaway": "Most of the takes I see on how to adjust for newsletters \"dying\" are \"just write better content people want to read.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. Most of the takes I see on how to adjust for newsletters \"dying\" are \"just write better content people want to read.\" I think that's certainly true but there's also a fundamental shift going on where we'll soon see agents consume more content vs. people. Making your content good for agents is fundamentally different from making it good for humans.",
+      "url": "https://x.com/petergyang/status/2127542229313196080",
+      "publishedAt": "2026-11-30T23:16:09.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "tools"
+      ],
+      "entities": [
+        "Peter Yang"
+      ],
+      "createdAt": "2026-12-01T08:54:59.861Z"
+    },
+    {
+      "id": "2026-11-30-x-4fe5508bf148",
+      "date": "2026-11-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on ai",
+      "takeaway": "“For real-world key sizes, the method is still dramatically slower than the methods that already exist.",
+      "summary": "Aaron Levie (levie on X) shared 1 recent update. “For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not.” The Internet survives another day.",
+      "url": "https://x.com/levie/status/2127539948891050155",
+      "publishedAt": "2026-11-30T23:07:06.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Aaron Levie"
+      ],
+      "createdAt": "2026-12-01T08:54:59.861Z"
+    },
+    {
+      "id": "2026-11-30-x-ea4cbb9bd1a0",
+      "date": "2026-11-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on ai",
+      "takeaway": "GBrain is open source and you can self host The fastest to having it work is hosted GBrain at",
+      "summary": "Garry Tan (garrytan on X) shared 1 recent update. GBrain is open source and you can self host The fastest to having it work is hosted GBrain at",
+      "url": "https://x.com/garrytan/status/2127642910153900324",
+      "publishedAt": "2026-12-01T05:56:14.000Z",
+      "tags": [
+        "product"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2026-12-01T08:54:59.861Z"
+    },
+    {
+      "id": "2026-11-30-x-57c3cc4a42ed",
+      "date": "2026-11-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on ai",
+      "takeaway": "The depth of the cyber issue ahead of us is hard to fathom (from Dario). AI will hopefully fix the issues it identifies, but the ride is going to be bumpy for a while.",
+      "summary": "Matt Turck (mattturck on X) shared 1 recent update. The depth of the cyber issue ahead of us is hard to fathom (from Dario). AI will hopefully fix the issues it identifies, but the ride is going to be bumpy for a while.",
+      "url": "https://x.com/mattturck/status/2127493223421460805",
+      "publishedAt": "2026-11-30T20:01:26.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Matt Turck"
+      ],
+      "createdAt": "2026-12-01T08:54:59.861Z"
+    },
+    {
+      "id": "2026-11-30-x-c24e56fc07c1",
+      "date": "2026-11-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on ai",
+      "takeaway": "New Zoom background just dropped for work.. (cc @lolawajs & @mhdempsey)",
+      "summary": "Nikunj Kothari (nikunj on X) shared 1 recent update. New Zoom background just dropped for work.. (cc @lolawajs & @mhdempsey)",
+      "url": "https://x.com/nikunj/status/2127562833680544097",
+      "publishedAt": "2026-12-01T00:38:02.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Nikunj Kothari"
+      ],
+      "createdAt": "2026-12-01T08:54:59.861Z"
+    },
+    {
+      "id": "2026-11-30-x-bd8cfff74fc9",
+      "date": "2026-11-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Steinberger",
+      "title": "Peter Steinberger on coding and enterprise",
+      "takeaway": "Cursor-&gt; Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product. I did this for 18 months.",
+      "summary": "Peter Steinberger (steipete on X) shared 3 recent updates. Cursor-&gt; Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product. I did this for 18 months. Eventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time. Been fun tho. The most impressive part if this story is that it all was done with GPT Instant.",
+      "url": "https://x.com/steipete/status/2127518604203864384",
+      "publishedAt": "2026-11-30T21:42:17.000Z",
+      "tags": [
+        "coding",
+        "enterprise",
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Peter Steinberger",
+        "Cursor"
+      ],
+      "createdAt": "2026-12-01T08:54:59.861Z"
+    },
+    {
+      "id": "2026-11-30-x-642e72e576a3",
+      "date": "2026-11-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on models and research",
+      "takeaway": "frontier AI writing output has passed a critical point recently: it's actually good enough to use as a professional writer @lauraentis compiled all of the best practices from top...",
+      "summary": "Dan Shipper (danshipper on X) shared 3 recent updates. frontier AI writing output has passed a critical point recently: it's actually good enough to use as a professional writer @lauraentis compiled all of the best practices from top internet writers @every and elsewhere to help you get started: i have a benchmark task where i ask models to turn a full-length book into a 3D world + story sort of the equivalent of a sparknotes, but as a 3d game here's a visual comparison...",
+      "url": "https://x.com/danshipper/status/2127477880775164332",
+      "publishedAt": "2026-11-30T19:00:28.000Z",
+      "tags": [
+        "models",
+        "research"
+      ],
+      "entities": [
+        "Dan Shipper",
+        "Claude"
+      ],
+      "createdAt": "2026-12-01T08:54:59.861Z"
+    },
+    {
+      "id": "2026-11-30-x-2e95a5831a8c",
+      "date": "2026-11-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Sam Altman",
+      "title": "Sam Altman on models and product",
+      "takeaway": "ChatGPT launched 4 years ago today. AI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.",
+      "summary": "Sam Altman (sama on X) shared 3 recent updates. ChatGPT launched 4 years ago today. AI has progressed astonishingly far from this bumbling preview. Society has something genuinely great. I'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control. (For example, I don't really know how to make a prediction like this for the next 4 years.",
+      "url": "https://x.com/sama/status/2127481816756216165",
+      "publishedAt": "2026-11-30T19:16:06.000Z",
+      "tags": [
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Sam Altman"
+      ],
+      "createdAt": "2026-12-01T08:54:59.861Z"
+    },
+    {
+      "id": "2026-11-30-x-7c9cf3d3e591",
+      "date": "2026-11-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Claude",
+      "title": "Claude on coding and enterprise",
+      "takeaway": "Projects are now in beta on Team and Enterprise plans. Give Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in...",
+      "summary": "Claude (claudeai on X) shared 2 recent updates. Projects are now in beta on Team and Enterprise plans. Give Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. Admins decide whether it's on for their organization. Read more:",
+      "url": "https://x.com/claudeai/status/2127510153205608636",
+      "publishedAt": "2026-11-30T21:08:42.000Z",
+      "tags": [
+        "coding",
+        "enterprise",
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Claude"
+      ],
+      "createdAt": "2026-12-01T08:54:59.861Z"
+    },
+    {
+      "id": "2026-11-30-podcast-1fe84457417d",
+      "date": "2026-11-30",
+      "sourceType": "podcast",
+      "sourceName": "Latent Space",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "takeaway": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research. And, you know, so I think people really ran with this idea of, well, let's take coding...",
+      "summary": "And, you know, so I think people really ran with this idea of, well, let's take coding agents and give it the Fly Connectome and, you know, have it play Minecraft or, or Beat Saber, or literally trade Bitcoin. And that's why also the optical methods are interesting, are interesting because, you know, if the cost of the microscope goes down by 10X, then, you know, for a fixed budget, obviously, you can go ten times faster, right?",
+      "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
+      "publishedAt": "2026-11-30T18:51:36.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Latent Space",
+        "Google"
+      ],
+      "createdAt": "2026-12-01T08:54:59.861Z"
+    }
+  ]
+}
