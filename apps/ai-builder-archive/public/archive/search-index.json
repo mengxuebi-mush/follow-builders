@@ -1,241 +1,245 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T05:42:52.291Z",
+  "generatedAt": "2026-12-01T07:40:26.192Z",
   "snippets": [
     {
-      "id": "2026-11-29-x-da195e890150",
+      "id": "2026-11-29-x-3a0976bf417f",
       "date": "2026-11-29",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Swyx",
-      "title": "Swyx on ai",
-      "takeaway": "tweeting this chart on thanksgiving week is wild. wild ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to do the...",
-      "summary": "Swyx (swyx on X) shared 3 recent updates. tweeting this chart on thanksgiving week is wild. wild ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to do the math. “past predicts future” charts are childish, ignorant and you can do/deserve better talk to a finance guy for 2 seconds",
-      "url": "https://x.com/swyx/status/2127227032551792874",
-      "publishedAt": "2026-11-30T02:23:41.000Z",
+      "title": "Swyx on models and research",
+      "takeaway": "4 years of chatgpt. i remember exactly where i was and what i was wearing. “low key research preview” my ass",
+      "summary": "Swyx (swyx on X) shared 1 recent update. 4 years of chatgpt. i remember exactly where i was and what i was wearing. “low key research preview” my ass",
+      "url": "https://x.com/swyx/status/2127626224759714115",
+      "publishedAt": "2026-12-01T04:49:56.000Z",
       "tags": [
-        "ai"
+        "models",
+        "research"
       ],
       "entities": [
         "Swyx"
       ],
-      "createdAt": "2026-12-01T05:42:52.291Z"
+      "createdAt": "2026-12-01T07:40:26.192Z"
     },
     {
-      "id": "2026-11-29-x-0144fcb839f7",
+      "id": "2026-11-29-x-30078578491e",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on coding and enterprise",
+      "takeaway": "Should we rebrand Codex to Cursor Global reset tomorrow around 4pm PST. We're so back 2027 will be the year of codex cloud.",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 3 recent updates. Should we rebrand Codex to Cursor Global reset tomorrow around 4pm PST. We're so back 2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
+      "url": "https://x.com/thsottiaux/status/2127632122823549130",
+      "publishedAt": "2026-12-01T05:13:22.000Z",
+      "tags": [
+        "coding",
+        "enterprise",
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Thibault Sottiaux",
+        "Codex",
+        "Cursor"
+      ],
+      "createdAt": "2026-12-01T07:40:26.192Z"
+    },
+    {
+      "id": "2026-11-29-x-87ac96acb999",
       "date": "2026-11-29",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Peter Yang",
-      "title": "Peter Yang on agents",
-      "takeaway": "Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot more popular if they weren't called Trump accounts I think the type of...",
-      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot more popular if they weren't called Trump accounts I think the type of newsletter posts I want to read (vs get my agent to read) are really personal and vulnerable essays that create some emotional response in me.",
-      "url": "https://x.com/petergyang/status/2127103998767579172",
-      "publishedAt": "2026-11-29T18:14:47.000Z",
+      "title": "Peter Yang on agents and coding",
+      "takeaway": "Most of the takes I see on how to adjust for newsletters \"dying\" are \"just write better content people want to read.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. Most of the takes I see on how to adjust for newsletters \"dying\" are \"just write better content people want to read.\" I think that's certainly true but there's also a fundamental shift going on where we'll soon see agents consume more content vs. people. Making your content good for agents is fundamentally different from making it good for humans.",
+      "url": "https://x.com/petergyang/status/2127542229313196080",
+      "publishedAt": "2026-11-30T23:16:09.000Z",
       "tags": [
-        "agents"
+        "agents",
+        "coding",
+        "enterprise",
+        "tools"
       ],
       "entities": [
         "Peter Yang"
       ],
-      "createdAt": "2026-12-01T05:42:52.291Z"
+      "createdAt": "2026-12-01T07:40:26.192Z"
     },
     {
-      "id": "2026-11-29-x-2a7a46e5be92",
-      "date": "2026-11-29",
-      "sourceType": "x",
-      "sourceName": "X",
-      "authorName": "Nan Yu",
-      "title": "Nan Yu on ai",
-      "takeaway": "Is the google banhammer problem mitigated by creating a dedicated Gmail act?",
-      "summary": "Nan Yu (thenanyu on X) shared 1 recent update. Is the google banhammer problem mitigated by creating a dedicated Gmail act?",
-      "url": "https://x.com/thenanyu/status/2127097685966819830",
-      "publishedAt": "2026-11-29T17:49:42.000Z",
-      "tags": [
-        "coding"
-      ],
-      "entities": [
-        "Nan Yu",
-        "Google"
-      ],
-      "createdAt": "2026-12-01T05:42:52.291Z"
-    },
-    {
-      "id": "2026-11-29-x-85c62f446207",
-      "date": "2026-11-29",
-      "sourceType": "x",
-      "sourceName": "X",
-      "authorName": "Thariq",
-      "title": "Thariq on coding",
-      "takeaway": "videos like this but for explaining a legacy codebase",
-      "summary": "Thariq (trq212 on X) shared 1 recent update. videos like this but for explaining a legacy codebase",
-      "url": "https://x.com/trq212/status/2127117052590891357",
-      "publishedAt": "2026-11-29T19:06:39.000Z",
-      "tags": [
-        "coding",
-        "models"
-      ],
-      "entities": [
-        "Thariq"
-      ],
-      "createdAt": "2026-12-01T05:42:52.291Z"
-    },
-    {
-      "id": "2026-11-29-x-e880143cb085",
-      "date": "2026-11-29",
-      "sourceType": "x",
-      "sourceName": "X",
-      "authorName": "Amjad Masad",
-      "title": "Amjad Masad on models and tools",
-      "takeaway": "The Paradox of AI-Accelerated Science My current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge.",
-      "summary": "Amjad Masad (amasad on X) shared 2 recent updates. The Paradox of AI-Accelerated Science My current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge. They can combine ideas across seemingly unrelated fields to arrive at solutions that would be exceedingly hard for humans to discover (especially given how siloed academia is today).",
-      "url": "https://x.com/amasad/status/2127126504438214988",
-      "publishedAt": "2026-11-29T19:44:13.000Z",
-      "tags": [
-        "models",
-        "tools"
-      ],
-      "entities": [
-        "Amjad Masad"
-      ],
-      "createdAt": "2026-12-01T05:42:52.291Z"
-    },
-    {
-      "id": "2026-11-29-x-28779f12981e",
-      "date": "2026-11-29",
-      "sourceType": "x",
-      "sourceName": "X",
-      "authorName": "Guillermo Rauch",
-      "title": "Guillermo Rauch on agents and coding",
-      "takeaway": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence.",
-      "summary": "Guillermo Rauch (rauchg on X) shared 2 recent updates. Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence. Not that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical computer” on their shoulders.",
-      "url": "https://x.com/rauchg/status/2127185069630713936",
-      "publishedAt": "2026-11-29T23:36:56.000Z",
-      "tags": [
-        "agents",
-        "coding",
-        "costs",
-        "tools"
-      ],
-      "entities": [
-        "Guillermo Rauch"
-      ],
-      "createdAt": "2026-12-01T05:42:52.291Z"
-    },
-    {
-      "id": "2026-11-29-x-e3baf331364d",
+      "id": "2026-11-29-x-4fe5508bf148",
       "date": "2026-11-29",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Aaron Levie",
-      "title": "Aaron Levie on agents and coding",
-      "takeaway": "This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general...",
-      "summary": "Aaron Levie (levie on X) shared 1 recent update. This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general purpose way. Integrations, upgrades, evals, context rot, human in the loop decisions, and so on all become challenges that need to be thoughtfully figured out almost every time for each use-case you have with AI.",
-      "url": "https://x.com/levie/status/2127123010494865813",
-      "publishedAt": "2026-11-29T19:30:20.000Z",
+      "title": "Aaron Levie on ai",
+      "takeaway": "“For real-world key sizes, the method is still dramatically slower than the methods that already exist.",
+      "summary": "Aaron Levie (levie on X) shared 1 recent update. “For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not.” The Internet survives another day.",
+      "url": "https://x.com/levie/status/2127539948891050155",
+      "publishedAt": "2026-11-30T23:07:06.000Z",
       "tags": [
-        "agents",
-        "coding",
-        "models",
-        "research",
-        "tools"
+        "ai"
       ],
       "entities": [
         "Aaron Levie"
       ],
-      "createdAt": "2026-12-01T05:42:52.291Z"
+      "createdAt": "2026-12-01T07:40:26.192Z"
     },
     {
-      "id": "2026-11-29-x-8786e6488590",
+      "id": "2026-11-29-x-ea4cbb9bd1a0",
       "date": "2026-11-29",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Garry Tan",
-      "title": "Garry Tan on agents and enterprise",
-      "takeaway": "Switched my agent swarm to Neon but hitting rate limits even on our enterprise key *sigh* You can just find planets now The era of the gentleman scientist is here Hats off to the...",
-      "summary": "Garry Tan (garrytan on X) shared 3 recent updates. Switched my agent swarm to Neon but hitting rate limits even on our enterprise key *sigh* You can just find planets now The era of the gentleman scientist is here Hats off to the Gemini model training team to be sure Neon is special",
-      "url": "https://x.com/garrytan/status/2127257333114036375",
-      "publishedAt": "2026-11-30T04:24:05.000Z",
+      "title": "Garry Tan on ai",
+      "takeaway": "GBrain is open source and you can self host The fastest to having it work is hosted GBrain at",
+      "summary": "Garry Tan (garrytan on X) shared 1 recent update. GBrain is open source and you can self host The fastest to having it work is hosted GBrain at",
+      "url": "https://x.com/garrytan/status/2127642910153900324",
+      "publishedAt": "2026-12-01T05:56:14.000Z",
       "tags": [
-        "agents",
-        "enterprise",
-        "models",
         "product"
       ],
       "entities": [
         "Garry Tan"
       ],
-      "createdAt": "2026-12-01T05:42:52.291Z"
+      "createdAt": "2026-12-01T07:40:26.192Z"
     },
     {
-      "id": "2026-11-29-x-32b274782740",
+      "id": "2026-11-29-x-57c3cc4a42ed",
       "date": "2026-11-29",
       "sourceType": "x",
       "sourceName": "X",
-      "authorName": "Zara Zhang",
-      "title": "Zara Zhang on enterprise",
-      "takeaway": "Curious: how many people want to make talking videos but have procrastinated forever because - you’re self-conscious about how you look on camera - you’re worried about not having...",
-      "summary": "Zara Zhang (zarazhangrui on X) shared 1 recent update. Curious: how many people want to make talking videos but have procrastinated forever because - you’re self-conscious about how you look on camera - you’re worried about not having a great environment/lighting to film in - you think it requires professional equipment that you don’t have",
-      "url": "https://x.com/zarazhangrui/status/2127090614806393265",
-      "publishedAt": "2026-11-29T17:21:36.000Z",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on ai",
+      "takeaway": "The depth of the cyber issue ahead of us is hard to fathom (from Dario). AI will hopefully fix the issues it identifies, but the ride is going to be bumpy for a while.",
+      "summary": "Matt Turck (mattturck on X) shared 1 recent update. The depth of the cyber issue ahead of us is hard to fathom (from Dario). AI will hopefully fix the issues it identifies, but the ride is going to be bumpy for a while.",
+      "url": "https://x.com/mattturck/status/2127493223421460805",
+      "publishedAt": "2026-11-30T20:01:26.000Z",
       "tags": [
-        "enterprise"
+        "ai"
       ],
       "entities": [
-        "Zara Zhang"
+        "Matt Turck"
       ],
-      "createdAt": "2026-12-01T05:42:52.291Z"
+      "createdAt": "2026-12-01T07:40:26.192Z"
     },
     {
-      "id": "2026-11-29-x-34aad3150622",
+      "id": "2026-11-29-x-c24e56fc07c1",
       "date": "2026-11-29",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Nikunj Kothari",
-      "title": "Nikunj Kothari on agents and enterprise",
-      "takeaway": "Excited to have @jeff_weinstein, product extraordinaire at @stripe this Wednesday, Dec 2nd at noon for our next event! For this session, we'll be chatting about all money..",
-      "summary": "Nikunj Kothari (nikunj on X) shared 2 recent updates. Excited to have @jeff_weinstein, product extraordinaire at @stripe this Wednesday, Dec 2nd at noon for our next event! For this session, we'll be chatting about all money.. agent payments, commerce, company formation, taxes and more.",
-      "url": "https://x.com/nikunj/status/2127051541094002935",
-      "publishedAt": "2026-11-29T14:46:20.000Z",
+      "title": "Nikunj Kothari on ai",
+      "takeaway": "New Zoom background just dropped for work.. (cc @lolawajs & @mhdempsey)",
+      "summary": "Nikunj Kothari (nikunj on X) shared 1 recent update. New Zoom background just dropped for work.. (cc @lolawajs & @mhdempsey)",
+      "url": "https://x.com/nikunj/status/2127562833680544097",
+      "publishedAt": "2026-12-01T00:38:02.000Z",
       "tags": [
-        "agents",
-        "enterprise",
-        "product"
+        "ai"
       ],
       "entities": [
         "Nikunj Kothari"
       ],
-      "createdAt": "2026-12-01T05:42:52.291Z"
+      "createdAt": "2026-12-01T07:40:26.192Z"
     },
     {
-      "id": "2026-11-29-x-bb863b5f55f9",
+      "id": "2026-11-29-x-bd8cfff74fc9",
       "date": "2026-11-29",
       "sourceType": "x",
       "sourceName": "X",
-      "authorName": "Aditya Agarwal",
-      "title": "Aditya Agarwal on tools",
-      "takeaway": "The universe does not owe us anything. This root thought that the universe should be governed by simple laws/interactions is just human cope.",
-      "summary": "Aditya Agarwal (adityaag on X) shared 1 recent update. The universe does not owe us anything. This root thought that the universe should be governed by simple laws/interactions is just human cope. I think the real beauty is in our ability to construct machines/tools/abstractions to actually understand something of such complexity",
-      "url": "https://x.com/adityaag/status/2127254094570029210",
-      "publishedAt": "2026-11-30T04:11:13.000Z",
+      "authorName": "Peter Steinberger",
+      "title": "Peter Steinberger on coding and enterprise",
+      "takeaway": "Cursor-&gt; Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product. I did this for 18 months.",
+      "summary": "Peter Steinberger (steipete on X) shared 3 recent updates. Cursor-&gt; Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product. I did this for 18 months. Eventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time. Been fun tho. The most impressive part if this story is that it all was done with GPT Instant.",
+      "url": "https://x.com/steipete/status/2127518604203864384",
+      "publishedAt": "2026-11-30T21:42:17.000Z",
       "tags": [
+        "coding",
+        "enterprise",
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Peter Steinberger",
+        "Cursor"
+      ],
+      "createdAt": "2026-12-01T07:40:26.192Z"
+    },
+    {
+      "id": "2026-11-29-x-642e72e576a3",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on models and research",
+      "takeaway": "frontier AI writing output has passed a critical point recently: it's actually good enough to use as a professional writer @lauraentis compiled all of the best practices from top...",
+      "summary": "Dan Shipper (danshipper on X) shared 3 recent updates. frontier AI writing output has passed a critical point recently: it's actually good enough to use as a professional writer @lauraentis compiled all of the best practices from top internet writers @every and elsewhere to help you get started: i have a benchmark task where i ask models to turn a full-length book into a 3D world + story sort of the equivalent of a sparknotes, but as a 3d game here's a visual comparison...",
+      "url": "https://x.com/danshipper/status/2127477880775164332",
+      "publishedAt": "2026-11-30T19:00:28.000Z",
+      "tags": [
+        "models",
+        "research"
+      ],
+      "entities": [
+        "Dan Shipper",
+        "Claude"
+      ],
+      "createdAt": "2026-12-01T07:40:26.192Z"
+    },
+    {
+      "id": "2026-11-29-x-2e95a5831a8c",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Sam Altman",
+      "title": "Sam Altman on models and product",
+      "takeaway": "ChatGPT launched 4 years ago today. AI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.",
+      "summary": "Sam Altman (sama on X) shared 3 recent updates. ChatGPT launched 4 years ago today. AI has progressed astonishingly far from this bumbling preview. Society has something genuinely great. I'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control. (For example, I don't really know how to make a prediction like this for the next 4 years.",
+      "url": "https://x.com/sama/status/2127481816756216165",
+      "publishedAt": "2026-11-30T19:16:06.000Z",
+      "tags": [
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Sam Altman"
+      ],
+      "createdAt": "2026-12-01T07:40:26.192Z"
+    },
+    {
+      "id": "2026-11-29-x-7c9cf3d3e591",
+      "date": "2026-11-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Claude",
+      "title": "Claude on coding and enterprise",
+      "takeaway": "Projects are now in beta on Team and Enterprise plans. Give Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in...",
+      "summary": "Claude (claudeai on X) shared 2 recent updates. Projects are now in beta on Team and Enterprise plans. Give Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. Admins decide whether it's on for their organization. Read more:",
+      "url": "https://x.com/claudeai/status/2127510153205608636",
+      "publishedAt": "2026-11-30T21:08:42.000Z",
+      "tags": [
+        "coding",
+        "enterprise",
+        "models",
         "tools"
       ],
       "entities": [
-        "Aditya Agarwal"
+        "Claude"
       ],
-      "createdAt": "2026-12-01T05:42:52.291Z"
+      "createdAt": "2026-12-01T07:40:26.192Z"
     },
     {
-      "id": "2026-11-29-podcast-3b007f02f406",
+      "id": "2026-11-29-podcast-1fe84457417d",
       "date": "2026-11-29",
       "sourceType": "podcast",
-      "sourceName": "No Priors",
-      "title": "Superintelligence Needs the Physical World with CEO and Co-Founder of Arda Bob McGrew",
-      "takeaway": "Enterprise AI is moving from chat rollout toward agentic workflows, with token budgets, rollout speed, and workflow integration becoming the practical bottlenecks.",
-      "summary": "We've seen a huge amount of improvement from ChatGPT, from agents. You know, we wanted to build the enterprise platform for the intelligence community, which ultimately became, you know, the enterprise platform for all enterprises. You know, the way I like to think about it is, you know, back in 2005, I spent a lot of time in secure spaces in Northern Virginia, working with people with secret workflows that couldn't leave the building, and had to figure out how to build a product for them, right?",
-      "url": "https://www.youtube.com/watch?v=_wLzJINt9iQ",
-      "publishedAt": "2026-11-19T11:44:00.000Z",
+      "sourceName": "Latent Space",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "takeaway": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research. And, you know, so I think people really ran with this idea of, well, let's take coding...",
+      "summary": "And, you know, so I think people really ran with this idea of, well, let's take coding agents and give it the Fly Connectome and, you know, have it play Minecraft or, or Beat Saber, or literally trade Bitcoin. And that's why also the optical methods are interesting, are interesting because, you know, if the cost of the microscope goes down by 10X, then, you know, for a fixed budget, obviously, you can go ten times faster, right?",
+      "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
+      "publishedAt": "2026-11-30T18:51:36.000Z",
       "tags": [
         "agents",
         "coding",
@@ -244,14 +248,10 @@
         "costs"
       ],
       "entities": [
-        "No Priors",
-        "OpenAI",
-        "Anthropic",
-        "Cursor",
-        "Google",
-        "Box"
+        "Latent Space",
+        "Google"
       ],
-      "createdAt": "2026-12-01T05:42:52.291Z"
+      "createdAt": "2026-12-01T07:40:26.192Z"
     },
     {
       "id": "2026-11-28-x-87d0cc8b4370",
