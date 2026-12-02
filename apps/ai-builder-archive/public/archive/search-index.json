@@ -1,7 +1,315 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T08:54:59.861Z",
+  "generatedAt": "2026-12-02T11:43:38.932Z",
   "snippets": [
+    {
+      "id": "2026-12-01-x-2f50282a16e4",
+      "date": "2026-12-01",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on agents and coding",
+      "takeaway": "ok i know im kind of late to the bandwagon but holy shit gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive.",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. ok i know im kind of late to the bandwagon but holy shit gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive. 2 prompts: - \"find speed issues\" - \"fix for perf and perceived perf\" and its basically unlimited for $200/mo lol.",
+      "url": "https://x.com/swyx/status/2127851987467444559",
+      "publishedAt": "2026-12-01T19:47:02.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "models",
+        "costs",
+        "research"
+      ],
+      "entities": [
+        "Swyx",
+        "Codex"
+      ],
+      "createdAt": "2026-12-02T11:43:38.932Z"
+    },
+    {
+      "id": "2026-12-01-x-426a1bc1ad4b",
+      "date": "2026-12-01",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on ai",
+      "takeaway": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 1 recent update. Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "publishedAt": "2026-12-02T04:44:12.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thibault Sottiaux"
+      ],
+      "createdAt": "2026-12-02T11:43:38.932Z"
+    },
+    {
+      "id": "2026-12-01-x-ac67d9b9153c",
+      "date": "2026-12-01",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on coding and models",
+      "takeaway": "Hot take: Whatever lab is in the worst spot in AI rotates every few months or weeks. I still remember just a few months ago people were saying Gemini was over. OpenAI's 6.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. Hot take: Whatever lab is in the worst spot in AI rotates every few months or weeks. I still remember just a few months ago people were saying Gemini was over. OpenAI's 6.2 models aren't my favorite but they still have the best browser/computer use and a big opportunity to figure out relevant ads and shopping products for free users.",
+      "url": "https://x.com/petergyang/status/2127875894249480476",
+      "publishedAt": "2026-12-01T21:22:01.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "costs",
+        "product"
+      ],
+      "entities": [
+        "Peter Yang",
+        "OpenAI",
+        "Codex"
+      ],
+      "createdAt": "2026-12-02T11:43:38.932Z"
+    },
+    {
+      "id": "2026-12-01-x-eda8dbcc539e",
+      "date": "2026-12-01",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thariq",
+      "title": "Thariq on agents and product",
+      "takeaway": "I think a similar dynamic applies to building/coding. You can have an idea, but until you sit down to actually tease it apart and understand the tensions in that idea and how...",
+      "summary": "Thariq (trq212 on X) shared 3 recent updates. I think a similar dynamic applies to building/coding. You can have an idea, but until you sit down to actually tease it apart and understand the tensions in that idea and how different audiences want different things, you don't really understand what you're making. This is why what I put in my Agents.",
+      "url": "https://x.com/trq212/status/2127804889002566007",
+      "publishedAt": "2026-12-01T16:39:52.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "models",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Thariq"
+      ],
+      "createdAt": "2026-12-02T11:43:38.932Z"
+    },
+    {
+      "id": "2026-12-01-x-2a74d58fa89b",
+      "date": "2026-12-01",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on coding and enterprise",
+      "takeaway": "United at last Amazon is the most China-coded US tech company. Diffusion above all else, relentless cost optimization, and monetization through infrastructure.",
+      "summary": "Amjad Masad (amasad on X) shared 3 recent updates. United at last Amazon is the most China-coded US tech company. Diffusion above all else, relentless cost optimization, and monetization through infrastructure. Getting into the open-weight model game makes perfect sense. Replit for government-related research!",
+      "url": "https://x.com/amasad/status/2127913287253942485",
+      "publishedAt": "2026-12-01T23:50:37.000Z",
+      "tags": [
+        "coding",
+        "enterprise",
+        "models",
+        "costs",
+        "research"
+      ],
+      "entities": [
+        "Amjad Masad",
+        "Replit"
+      ],
+      "createdAt": "2026-12-02T11:43:38.932Z"
+    },
+    {
+      "id": "2026-12-01-x-4d7ac3c79df8",
+      "date": "2026-12-01",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on coding and enterprise",
+      "takeaway": "PSA: You should run this in your code bases. You will most likely be shocked about what it reveals, and you will immediately make security the top priority for your company 3,000*",
+      "summary": "Guillermo Rauch (rauchg on X) shared 3 recent updates. PSA: You should run this in your code bases. You will most likely be shocked about what it reveals, and you will immediately make security the top priority for your company 3,000*",
+      "url": "https://x.com/rauchg/status/2127907745345229302",
+      "publishedAt": "2026-12-01T23:28:35.000Z",
+      "tags": [
+        "coding",
+        "enterprise"
+      ],
+      "entities": [
+        "Guillermo Rauch"
+      ],
+      "createdAt": "2026-12-02T11:43:38.932Z"
+    },
+    {
+      "id": "2026-12-01-x-e7fb37857871",
+      "date": "2026-12-01",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on agents and coding",
+      "takeaway": "We just announced our Q3 earnings at Box, coming in at $333 million in revenue for the quarter, reaching $1.7 billion in RPO, and guiding to $1.3 billion in revenue for the year.",
+      "summary": "Aaron Levie (levie on X) shared 1 recent update. We just announced our Q3 earnings at Box, coming in at $333 million in revenue for the quarter, reaching $1.7 billion in RPO, and guiding to $1.3 billion in revenue for the year. Huge thanks to all our customers, partners, and Boxers for these results!",
+      "url": "https://x.com/levie/status/2127974157589860732",
+      "publishedAt": "2026-12-02T03:52:29.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Aaron Levie",
+        "Box"
+      ],
+      "createdAt": "2026-12-02T11:43:38.932Z"
+    },
+    {
+      "id": "2026-12-01-x-f2caf0eb8bc6",
+      "date": "2026-12-01",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Ryo Lu",
+      "title": "Ryo Lu on coding and costs",
+      "takeaway": "software as a medium every feature we ship becomes obsolete. versions get replaced in days. rewrites happen in weeks. even the name on the icon eventually changes.",
+      "summary": "Ryo Lu (ryolu_ on X) shared 3 recent updates. software as a medium every feature we ship becomes obsolete. versions get replaced in days. rewrites happen in weeks. even the name on the icon eventually changes. but the ideas stay. a way of organizing information. a gesture that becomes second nature. a new relationship between a person and a computer. these things outlive the software that introduced them.",
+      "url": "https://x.com/ryolu_/status/2127942629627404612",
+      "publishedAt": "2026-12-02T01:47:12.000Z",
+      "tags": [
+        "coding",
+        "costs",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Ryo Lu"
+      ],
+      "createdAt": "2026-12-02T11:43:38.932Z"
+    },
+    {
+      "id": "2026-12-01-x-d26a632a8e2b",
+      "date": "2026-12-01",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on agents and models",
+      "takeaway": "Gemini Neon is A+++ People are talking about @AsideAI I coined the term Little Tech in 2022 and it's more important now than ever that we keep innovation and new startups...",
+      "summary": "Garry Tan (garrytan on X) shared 3 recent updates. Gemini Neon is A+++ People are talking about @AsideAI I coined the term Little Tech in 2022 and it's more important now than ever that we keep innovation and new startups *possible* How? Fair access to: frontier models app stores ad networks search engines agent recommendations",
+      "url": "https://x.com/garrytan/status/2127914838685061517",
+      "publishedAt": "2026-12-01T23:56:46.000Z",
+      "tags": [
+        "agents",
+        "models",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2026-12-02T11:43:38.932Z"
+    },
+    {
+      "id": "2026-12-01-x-8dccf5402d0c",
+      "date": "2026-12-01",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on tools",
+      "takeaway": "How is Quiet Capital not the lead in investor in this this is me being as cheesy in private meetings as I am online 🤣 And providing real value add to my technical founders lol...",
+      "summary": "Matt Turck (mattturck on X) shared 3 recent updates. How is Quiet Capital not the lead in investor in this this is me being as cheesy in private meetings as I am online 🤣 And providing real value add to my technical founders lol Like “hill climb faster” and “tweet more”",
+      "url": "https://x.com/mattturck/status/2127927515377455187",
+      "publishedAt": "2026-12-02T00:47:09.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Matt Turck"
+      ],
+      "createdAt": "2026-12-02T11:43:38.932Z"
+    },
+    {
+      "id": "2026-12-01-x-b1fd0cd963b9",
+      "date": "2026-12-01",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on ai",
+      "takeaway": "Any suggestions for cafes in SF that I can book out for a popup event (~30 ppl) on a weekend?? 🙏🏻",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 1 recent update. Any suggestions for cafes in SF that I can book out for a popup event (~30 ppl) on a weekend?? 🙏🏻",
+      "url": "https://x.com/zarazhangrui/status/2128000475371102678",
+      "publishedAt": "2026-12-02T05:37:04.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-02T11:43:38.932Z"
+    },
+    {
+      "id": "2026-12-01-x-b61e75c996b8",
+      "date": "2026-12-01",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on tools",
+      "takeaway": "It’s kind of sad that most X accounts with a large following* end up becoming a paid promoter in the long run..",
+      "summary": "Nikunj Kothari (nikunj on X) shared 2 recent updates. It’s kind of sad that most X accounts with a large following* end up becoming a paid promoter in the long run.. what initially got them the following was signal and eventually now they are all mostly noise. It’s gotten so bad that my mute / block list are these very large accounts or brand new accounrs that are simply reply bots.",
+      "url": "https://x.com/nikunj/status/2127810835884208490",
+      "publishedAt": "2026-12-01T17:03:30.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Nikunj Kothari"
+      ],
+      "createdAt": "2026-12-02T11:43:38.932Z"
+    },
+    {
+      "id": "2026-12-01-x-392e7430f748",
+      "date": "2026-12-01",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Steinberger",
+      "title": "Peter Steinberger on coding",
+      "takeaway": "I love how codex still talks about \"handwritten code\" 😅 \"Imagine what computing would look like if every software manufacturer possessed an unrestricted veto over independent...",
+      "summary": "Peter Steinberger (steipete on X) shared 3 recent updates. I love how codex still talks about \"handwritten code\" 😅 \"Imagine what computing would look like if every software manufacturer possessed an unrestricted veto over independent compatibility software.\" \"Imagine how much more powerful these calls for regulation would be if they came jointly from Anthropic, OpenAI, and Google. This is what I wish the labs were working towards.",
+      "url": "https://x.com/steipete/status/2127976238937784585",
+      "publishedAt": "2026-12-02T04:00:45.000Z",
+      "tags": [
+        "coding"
+      ],
+      "entities": [
+        "Peter Steinberger",
+        "OpenAI",
+        "Anthropic",
+        "Codex",
+        "Google"
+      ],
+      "createdAt": "2026-12-02T11:43:38.932Z"
+    },
+    {
+      "id": "2026-12-01-podcast-3c17984f5ad8",
+      "date": "2026-12-01",
+      "sourceType": "podcast",
+      "sourceName": "Latent Space",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "takeaway": "Enterprise AI is moving from chat rollout toward agentic workflows, with token budgets, rollout speed, and workflow integration becoming the practical bottlenecks.",
+      "summary": "And there's just so much in here that, uh, we really wanted to talk in-- As my personal favorite, which is the evals, uh, talking about Frontier code versus Suitebench and all the evo- evolutions in agentic evaluation that indicates the shifts in the priorities for models, so towards long-horizon, multi-day, uh, agent and multi-agent frameworks.",
+      "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+      "publishedAt": "2026-12-01T20:18:12.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Latent Space",
+        "OpenAI",
+        "Claude",
+        "Google"
+      ],
+      "createdAt": "2026-12-02T11:43:38.932Z"
+    },
     {
       "id": "2026-11-30-x-3a0976bf417f",
       "date": "2026-11-30",
