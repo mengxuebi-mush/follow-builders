@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-02",
-  "generatedAt": "2026-12-03T15:47:42.878Z",
+  "generatedAt": "2026-12-03T17:12:23.354Z",
   "feedGeneratedAt": "2026-12-03T06:41:17.053Z",
   "snippets": [
     {
@@ -22,7 +22,7 @@
         "Swyx",
         "Microsoft"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-x-d0b049089a6c",
@@ -42,7 +42,7 @@
       "entities": [
         "Josh Woodward"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-x-eba24122ee8b",
@@ -62,7 +62,7 @@
       "entities": [
         "Thibault Sottiaux"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-x-8917cb35c608",
@@ -81,7 +81,7 @@
       "entities": [
         "Peter Yang"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-x-f114e69e04e4",
@@ -102,7 +102,7 @@
       "entities": [
         "Thariq"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-x-fa4309ff7483",
@@ -121,7 +121,7 @@
       "entities": [
         "Amjad Masad"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-x-00088b70fdcc",
@@ -143,7 +143,7 @@
         "Guillermo Rauch",
         "Vercel"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-x-3cfdec9d3e97",
@@ -166,7 +166,7 @@
         "Garry Tan",
         "Codex"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-x-e6385702d2fc",
@@ -185,7 +185,7 @@
       "entities": [
         "Zara Zhang"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-x-e9ebd4c2aefc",
@@ -204,7 +204,7 @@
       "entities": [
         "Nikunj Kothari"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-x-f871c19576e7",
@@ -223,7 +223,7 @@
       "entities": [
         "Peter Steinberger"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-x-c3410be3854c",
@@ -249,7 +249,7 @@
         "Codex",
         "Box"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-x-8aeb93082d7c",
@@ -268,7 +268,7 @@
       "entities": [
         "Aditya Agarwal"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-x-be4902bec622",
@@ -289,7 +289,7 @@
       "entities": [
         "Sam Altman"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-x-89fc496e40ce",
@@ -310,7 +310,7 @@
       "entities": [
         "Claude"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     },
     {
       "id": "2026-12-02-podcast-c7ec078bbe7c",
@@ -336,7 +336,7 @@
         "Cursor",
         "Google"
       ],
-      "createdAt": "2026-12-03T15:47:42.878Z"
+      "createdAt": "2026-12-03T17:12:23.354Z"
     }
   ]
 }
