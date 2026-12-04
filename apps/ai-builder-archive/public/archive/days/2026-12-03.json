@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-03",
-  "generatedAt": "2026-12-04T22:26:42.668Z",
+  "generatedAt": "2026-12-04T23:51:01.216Z",
   "feedGeneratedAt": "2026-12-04T06:29:57.654Z",
   "snippets": [
     {
@@ -26,7 +26,7 @@
         "Swyx",
         "Cursor"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     },
     {
       "id": "2026-12-03-x-7bf1e1c2d456",
@@ -46,7 +46,7 @@
       "entities": [
         "Thibault Sottiaux"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     },
     {
       "id": "2026-12-03-x-3319a7f7a2e9",
@@ -68,7 +68,7 @@
         "OpenAI",
         "Anthropic"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     },
     {
       "id": "2026-12-03-x-744ce4fc7377",
@@ -89,7 +89,7 @@
         "Nan Yu",
         "Claude"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     },
     {
       "id": "2026-12-03-x-0a54f1e37df6",
@@ -108,7 +108,7 @@
       "entities": [
         "Google Labs"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     },
     {
       "id": "2026-12-03-x-d5189c496d5b",
@@ -129,7 +129,7 @@
         "Amjad Masad",
         "Replit"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     },
     {
       "id": "2026-12-03-x-44b24200e24f",
@@ -149,7 +149,7 @@
         "Guillermo Rauch",
         "Vercel"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     },
     {
       "id": "2026-12-03-x-f0a80744e4f2",
@@ -169,7 +169,7 @@
         "Aaron Levie",
         "Box"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     },
     {
       "id": "2026-12-03-x-80de2d2a8d3e",
@@ -188,7 +188,7 @@
       "entities": [
         "Garry Tan"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     },
     {
       "id": "2026-12-03-x-020bf149ae6c",
@@ -212,7 +212,7 @@
         "Anthropic",
         "Google"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     },
     {
       "id": "2026-12-03-x-b3e923926dda",
@@ -231,7 +231,7 @@
       "entities": [
         "Nikunj Kothari"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     },
     {
       "id": "2026-12-03-x-7be188b04da5",
@@ -250,7 +250,7 @@
       "entities": [
         "Dan Shipper"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     },
     {
       "id": "2026-12-03-x-c1a95dabc3a8",
@@ -269,7 +269,7 @@
       "entities": [
         "Aditya Agarwal"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     },
     {
       "id": "2026-12-03-x-ccbf0b39057c",
@@ -289,7 +289,7 @@
       "entities": [
         "Claude"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     },
     {
       "id": "2026-12-03-podcast-eb1153ad1696",
@@ -318,7 +318,7 @@
         "Google",
         "Microsoft"
       ],
-      "createdAt": "2026-12-04T22:26:42.668Z"
+      "createdAt": "2026-12-04T23:51:01.216Z"
     }
   ]
 }
