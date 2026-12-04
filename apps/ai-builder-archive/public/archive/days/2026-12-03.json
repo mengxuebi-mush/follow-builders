@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-04T21:26:59.569Z",
+  "feedGeneratedAt": "2026-12-04T06:29:57.654Z",
+  "snippets": [
+    {
+      "id": "2026-12-03-x-b6511c5eecbe",
+      "date": "2026-12-03",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on agents and coding",
+      "takeaway": "🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back with a PR.",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. 🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back with a PR. We got Lauren and @mattyp at AI Engineer CODE to show us what happens when everyone on the team gets a bot.",
+      "url": "https://x.com/swyx/status/2128724609763877013",
+      "publishedAt": "2026-12-04T05:34:31.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Swyx",
+        "Cursor"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    },
+    {
+      "id": "2026-12-03-x-7bf1e1c2d456",
+      "date": "2026-12-03",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on ai",
+      "takeaway": "My dot just confirmed that the reset is done Actually, make it $1M. See you there.",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 2 recent updates. My dot just confirmed that the reset is done Actually, make it $1M. See you there.",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "publishedAt": "2026-12-03T07:47:17.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thibault Sottiaux"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    },
+    {
+      "id": "2026-12-03-x-3319a7f7a2e9",
+      "date": "2026-12-03",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on agents and tools",
+      "takeaway": "This is basically like the AI slop shorts @YouTube shows my kids except for adults. Both are very bad.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. This is basically like the AI slop shorts @YouTube shows my kids except for adults. Both are very bad. The most surprising thing about @tryramp's list to me is that OpenAI is 12 spaces behind Anthropic on growth I don’t think it’s an exaggeration to say that I now consume most content online through an AI chat thread.",
+      "url": "https://x.com/petergyang/status/2128651430152335718",
+      "publishedAt": "2026-12-04T00:43:44.000Z",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "entities": [
+        "Peter Yang",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    },
+    {
+      "id": "2026-12-03-x-744ce4fc7377",
+      "date": "2026-12-03",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nan Yu",
+      "title": "Nan Yu on models",
+      "takeaway": "uh-oh 3-timer here Once again Claude learned it from me",
+      "summary": "Nan Yu (thenanyu on X) shared 3 recent updates. uh-oh 3-timer here Once again Claude learned it from me",
+      "url": "https://x.com/thenanyu/status/2128621372033339544",
+      "publishedAt": "2026-12-03T22:44:17.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Nan Yu",
+        "Claude"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    },
+    {
+      "id": "2026-12-03-x-0a54f1e37df6",
+      "date": "2026-12-03",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Google Labs",
+      "title": "Google Labs on ai",
+      "takeaway": "🚨NEW EXPERIMENT 🚨 Meet Pillowfort: a new experimental game creation canvas built with and for game makers.",
+      "summary": "Google Labs (GoogleLabs on X) shared 3 recent updates. 🚨NEW EXPERIMENT 🚨 Meet Pillowfort: a new experimental game creation canvas built with and for game makers. Turn an idea or your own sketches into playable, remixable 2D & 3D games with hands-on control at every step. Try it today at Available for 18+ in supported countries. We want to play your games!",
+      "url": "https://x.com/GoogleLabs/status/2128554301614420249",
+      "publishedAt": "2026-12-03T18:17:46.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Google Labs"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    },
+    {
+      "id": "2026-12-03-x-d5189c496d5b",
+      "date": "2026-12-03",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on agents and tools",
+      "takeaway": "Replit-hosted apps now come with post-quantum encryption by default. Replit users are starting to put Agent to work on week-long projects and are seeing great success.",
+      "summary": "Amjad Masad (amasad on X) shared 2 recent updates. Replit-hosted apps now come with post-quantum encryption by default. Replit users are starting to put Agent to work on week-long projects and are seeing great success. AI now feels like a true teammate.",
+      "url": "https://x.com/amasad/status/2128710373033619560",
+      "publishedAt": "2026-12-04T04:37:57.000Z",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "entities": [
+        "Amjad Masad",
+        "Replit"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    },
+    {
+      "id": "2026-12-03-x-44b24200e24f",
+      "date": "2026-12-03",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on ai",
+      "takeaway": "I wrote up a field guide on surviving this cryptographic \"apocalypse\", and the real impact on ① the web, ② data, ③ auth, and ④ cryptocurrencies.",
+      "summary": "Guillermo Rauch (rauchg on X) shared 2 recent updates. I wrote up a field guide on surviving this cryptographic \"apocalypse\", and the real impact on ① the web, ② data, ③ auth, and ④ cryptocurrencies. Also built and open sourced to check your post-quantum web readiness. We're testing the rollout of P-384 certificates on Vercel CDN. now scores 96/100 on the most post-quantum-ready you can be today 😉 What is P-384?",
+      "url": "https://x.com/rauchg/status/2128588951602811012",
+      "publishedAt": "2026-12-03T20:35:27.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Guillermo Rauch",
+        "Vercel"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    },
+    {
+      "id": "2026-12-03-x-f0a80744e4f2",
+      "date": "2026-12-03",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on enterprise",
+      "takeaway": "Every enterprise should assume this is about to be a very big deal. Time to move to post-quantum. Lots of work still left to do, but we’re accelerating our move to post-quantum...",
+      "summary": "Aaron Levie (levie on X) shared 2 recent updates. Every enterprise should assume this is about to be a very big deal. Time to move to post-quantum. Lots of work still left to do, but we’re accelerating our move to post-quantum security at Box.",
+      "url": "https://x.com/levie/status/2128393047834816869",
+      "publishedAt": "2026-12-03T07:37:00.000Z",
+      "tags": [
+        "enterprise"
+      ],
+      "entities": [
+        "Aaron Levie",
+        "Box"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    },
+    {
+      "id": "2026-12-03-x-80de2d2a8d3e",
+      "date": "2026-12-03",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on ai",
+      "takeaway": "This is Jackie Fielder’s fault Many such stories at YC Demo Day There is no more powerful way to raise your seed round than this",
+      "summary": "Garry Tan (garrytan on X) shared 2 recent updates. This is Jackie Fielder’s fault Many such stories at YC Demo Day There is no more powerful way to raise your seed round than this",
+      "url": "https://x.com/garrytan/status/2128571248452260234",
+      "publishedAt": "2026-12-03T19:25:07.000Z",
+      "tags": [
+        "product"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    },
+    {
+      "id": "2026-12-03-x-020bf149ae6c",
+      "date": "2026-12-03",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on models and costs",
+      "takeaway": "Google's Comeback, US vs. China & What Happens Next in AI: My conversation with @natolambert 0:00 Cold open & Intro 0:53 Neon and Google's comeback 4:36 What makes an AI research...",
+      "summary": "Matt Turck (mattturck on X) shared 3 recent updates. Google's Comeback, US vs. China & What Happens Next in AI: My conversation with @natolambert 0:00 Cold open & Intro 0:53 Neon and Google's comeback 4:36 What makes an AI research lab culture win 7:28 Anthropic's culture and its safety blind spots 9:47 Dario's new essay on pacing the frontier 11:47 Should labs keep their best models internal?",
+      "url": "https://x.com/mattturck/status/2128599927366300118",
+      "publishedAt": "2026-12-03T21:19:04.000Z",
+      "tags": [
+        "models",
+        "costs",
+        "research",
+        "tools"
+      ],
+      "entities": [
+        "Matt Turck",
+        "Anthropic",
+        "Google"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    },
+    {
+      "id": "2026-12-03-x-b3e923926dda",
+      "date": "2026-12-03",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on tools",
+      "takeaway": "This happens so often that I’m compelled to share it here.. Founder: our ARR is xM (or xxM) Me: Incredible progress. How much revenue hit the bank last month?",
+      "summary": "Nikunj Kothari (nikunj on X) shared 3 recent updates. This happens so often that I’m compelled to share it here.. Founder: our ARR is xM (or xxM) Me: Incredible progress. How much revenue hit the bank last month? Mostly trying to understand contracted vs live. Founder: I’ll have to check but on the top of my head.. says 1/50th of the ARR number quoted. Me: Ok, can you walk me through the bridge then on how you’re calculating revenue?",
+      "url": "https://x.com/nikunj/status/2128534336895111609",
+      "publishedAt": "2026-12-03T16:58:26.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Nikunj Kothari"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    },
+    {
+      "id": "2026-12-03-x-7be188b04da5",
+      "date": "2026-12-03",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on ai",
+      "takeaway": "Come hang!!! It’s gonna be awesome",
+      "summary": "Dan Shipper (danshipper on X) shared 1 recent update. Come hang!!! It’s gonna be awesome",
+      "url": "https://x.com/danshipper/status/2128480882994360627",
+      "publishedAt": "2026-12-03T13:26:02.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Dan Shipper"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    },
+    {
+      "id": "2026-12-03-x-c1a95dabc3a8",
+      "date": "2026-12-03",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aditya Agarwal",
+      "title": "Aditya Agarwal on models",
+      "takeaway": "Inference is going to be the biggest market ever created. @baseten started at @spc back in 2019, back when BERT & GPT-2 still felt like toy demos. Huge congratulations to the team.",
+      "summary": "Aditya Agarwal (adityaag on X) shared 1 recent update. Inference is going to be the biggest market ever created. @baseten started at @spc back in 2019, back when BERT & GPT-2 still felt like toy demos. Huge congratulations to the team.",
+      "url": "https://x.com/adityaag/status/2128541316476772715",
+      "publishedAt": "2026-12-03T17:26:10.000Z",
+      "tags": [
+        "models"
+      ],
+      "entities": [
+        "Aditya Agarwal"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    },
+    {
+      "id": "2026-12-03-x-ccbf0b39057c",
+      "date": "2026-12-03",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Claude",
+      "title": "Claude on models and tools",
+      "takeaway": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one. Available on all plans. Update the Claude app on your iPhone to get started.",
+      "summary": "Claude (claudeai on X) shared 2 recent updates. Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one. Available on all plans. Update the Claude app on your iPhone to get started. Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US.",
+      "url": "https://x.com/claudeai/status/2128507514912407674",
+      "publishedAt": "2026-12-03T15:11:51.000Z",
+      "tags": [
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Claude"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    },
+    {
+      "id": "2026-12-03-podcast-eb1153ad1696",
+      "date": "2026-12-03",
+      "sourceType": "podcast",
+      "sourceName": "Latent Space",
+      "title": "Deep Dive on Grok Bot 1.0",
+      "takeaway": "Deep Dive on Grok Bot 1.0. This year we did a podcast with Cursor on their third era, what they called their transition to the cloud agents, because they had an all hands at the...",
+      "summary": "This year we did a podcast with Cursor on their third era, what they called their transition to the cloud agents, because they had an all hands at the start of this year, very dramatic to basically saying that the ID was dying and, um, you know, I, I think they-- you, you might have seen a lot of fears that people were unsubscribing from Cursor for cloud code. Uh, Lauren, I, uh, you're famous for, uh, s- uh, spamming a lot of, uh, tokens and- [laughs]...",
+      "url": "https://www.youtube.com/watch?v=v5IJwVnTxzg",
+      "publishedAt": "2026-12-04T04:16:07.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Latent Space",
+        "OpenAI",
+        "Anthropic",
+        "Cursor",
+        "Vercel",
+        "Replit",
+        "Google",
+        "Microsoft"
+      ],
+      "createdAt": "2026-12-04T21:26:59.569Z"
+    }
+  ]
+}
