@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "days": [
     {
+      "date": "2026-12-05",
+      "title": "Issue 2026-12-05",
+      "snippetCount": 12,
+      "sourceCounts": {
+        "x": 11,
+        "podcast": 1,
+        "blog": 0
+      },
+      "generatedAt": "2026-12-06T21:14:19.579Z"
+    },
+    {
       "date": "2026-12-04",
       "title": "Issue 2026-12-04",
       "snippetCount": 14,
@@ -2103,5 +2114,5 @@
       "generatedAt": "2026-05-16T18:00:00.000Z"
     }
   ],
-  "generatedAt": "2026-12-06T00:54:42.367Z"
+  "generatedAt": "2026-12-06T21:14:19.579Z"
 }
