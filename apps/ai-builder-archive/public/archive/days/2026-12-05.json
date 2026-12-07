@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-05",
-  "generatedAt": "2026-12-06T23:16:25.166Z",
+  "generatedAt": "2026-12-07T01:07:59.203Z",
   "feedGeneratedAt": "2026-12-06T06:28:02.738Z",
   "snippets": [
     {
@@ -24,7 +24,7 @@
       "entities": [
         "Josh Woodward"
       ],
-      "createdAt": "2026-12-06T23:16:25.166Z"
+      "createdAt": "2026-12-07T01:07:59.203Z"
     },
     {
       "id": "2026-12-05-x-33069d729aae",
@@ -43,7 +43,7 @@
       "entities": [
         "Peter Yang"
       ],
-      "createdAt": "2026-12-06T23:16:25.166Z"
+      "createdAt": "2026-12-07T01:07:59.203Z"
     },
     {
       "id": "2026-12-05-x-46b017005b6c",
@@ -62,7 +62,7 @@
       "entities": [
         "Amanda Askell"
       ],
-      "createdAt": "2026-12-06T23:16:25.166Z"
+      "createdAt": "2026-12-07T01:07:59.203Z"
     },
     {
       "id": "2026-12-05-x-5f1d6c9db84f",
@@ -81,7 +81,7 @@
       "entities": [
         "Amjad Masad"
       ],
-      "createdAt": "2026-12-06T23:16:25.166Z"
+      "createdAt": "2026-12-07T01:07:59.203Z"
     },
     {
       "id": "2026-12-05-x-ac3c496030ae",
@@ -102,7 +102,7 @@
       "entities": [
         "Guillermo Rauch"
       ],
-      "createdAt": "2026-12-06T23:16:25.166Z"
+      "createdAt": "2026-12-07T01:07:59.203Z"
     },
     {
       "id": "2026-12-05-x-c7becdd748ac",
@@ -121,7 +121,7 @@
       "entities": [
         "Garry Tan"
       ],
-      "createdAt": "2026-12-06T23:16:25.166Z"
+      "createdAt": "2026-12-07T01:07:59.203Z"
     },
     {
       "id": "2026-12-05-x-438d75442204",
@@ -140,7 +140,7 @@
       "entities": [
         "Matt Turck"
       ],
-      "createdAt": "2026-12-06T23:16:25.166Z"
+      "createdAt": "2026-12-07T01:07:59.203Z"
     },
     {
       "id": "2026-12-05-x-d451447704bf",
@@ -159,7 +159,7 @@
       "entities": [
         "Nikunj Kothari"
       ],
-      "createdAt": "2026-12-06T23:16:25.166Z"
+      "createdAt": "2026-12-07T01:07:59.203Z"
     },
     {
       "id": "2026-12-05-x-91a07850f7b6",
@@ -178,7 +178,7 @@
       "entities": [
         "Peter Steinberger"
       ],
-      "createdAt": "2026-12-06T23:16:25.166Z"
+      "createdAt": "2026-12-07T01:07:59.203Z"
     },
     {
       "id": "2026-12-05-x-6ac3d820d9a7",
@@ -197,7 +197,7 @@
       "entities": [
         "Aditya Agarwal"
       ],
-      "createdAt": "2026-12-06T23:16:25.166Z"
+      "createdAt": "2026-12-07T01:07:59.203Z"
     },
     {
       "id": "2026-12-05-x-d7789d8f7df1",
@@ -217,7 +217,7 @@
         "Sam Altman",
         "Anthropic"
       ],
-      "createdAt": "2026-12-06T23:16:25.166Z"
+      "createdAt": "2026-12-07T01:07:59.203Z"
     },
     {
       "id": "2026-12-05-podcast-0632bf130b1f",
@@ -241,7 +241,7 @@
         "Claude",
         "Google"
       ],
-      "createdAt": "2026-12-06T23:16:25.166Z"
+      "createdAt": "2026-12-07T01:07:59.203Z"
     }
   ]
 }
