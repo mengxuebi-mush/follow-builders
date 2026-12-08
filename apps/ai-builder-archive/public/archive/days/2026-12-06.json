@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-08T02:55:09.044Z",
+  "feedGeneratedAt": "2026-12-07T06:39:35.422Z",
+  "snippets": [
+    {
+      "id": "2026-12-06-x-21f8350ded17",
+      "date": "2026-12-06",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on coding and models",
+      "takeaway": "🆕 The Case for AI Systems Engineering \"Software is solved\" \"Taste is the bottleneck\" \"Ambition is the bottleneck\" \"Try my skill, it changes everything\" \"Introducing NewModel, our...",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. 🆕 The Case for AI Systems Engineering \"Software is solved\" \"Taste is the bottleneck\" \"Ambition is the bottleneck\" \"Try my skill, it changes everything\" \"Introducing NewModel, our most powerful model yet\" Cool... but fundamentally unserious! AI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. new talk livestreaming now at @aiDotEngineer Sydney!",
+      "url": "https://x.com/swyx/status/2129719320594812968",
+      "publishedAt": "2026-12-06T23:27:08.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Swyx"
+      ],
+      "createdAt": "2026-12-08T02:55:09.044Z"
+    },
+    {
+      "id": "2026-12-06-x-345104b63e1a",
+      "date": "2026-12-06",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on costs and product",
+      "takeaway": "I have seen alot of politicians post about Jacky along the lines of \"my heart goes out to...\" and \"my thoughts and prayers are with...",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. I have seen alot of politicians post about Jacky along the lines of \"my heart goes out to...\" and \"my thoughts and prayers are with...\" I have not seen a single one list what specific policies they're actually going to fight for to make sure this doesn't happen again and to make NYC's subways safe. It's hard not to be disillusioned by all this.",
+      "url": "https://x.com/petergyang/status/2129785122526519305",
+      "publishedAt": "2026-12-07T03:48:37.000Z",
+      "tags": [
+        "costs",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Peter Yang"
+      ],
+      "createdAt": "2026-12-08T02:55:09.044Z"
+    },
+    {
+      "id": "2026-12-06-x-1537b3cfc9cb",
+      "date": "2026-12-06",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on ai",
+      "takeaway": "Respect to the Anything team for what they built and thank you for entrusting us with your users. To the Anything community: welcome to Replit!",
+      "summary": "Amjad Masad (amasad on X) shared 3 recent updates. Respect to the Anything team for what they built and thank you for entrusting us with your users. To the Anything community: welcome to Replit! We’re excited to have you and look forward to helping you continue building 🚀 It’s been really cool to randomly see people in NYC on @infinitemachine bikes! Self-Improving Software",
+      "url": "https://x.com/amasad/status/2129772254515143085",
+      "publishedAt": "2026-12-07T02:57:29.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Amjad Masad",
+        "Replit"
+      ],
+      "createdAt": "2026-12-08T02:55:09.044Z"
+    },
+    {
+      "id": "2026-12-06-x-8bb89b55a43a",
+      "date": "2026-12-06",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on agents and models",
+      "takeaway": "Contrary to what you'd think, the proliferation of superintelligent agents will create overwhelming abundance and free up our time.",
+      "summary": "Guillermo Rauch (rauchg on X) shared 2 recent updates. Contrary to what you'd think, the proliferation of superintelligent agents will create overwhelming abundance and free up our time. As work becomes more async, we can go back to having large families, being pro-life, and spending time with loved ones, as God willed. Local vs remote agents is a false dichotomy. Everywhere agents. 𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍 helps agents coordinate work across local, cloud and hybrid.",
+      "url": "https://x.com/rauchg/status/2129643931940147708",
+      "publishedAt": "2026-12-06T18:27:34.000Z",
+      "tags": [
+        "agents",
+        "models"
+      ],
+      "entities": [
+        "Guillermo Rauch"
+      ],
+      "createdAt": "2026-12-08T02:55:09.044Z"
+    },
+    {
+      "id": "2026-12-06-x-26107b085b86",
+      "date": "2026-12-06",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on agents and enterprise",
+      "takeaway": "Such a huge opportunity in the implementation layer of AI right now. Almost every single enterprise out there will need support in implementing AI agents, rearchitecting their...",
+      "summary": "Aaron Levie (levie on X) shared 1 recent update. Such a huge opportunity in the implementation layer of AI right now. Almost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them, and inevitably keeping up with the constantly progressing updates that keep coming.",
+      "url": "https://x.com/levie/status/2129770794431746428",
+      "publishedAt": "2026-12-07T02:51:41.000Z",
+      "tags": [
+        "agents",
+        "enterprise",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Aaron Levie"
+      ],
+      "createdAt": "2026-12-08T02:55:09.044Z"
+    },
+    {
+      "id": "2026-12-06-x-fce20f5131d4",
+      "date": "2026-12-06",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on ai",
+      "takeaway": "Virtue signal and bad outcomes in college admissions looks like this Reform the University of California system Take the red pill",
+      "summary": "Garry Tan (garrytan on X) shared 2 recent updates. Virtue signal and bad outcomes in college admissions looks like this Reform the University of California system Take the red pill",
+      "url": "https://x.com/garrytan/status/2129650315402289607",
+      "publishedAt": "2026-12-06T18:52:56.000Z",
+      "tags": [
+        "product"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2026-12-08T02:55:09.044Z"
+    },
+    {
+      "id": "2026-12-06-x-68f91fd83e8b",
+      "date": "2026-12-06",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on ai",
+      "takeaway": "Non-AI founder at a VC event",
+      "summary": "Matt Turck (mattturck on X) shared 1 recent update. Non-AI founder at a VC event",
+      "url": "https://x.com/mattturck/status/2129641116244775281",
+      "publishedAt": "2026-12-06T18:16:23.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Matt Turck"
+      ],
+      "createdAt": "2026-12-08T02:55:09.044Z"
+    },
+    {
+      "id": "2026-12-06-x-669ca3c81d51",
+      "date": "2026-12-06",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on ai",
+      "takeaway": "When it comes to video, personally I don't need AI to do the \"generation\"; it looks fake. I just need it to do \"enhancement\": just make my hair look good on bad hair days; make my...",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 1 recent update. When it comes to video, personally I don't need AI to do the \"generation\"; it looks fake. I just need it to do \"enhancement\": just make my hair look good on bad hair days; make my lighting & background look good even when I don't have a professional environment And no I don't want an avatar, I still want to be me",
+      "url": "https://x.com/zarazhangrui/status/2129636669037199598",
+      "publishedAt": "2026-12-06T17:58:43.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-08T02:55:09.044Z"
+    },
+    {
+      "id": "2026-12-06-x-b60206868aa7",
+      "date": "2026-12-06",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on coding and enterprise",
+      "takeaway": "I unfortunately don’t have time to help everyone with their pitches, and heard the fundraising experts charge an arm and leg, so decided to put Neon, Astra and Fable to work..",
+      "summary": "Nikunj Kothari (nikunj on X) shared 2 recent updates. I unfortunately don’t have time to help everyone with their pitches, and heard the fundraising experts charge an arm and leg, so decided to put Neon, Astra and Fable to work.. (Re) introducing Nock. Drop your deck or memo, get human-like feedback, fully local to your setup. Had so much fun grading a LOT of outputs over the last two weeks and having each model continuously neg each other.",
+      "url": "https://x.com/nikunj/status/2129725398141542786",
+      "publishedAt": "2026-12-06T23:51:17.000Z",
+      "tags": [
+        "coding",
+        "enterprise",
+        "models",
+        "research"
+      ],
+      "entities": [
+        "Nikunj Kothari"
+      ],
+      "createdAt": "2026-12-08T02:55:09.044Z"
+    },
+    {
+      "id": "2026-12-06-x-be21f4953da9",
+      "date": "2026-12-06",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Sam Altman",
+      "title": "Sam Altman on models and costs",
+      "takeaway": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will...",
+      "summary": "Sam Altman (sama on X) shared 1 recent update. If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+      "url": "https://x.com/sama/status/2129644484980085159",
+      "publishedAt": "2026-12-06T18:29:46.000Z",
+      "tags": [
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Sam Altman"
+      ],
+      "createdAt": "2026-12-08T02:55:09.044Z"
+    },
+    {
+      "id": "2026-12-06-podcast-488e9756f615",
+      "date": "2026-12-06",
+      "sourceType": "podcast",
+      "sourceName": "Latent Space",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "takeaway": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026. Agents can really write great kernels. Like, you know, when you're doing speculative decoding, um, and you're serving...",
+      "summary": "Agents can really write great kernels. Like, you know, when you're doing speculative decoding, um, and you're serving money requests at once, um, just, uh, the drafter proposing 100 model-- a h-100 tokens in advance, you don't get that for free now, uh, because you're competing with other requests and whatnot. I think it's like, okay, we've shifted so much of our compute budget to post-training.",
+      "url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+      "publishedAt": "2026-12-06T05:37:01.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Latent Space",
+        "OpenAI",
+        "Anthropic",
+        "Claude",
+        "Codex",
+        "Cursor",
+        "Google",
+        "Microsoft"
+      ],
+      "createdAt": "2026-12-08T02:55:09.044Z"
+    }
+  ]
+}
