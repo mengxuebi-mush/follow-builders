@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "generatedAt": "2026-12-08T04:15:56.225Z",
+  "generatedAt": "2026-12-08T05:39:43.053Z",
   "feedGeneratedAt": "2026-12-07T06:39:35.422Z",
   "snippets": [
     {
@@ -23,7 +23,7 @@
       "entities": [
         "Swyx"
       ],
-      "createdAt": "2026-12-08T04:15:56.225Z"
+      "createdAt": "2026-12-08T05:39:43.053Z"
     },
     {
       "id": "2026-12-06-x-345104b63e1a",
@@ -44,7 +44,7 @@
       "entities": [
         "Peter Yang"
       ],
-      "createdAt": "2026-12-08T04:15:56.225Z"
+      "createdAt": "2026-12-08T05:39:43.053Z"
     },
     {
       "id": "2026-12-06-x-1537b3cfc9cb",
@@ -64,7 +64,7 @@
         "Amjad Masad",
         "Replit"
       ],
-      "createdAt": "2026-12-08T04:15:56.225Z"
+      "createdAt": "2026-12-08T05:39:43.053Z"
     },
     {
       "id": "2026-12-06-x-8bb89b55a43a",
@@ -84,7 +84,7 @@
       "entities": [
         "Guillermo Rauch"
       ],
-      "createdAt": "2026-12-08T04:15:56.225Z"
+      "createdAt": "2026-12-08T05:39:43.053Z"
     },
     {
       "id": "2026-12-06-x-26107b085b86",
@@ -106,7 +106,7 @@
       "entities": [
         "Aaron Levie"
       ],
-      "createdAt": "2026-12-08T04:15:56.225Z"
+      "createdAt": "2026-12-08T05:39:43.053Z"
     },
     {
       "id": "2026-12-06-x-fce20f5131d4",
@@ -125,7 +125,7 @@
       "entities": [
         "Garry Tan"
       ],
-      "createdAt": "2026-12-08T04:15:56.225Z"
+      "createdAt": "2026-12-08T05:39:43.053Z"
     },
     {
       "id": "2026-12-06-x-68f91fd83e8b",
@@ -144,7 +144,7 @@
       "entities": [
         "Matt Turck"
       ],
-      "createdAt": "2026-12-08T04:15:56.225Z"
+      "createdAt": "2026-12-08T05:39:43.053Z"
     },
     {
       "id": "2026-12-06-x-669ca3c81d51",
@@ -163,7 +163,7 @@
       "entities": [
         "Zara Zhang"
       ],
-      "createdAt": "2026-12-08T04:15:56.225Z"
+      "createdAt": "2026-12-08T05:39:43.053Z"
     },
     {
       "id": "2026-12-06-x-b60206868aa7",
@@ -185,7 +185,7 @@
       "entities": [
         "Nikunj Kothari"
       ],
-      "createdAt": "2026-12-08T04:15:56.225Z"
+      "createdAt": "2026-12-08T05:39:43.053Z"
     },
     {
       "id": "2026-12-06-x-be21f4953da9",
@@ -205,7 +205,7 @@
       "entities": [
         "Sam Altman"
       ],
-      "createdAt": "2026-12-08T04:15:56.225Z"
+      "createdAt": "2026-12-08T05:39:43.053Z"
     },
     {
       "id": "2026-12-06-podcast-488e9756f615",
@@ -234,7 +234,7 @@
         "Google",
         "Microsoft"
       ],
-      "createdAt": "2026-12-08T04:15:56.225Z"
+      "createdAt": "2026-12-08T05:39:43.053Z"
     }
   ]
 }
