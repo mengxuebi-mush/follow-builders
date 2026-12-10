@@ -1,236 +1,324 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-08",
-  "generatedAt": "2026-12-10T05:38:12.783Z",
-  "feedGeneratedAt": "2026-12-09T06:36:01.934Z",
+  "generatedAt": "2026-12-10T06:47:03.550Z",
+  "feedGeneratedAt": "2026-12-10T06:36:18.058Z",
   "snippets": [
     {
-      "id": "2026-12-08-x-ce41d1056be1",
+      "id": "2026-12-08-x-bc7fec37611a",
       "date": "2026-12-08",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Swyx",
-      "title": "Swyx on ai",
-      "takeaway": "welcome to stage 5 of the simulation: from virtualized reality to post reality notable bench i wasnt aware of",
-      "summary": "Swyx (swyx on X) shared 3 recent updates. welcome to stage 5 of the simulation: from virtualized reality to post reality notable bench i wasnt aware of",
-      "url": "https://x.com/swyx/status/2130506787489186256",
-      "publishedAt": "2026-12-09T03:36:15.000Z",
+      "title": "Swyx on tools",
+      "takeaway": "you think you know what visual perception is and then you see the vision banana examples here where you could honestly make a case for either direction (and more; as open ended as...",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. you think you know what visual perception is and then you see the vision banana examples here where you could honestly make a case for either direction (and more; as open ended as intelligence is) There's been a big Apple podcasts algo update recently that reranks pods by listening patterns and completion rates - they recently took down their page prioritizing \"new follows\" which were gamed to shit.",
+      "url": "https://x.com/swyx/status/2130672517320949942",
+      "publishedAt": "2026-12-09T14:34:48.000Z",
       "tags": [
-        "ai"
+        "tools"
       ],
       "entities": [
         "Swyx"
       ],
-      "createdAt": "2026-12-10T05:38:12.783Z"
+      "createdAt": "2026-12-10T06:47:03.550Z"
     },
     {
-      "id": "2026-12-08-x-fdf3792c627c",
+      "id": "2026-12-08-x-c2c245e3a490",
       "date": "2026-12-08",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Josh Woodward",
-      "title": "Josh Woodward on models",
-      "takeaway": "An image experience made by people who make images So amazing team up with all of you! Nano Banana 3 x Flow = raw power for creatives Our best model yet: + transparency (top...",
-      "summary": "Josh Woodward (joshwoodward on X) shared 3 recent updates. An image experience made by people who make images So amazing team up with all of you! Nano Banana 3 x Flow = raw power for creatives Our best model yet: + transparency (top request) + object segmentation (my fav) + font color, style, control + drag-to-move + annotate-to-edit + visual understanding",
-      "url": "https://x.com/joshwoodward/status/2130430619574542407",
-      "publishedAt": "2026-12-08T22:33:35.000Z",
+      "title": "Josh Woodward on ai",
+      "takeaway": "This is crazy",
+      "summary": "Josh Woodward (joshwoodward on X) shared 1 recent update. This is crazy",
+      "url": "https://x.com/joshwoodward/status/2130769342522638603",
+      "publishedAt": "2026-12-09T20:59:33.000Z",
       "tags": [
-        "models",
         "tools"
       ],
       "entities": [
         "Josh Woodward"
       ],
-      "createdAt": "2026-12-10T05:38:12.783Z"
+      "createdAt": "2026-12-10T06:47:03.550Z"
     },
     {
-      "id": "2026-12-08-x-ccbd4b382e33",
+      "id": "2026-12-08-x-e20d803e45c3",
       "date": "2026-12-08",
       "sourceType": "x",
       "sourceName": "X",
-      "authorName": "Thibault Sottiaux",
-      "title": "Thibault Sottiaux on ai",
-      "takeaway": "Someone said \"big\" on slack, and I agree",
-      "summary": "Thibault Sottiaux (thsottiaux on X) shared 1 recent update. Someone said \"big\" on slack, and I agree",
-      "url": "https://x.com/thsottiaux/status/2130209164953841732",
-      "publishedAt": "2026-12-08T07:53:36.000Z",
+      "authorName": "Boris Cherny",
+      "title": "Boris Cherny on ai",
+      "takeaway": "In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out, and I couldn't believe it worked.",
+      "summary": "Boris Cherny (bcherny on X) shared 1 recent update. In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out, and I couldn't believe it worked. I wrote about that sandwich, my grandfather's punch cards, and where I think AI is headed for the New York Times. I'm not sure where this all goes, but I'm hopeful.",
+      "url": "https://x.com/bcherny/status/2130776914809979363",
+      "publishedAt": "2026-12-09T21:29:39.000Z",
       "tags": [
-        "coding",
         "models"
       ],
       "entities": [
-        "Thibault Sottiaux"
+        "Boris Cherny"
       ],
-      "createdAt": "2026-12-10T05:38:12.783Z"
+      "createdAt": "2026-12-10T06:47:03.550Z"
     },
     {
-      "id": "2026-12-08-x-2bc0be2525cd",
+      "id": "2026-12-08-x-0a4cda623aee",
       "date": "2026-12-08",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Peter Yang",
-      "title": "Peter Yang on agents",
-      "takeaway": "\"I rise today to honor the life of Jia Cai Jacky Liang. Jacky came to this country in pursuit of the American dream.",
-      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. \"I rise today to honor the life of Jia Cai Jacky Liang. Jacky came to this country in pursuit of the American dream. As a chef he worked six days a week for over 11 hours a day to provide for his wife, son, and mom who still does not know of his death. But Jacky had dreams of his own too.",
-      "url": "https://x.com/petergyang/status/2130488033212596679",
-      "publishedAt": "2026-12-09T02:21:44.000Z",
+      "title": "Peter Yang on coding and models",
+      "takeaway": "The bottleneck for product development now isn't code, it's human attention. I think there's been too much focus on shipping 1,000+ PRs and (yes) software factories.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. The bottleneck for product development now isn't code, it's human attention. I think there's been too much focus on shipping 1,000+ PRs and (yes) software factories. I love how @karrisaarinen's Orbit keynote focuses instead on the hard questions that haven't gotten any easier to answer: → Why was this made? → Does it solve anyone's problem? → Does it make the product better? → How do we know?",
+      "url": "https://x.com/petergyang/status/2130828048664871185",
+      "publishedAt": "2026-12-10T00:52:50.000Z",
       "tags": [
-        "agents"
+        "coding",
+        "models",
+        "product"
       ],
       "entities": [
-        "Peter Yang"
+        "Peter Yang",
+        "Claude"
       ],
-      "createdAt": "2026-12-10T05:38:12.783Z"
+      "createdAt": "2026-12-10T06:47:03.550Z"
     },
     {
-      "id": "2026-12-08-x-e2760c046fab",
+      "id": "2026-12-08-x-d388398a19e9",
       "date": "2026-12-08",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Nan Yu",
-      "title": "Nan Yu on agents and product",
-      "takeaway": "as agents get smarter, software should get dumber. the biggest test of incumbents is whether they are willing to drop features that were loved by legacy users",
-      "summary": "Nan Yu (thenanyu on X) shared 1 recent update. as agents get smarter, software should get dumber. the biggest test of incumbents is whether they are willing to drop features that were loved by legacy users",
-      "url": "https://x.com/thenanyu/status/2130479161462673828",
-      "publishedAt": "2026-12-09T01:46:29.000Z",
+      "title": "Nan Yu on ai",
+      "takeaway": "TIL I dont have a real job",
+      "summary": "Nan Yu (thenanyu on X) shared 1 recent update. TIL I dont have a real job",
+      "url": "https://x.com/thenanyu/status/2130568202547839252",
+      "publishedAt": "2026-12-09T07:40:18.000Z",
       "tags": [
-        "agents",
-        "coding",
-        "product"
+        "coding"
       ],
       "entities": [
         "Nan Yu"
       ],
-      "createdAt": "2026-12-10T05:38:12.783Z"
+      "createdAt": "2026-12-10T06:47:03.550Z"
     },
     {
-      "id": "2026-12-08-x-a2815e6f96a9",
+      "id": "2026-12-08-x-f27a187b3e90",
       "date": "2026-12-08",
       "sourceType": "x",
       "sourceName": "X",
-      "authorName": "Amjad Masad",
-      "title": "Amjad Masad on costs",
-      "takeaway": "The Mechanical Turk “Knuth has paid out checks for $2.56 for every error reported in his books. Uncovering a single rare mistake and receiving one of these payments was a badge of...",
-      "summary": "Amjad Masad (amasad on X) shared 3 recent updates. The Mechanical Turk “Knuth has paid out checks for $2.56 for every error reported in his books. Uncovering a single rare mistake and receiving one of these payments was a badge of honor for a select group of computer science students. From about May of this year, instead of the usual trickle, Knuth started receiving more and more emails. One had 17 errors attached, another 91 errors. Then over two hundred.",
-      "url": "https://x.com/amasad/status/2130353443886035236",
-      "publishedAt": "2026-12-08T17:26:55.000Z",
+      "authorName": "Amanda Askell",
+      "title": "Amanda Askell on ai",
+      "takeaway": "I think we should jointly agree to a moratorium on all personal and interpersonal problems until this whole AI thing is sorted.",
+      "summary": "Amanda Askell (AmandaAskell on X) shared 1 recent update. I think we should jointly agree to a moratorium on all personal and interpersonal problems until this whole AI thing is sorted.",
+      "url": "https://x.com/AmandaAskell/status/2130754218630041755",
+      "publishedAt": "2026-12-09T19:59:27.000Z",
       "tags": [
-        "costs"
+        "ai"
       ],
       "entities": [
-        "Amjad Masad"
+        "Amanda Askell"
       ],
-      "createdAt": "2026-12-10T05:38:12.783Z"
+      "createdAt": "2026-12-10T06:47:03.550Z"
     },
     {
-      "id": "2026-12-08-x-7d788b747ce3",
+      "id": "2026-12-08-x-6aa35ac4df77",
       "date": "2026-12-08",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Guillermo Rauch",
-      "title": "Guillermo Rauch on ai",
-      "takeaway": "The best is yet to come. You’ve heard that before, because of our incredible collective progress over the past 100+ years.",
-      "summary": "Guillermo Rauch (rauchg on X) shared 3 recent updates. The best is yet to come. You’ve heard that before, because of our incredible collective progress over the past 100+ years. What’s different now is just how much faster the best will come. Kimi mogged Kimi Jolly release",
-      "url": "https://x.com/rauchg/status/2130417230668325326",
-      "publishedAt": "2026-12-08T21:40:23.000Z",
+      "title": "Guillermo Rauch on agents and costs",
+      "takeaway": " Apple has joined Google Chrome in deprecating ECDSA P-256 keys for certificate authorities (CAs) on a very short timeline: Mar 15, 2027.",
+      "summary": "Guillermo Rauch (rauchg on X) shared 3 recent updates.  Apple has joined Google Chrome in deprecating ECDSA P-256 keys for certificate authorities (CAs) on a very short timeline: Mar 15, 2027. After that date, Apple devices trying to visit affected websites (or connect from iOS/macOS apps) will hit a security error and refuse to connect, just like Chrome. Vercel is already rolling out P-384 certs automatically to have you covered well before this date.",
+      "url": "https://x.com/rauchg/status/2130844732251324793",
+      "publishedAt": "2026-12-10T01:59:08.000Z",
       "tags": [
-        "ai"
+        "agents",
+        "costs",
+        "tools"
       ],
       "entities": [
-        "Guillermo Rauch"
+        "Guillermo Rauch",
+        "Vercel",
+        "Google"
       ],
-      "createdAt": "2026-12-10T05:38:12.783Z"
+      "createdAt": "2026-12-10T06:47:03.550Z"
     },
     {
-      "id": "2026-12-08-x-499930d23e74",
+      "id": "2026-12-08-x-c91a0e4c44b2",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Ryo Lu",
+      "title": "Ryo Lu on coding and models",
+      "takeaway": "custom views are now in Notion! i prototyped this back in 2024 with Cursor and Claude 3.5. defining your own views with code was one of the last missing lego blocks in the Notion...",
+      "summary": "Ryo Lu (ryolu_ on X) shared 1 recent update. custom views are now in Notion! i prototyped this back in 2024 with Cursor and Claude 3.5. defining your own views with code was one of the last missing lego blocks in the Notion universe. long overdue, glad it’s here 💛",
+      "url": "https://x.com/ryolu_/status/2130575864945602692",
+      "publishedAt": "2026-12-09T08:10:45.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Ryo Lu",
+        "Claude",
+        "Cursor"
+      ],
+      "createdAt": "2026-12-10T06:47:03.550Z"
+    },
+    {
+      "id": "2026-12-08-x-e920d9566d4e",
       "date": "2026-12-08",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Garry Tan",
-      "title": "Garry Tan on agents",
-      "takeaway": "Time to lock in At the dawn of superintelligence it is a true gift to bring these capabilities to government My favorite magic word to my agents these days is “skillify” If I want...",
-      "summary": "Garry Tan (garrytan on X) shared 3 recent updates. Time to lock in At the dawn of superintelligence it is a true gift to bring these capabilities to government My favorite magic word to my agents these days is “skillify” If I want the agent to do something better, it will remember it in its skill file and just do it like that from now on In-context learning is the most underrated thing any plain user of AI can use 1000x more So simple and so good PS agent swarms are...",
-      "url": "https://x.com/garrytan/status/2130340826526220606",
-      "publishedAt": "2026-12-08T16:36:47.000Z",
+      "title": "Garry Tan on coding and costs",
+      "takeaway": "It's not fashionable in media circles to cover crimes against Asian-Americans. SF Bay Area legacy media is notorious for this even though we are a large minority of the population.",
+      "summary": "Garry Tan (garrytan on X) shared 3 recent updates. It's not fashionable in media circles to cover crimes against Asian-Americans. SF Bay Area legacy media is notorious for this even though we are a large minority of the population. Our safety and our lives are not a matter of fashion. We won't stand for it.",
+      "url": "https://x.com/garrytan/status/2130826530112864439",
+      "publishedAt": "2026-12-10T00:46:48.000Z",
       "tags": [
-        "agents",
-        "product"
+        "coding",
+        "costs",
+        "product",
+        "research"
       ],
       "entities": [
         "Garry Tan"
       ],
-      "createdAt": "2026-12-10T05:38:12.783Z"
+      "createdAt": "2026-12-10T06:47:03.550Z"
     },
     {
-      "id": "2026-12-08-x-d1352b93a082",
+      "id": "2026-12-08-x-fbbc7987ad3c",
       "date": "2026-12-08",
       "sourceType": "x",
       "sourceName": "X",
-      "authorName": "Zara Zhang",
-      "title": "Zara Zhang on agents and product",
-      "takeaway": "Looking to talk to friends who - are heavy Pinterest users; love collecting visual inspirations on pinterest/twitter bookmarks - are not professional designers - want to elevate...",
-      "summary": "Zara Zhang (zarazhangrui on X) shared 3 recent updates. Looking to talk to friends who - are heavy Pinterest users; love collecting visual inspirations on pinterest/twitter bookmarks - are not professional designers - want to elevate the looks of stuff you create with AI pls DM me; thanks!",
-      "url": "https://x.com/zarazhangrui/status/2130449822192992365",
-      "publishedAt": "2026-12-08T23:49:54.000Z",
-      "tags": [
-        "agents",
-        "product",
-        "tools"
-      ],
-      "entities": [
-        "Zara Zhang"
-      ],
-      "createdAt": "2026-12-10T05:38:12.783Z"
-    },
-    {
-      "id": "2026-12-08-x-83069558e7ad",
-      "date": "2026-12-08",
-      "sourceType": "x",
-      "sourceName": "X",
-      "authorName": "Dan Shipper",
-      "title": "Dan Shipper on ai",
-      "takeaway": "lfg many such cases",
-      "summary": "Dan Shipper (danshipper on X) shared 2 recent updates. lfg many such cases",
-      "url": "https://x.com/danshipper/status/2130465841376604569",
-      "publishedAt": "2026-12-09T00:53:33.000Z",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on ai",
+      "takeaway": "For anyone confused: Nscale (AI infra) is not buying Anyscale (AI infra) unlike Scale (AI Infra) which was acquired, while Scaleway (AI infra) is European like Nscale.",
+      "summary": "Matt Turck (mattturck on X) shared 1 recent update. For anyone confused: Nscale (AI infra) is not buying Anyscale (AI infra) unlike Scale (AI Infra) which was acquired, while Scaleway (AI infra) is European like Nscale. Hope this clears things up!",
+      "url": "https://x.com/mattturck/status/2130824300663800100",
+      "publishedAt": "2026-12-10T00:37:56.000Z",
       "tags": [
         "ai"
       ],
       "entities": [
-        "Dan Shipper"
+        "Matt Turck"
       ],
-      "createdAt": "2026-12-10T05:38:12.783Z"
+      "createdAt": "2026-12-10T06:47:03.550Z"
     },
     {
-      "id": "2026-12-08-x-36c879f388db",
+      "id": "2026-12-08-x-502fbb896d27",
       "date": "2026-12-08",
       "sourceType": "x",
       "sourceName": "X",
-      "authorName": "Claude",
-      "title": "Claude on models and tools",
-      "takeaway": "With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved.",
-      "summary": "Claude (claudeai on X) shared 2 recent updates. With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved. Available on all Claude plans in the US. Set up your QuickBooks account, connect your banks and cards, and bring in your sales from Shopify, PayPal, Stripe, and Square. Learn more:",
-      "url": "https://x.com/claudeai/status/2130290328305565878",
-      "publishedAt": "2026-12-08T13:16:07.000Z",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on costs and research",
+      "takeaway": "My favorite prompt when trying to craft the right text at the end of an essay.. “read it out aloud, make sure every sentence sings.",
+      "summary": "Nikunj Kothari (nikunj on X) shared 1 recent update. My favorite prompt when trying to craft the right text at the end of an essay.. “read it out aloud, make sure every sentence sings. tell me where it doesn’t” In my limited evals, it works soooo much better than anything else to help it get the right message across. Even though it does feel mighty absurd that I’m asking a computer to do it “aloud” and understand what “sings” means 😅",
+      "url": "https://x.com/nikunj/status/2130565589131477298",
+      "publishedAt": "2026-12-09T07:29:55.000Z",
+      "tags": [
+        "costs",
+        "research"
+      ],
+      "entities": [
+        "Nikunj Kothari"
+      ],
+      "createdAt": "2026-12-10T06:47:03.550Z"
+    },
+    {
+      "id": "2026-12-08-x-1599cfcee6c8",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Steinberger",
+      "title": "Peter Steinberger on agents",
+      "takeaway": "Kudos to the Google AI folks for opening up their sub!! My agent usually finds and recommends a different vendor and just gets it done. Their loss.",
+      "summary": "Peter Steinberger (steipete on X) shared 3 recent updates. Kudos to the Google AI folks for opening up their sub!! My agent usually finds and recommends a different vendor and just gets it done. Their loss. every AI must be registered with the Turing Registry",
+      "url": "https://x.com/steipete/status/2130803316179484681",
+      "publishedAt": "2026-12-09T23:14:33.000Z",
+      "tags": [
+        "agents"
+      ],
+      "entities": [
+        "Peter Steinberger",
+        "Google"
+      ],
+      "createdAt": "2026-12-10T06:47:03.550Z"
+    },
+    {
+      "id": "2026-12-08-x-bce1a3ab21e7",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on models and tools",
+      "takeaway": "new frontier experiment! Can AI Detect Slop Chop? Slop chop is the signature flaw of AI-generated writing where every individual sentence sounds crisp and polished, but the...",
+      "summary": "Dan Shipper (danshipper on X) shared 2 recent updates. new frontier experiment! Can AI Detect Slop Chop? Slop chop is the signature flaw of AI-generated writing where every individual sentence sounds crisp and polished, but the sentences don't actually follow from one another. We asked, can AI detect it? Answer: Yes. But the method might surprise you: new frontier experiment: Can AI cover its tracks?",
+      "url": "https://x.com/danshipper/status/2130712074187657332",
+      "publishedAt": "2026-12-09T17:11:59.000Z",
       "tags": [
         "models",
         "tools"
       ],
       "entities": [
-        "Claude"
+        "Dan Shipper"
       ],
-      "createdAt": "2026-12-10T05:38:12.783Z"
+      "createdAt": "2026-12-10T06:47:03.550Z"
     },
     {
-      "id": "2026-12-08-podcast-4e951ba2ae2f",
+      "id": "2026-12-08-x-16c4d2b6d11f",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aditya Agarwal",
+      "title": "Aditya Agarwal on ai",
+      "takeaway": "Moby is built for job sites. It even wears work boots. Nobody in robotics turns dollars into shipped machines like Wei and the @NobleMachines team.",
+      "summary": "Aditya Agarwal (adityaag on X) shared 3 recent updates. Moby is built for job sites. It even wears work boots. Nobody in robotics turns dollars into shipped machines like Wei and the @NobleMachines team. Proud supporters @spc @NobleMachines @spc More on why we invested",
+      "url": "https://x.com/adityaag/status/2130787575648710656",
+      "publishedAt": "2026-12-09T22:12:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Aditya Agarwal"
+      ],
+      "createdAt": "2026-12-10T06:47:03.550Z"
+    },
+    {
+      "id": "2026-12-08-x-373221020b70",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Claude",
+      "title": "Claude on enterprise and models",
+      "takeaway": "Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.",
+      "summary": "Claude (claudeai on X) shared 3 recent updates. Introducing Explore, a new page in Claude for finding artifacts people share and making your own version. Companies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one. In beta on web and desktop. The public page has ideas from Anthropic and other creators, like a card your whole team can sign, or a garden that grows when a teammate gets a shout-out in Slack.",
+      "url": "https://x.com/claudeai/status/2130738235211129256",
+      "publishedAt": "2026-12-09T18:55:57.000Z",
+      "tags": [
+        "enterprise",
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Claude",
+        "Anthropic"
+      ],
+      "createdAt": "2026-12-10T06:47:03.550Z"
+    },
+    {
+      "id": "2026-12-08-podcast-3b8b8cf0196d",
       "date": "2026-12-08",
       "sourceType": "podcast",
-      "sourceName": "Latent Space",
-      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-      "takeaway": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify. you get access to 100,000 of services because, like, if, if we want agents to, to, to complete ever longer jobs and more...",
-      "summary": "you get access to 100,000 of services because, like, if, if we want agents to, to, to complete ever longer jobs and more complicated ones, uh, at some point we'll have to give them money and, uh, some, uh, like, economic autonomy. And, uh, so we started in web data, so most of, most of the use cases will be still around web data, sort of which is like sort of like input into your workflows, you know. And we believe, like, the marketplace model can work well for, for web data.",
-      "url": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "sourceName": "AI & I by Every",
+      "title": "Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In",
+      "takeaway": "Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In. And so he decided to start this company, Sail Research, last fall to tackle and build infrastructure specially purposed for...",
+      "summary": "And so he decided to start this company, Sail Research, last fall to tackle and build infrastructure specially purposed for agents. I do think that when we talk to the users of companies like Harvey or Pace and Insurance Regal, they're getting a lot of value from tokens today. And then what really happens is someone buys that from you, and then they simplify it down, simplify it down, effectively into a WeWorking model where it's like, okay, if you're a developer, like a VC-backed startup, you're not going to have...",
+      "url": "https://www.youtube.com/watch?v=qnMXWDf4_lQ",
+      "publishedAt": "2026-12-09T17:00:24.000Z",
       "tags": [
         "agents",
         "coding",
@@ -239,11 +327,11 @@
         "costs"
       ],
       "entities": [
-        "Latent Space",
-        "Claude",
-        "Box"
+        "AI & I by Every",
+        "Anthropic",
+        "Claude"
       ],
-      "createdAt": "2026-12-10T05:38:12.783Z"
+      "createdAt": "2026-12-10T06:47:03.550Z"
     }
   ]
 }
