@@ -1,7 +1,248 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:03:41.424Z",
+  "generatedAt": "2026-12-10T04:03:01.041Z",
   "snippets": [
+    {
+      "id": "2026-12-08-x-ce41d1056be1",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on ai",
+      "takeaway": "welcome to stage 5 of the simulation: from virtualized reality to post reality notable bench i wasnt aware of",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. welcome to stage 5 of the simulation: from virtualized reality to post reality notable bench i wasnt aware of",
+      "url": "https://x.com/swyx/status/2130506787489186256",
+      "publishedAt": "2026-12-09T03:36:15.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Swyx"
+      ],
+      "createdAt": "2026-12-10T04:03:01.041Z"
+    },
+    {
+      "id": "2026-12-08-x-fdf3792c627c",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Josh Woodward",
+      "title": "Josh Woodward on models",
+      "takeaway": "An image experience made by people who make images So amazing team up with all of you! Nano Banana 3 x Flow = raw power for creatives Our best model yet: + transparency (top...",
+      "summary": "Josh Woodward (joshwoodward on X) shared 3 recent updates. An image experience made by people who make images So amazing team up with all of you! Nano Banana 3 x Flow = raw power for creatives Our best model yet: + transparency (top request) + object segmentation (my fav) + font color, style, control + drag-to-move + annotate-to-edit + visual understanding",
+      "url": "https://x.com/joshwoodward/status/2130430619574542407",
+      "publishedAt": "2026-12-08T22:33:35.000Z",
+      "tags": [
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Josh Woodward"
+      ],
+      "createdAt": "2026-12-10T04:03:01.041Z"
+    },
+    {
+      "id": "2026-12-08-x-ccbd4b382e33",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on ai",
+      "takeaway": "Someone said \"big\" on slack, and I agree",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 1 recent update. Someone said \"big\" on slack, and I agree",
+      "url": "https://x.com/thsottiaux/status/2130209164953841732",
+      "publishedAt": "2026-12-08T07:53:36.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thibault Sottiaux"
+      ],
+      "createdAt": "2026-12-10T04:03:01.041Z"
+    },
+    {
+      "id": "2026-12-08-x-2bc0be2525cd",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on agents",
+      "takeaway": "\"I rise today to honor the life of Jia Cai Jacky Liang. Jacky came to this country in pursuit of the American dream.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. \"I rise today to honor the life of Jia Cai Jacky Liang. Jacky came to this country in pursuit of the American dream. As a chef he worked six days a week for over 11 hours a day to provide for his wife, son, and mom who still does not know of his death. But Jacky had dreams of his own too.",
+      "url": "https://x.com/petergyang/status/2130488033212596679",
+      "publishedAt": "2026-12-09T02:21:44.000Z",
+      "tags": [
+        "agents"
+      ],
+      "entities": [
+        "Peter Yang"
+      ],
+      "createdAt": "2026-12-10T04:03:01.041Z"
+    },
+    {
+      "id": "2026-12-08-x-e2760c046fab",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nan Yu",
+      "title": "Nan Yu on agents and product",
+      "takeaway": "as agents get smarter, software should get dumber. the biggest test of incumbents is whether they are willing to drop features that were loved by legacy users",
+      "summary": "Nan Yu (thenanyu on X) shared 1 recent update. as agents get smarter, software should get dumber. the biggest test of incumbents is whether they are willing to drop features that were loved by legacy users",
+      "url": "https://x.com/thenanyu/status/2130479161462673828",
+      "publishedAt": "2026-12-09T01:46:29.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "product"
+      ],
+      "entities": [
+        "Nan Yu"
+      ],
+      "createdAt": "2026-12-10T04:03:01.041Z"
+    },
+    {
+      "id": "2026-12-08-x-a2815e6f96a9",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on costs",
+      "takeaway": "The Mechanical Turk “Knuth has paid out checks for $2.56 for every error reported in his books. Uncovering a single rare mistake and receiving one of these payments was a badge of...",
+      "summary": "Amjad Masad (amasad on X) shared 3 recent updates. The Mechanical Turk “Knuth has paid out checks for $2.56 for every error reported in his books. Uncovering a single rare mistake and receiving one of these payments was a badge of honor for a select group of computer science students. From about May of this year, instead of the usual trickle, Knuth started receiving more and more emails. One had 17 errors attached, another 91 errors. Then over two hundred.",
+      "url": "https://x.com/amasad/status/2130353443886035236",
+      "publishedAt": "2026-12-08T17:26:55.000Z",
+      "tags": [
+        "costs"
+      ],
+      "entities": [
+        "Amjad Masad"
+      ],
+      "createdAt": "2026-12-10T04:03:01.041Z"
+    },
+    {
+      "id": "2026-12-08-x-7d788b747ce3",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on ai",
+      "takeaway": "The best is yet to come. You’ve heard that before, because of our incredible collective progress over the past 100+ years.",
+      "summary": "Guillermo Rauch (rauchg on X) shared 3 recent updates. The best is yet to come. You’ve heard that before, because of our incredible collective progress over the past 100+ years. What’s different now is just how much faster the best will come. Kimi mogged Kimi Jolly release",
+      "url": "https://x.com/rauchg/status/2130417230668325326",
+      "publishedAt": "2026-12-08T21:40:23.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Guillermo Rauch"
+      ],
+      "createdAt": "2026-12-10T04:03:01.041Z"
+    },
+    {
+      "id": "2026-12-08-x-499930d23e74",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on agents",
+      "takeaway": "Time to lock in At the dawn of superintelligence it is a true gift to bring these capabilities to government My favorite magic word to my agents these days is “skillify” If I want...",
+      "summary": "Garry Tan (garrytan on X) shared 3 recent updates. Time to lock in At the dawn of superintelligence it is a true gift to bring these capabilities to government My favorite magic word to my agents these days is “skillify” If I want the agent to do something better, it will remember it in its skill file and just do it like that from now on In-context learning is the most underrated thing any plain user of AI can use 1000x more So simple and so good PS agent swarms are...",
+      "url": "https://x.com/garrytan/status/2130340826526220606",
+      "publishedAt": "2026-12-08T16:36:47.000Z",
+      "tags": [
+        "agents",
+        "product"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2026-12-10T04:03:01.041Z"
+    },
+    {
+      "id": "2026-12-08-x-d1352b93a082",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on agents and product",
+      "takeaway": "Looking to talk to friends who - are heavy Pinterest users; love collecting visual inspirations on pinterest/twitter bookmarks - are not professional designers - want to elevate...",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 3 recent updates. Looking to talk to friends who - are heavy Pinterest users; love collecting visual inspirations on pinterest/twitter bookmarks - are not professional designers - want to elevate the looks of stuff you create with AI pls DM me; thanks!",
+      "url": "https://x.com/zarazhangrui/status/2130449822192992365",
+      "publishedAt": "2026-12-08T23:49:54.000Z",
+      "tags": [
+        "agents",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-10T04:03:01.041Z"
+    },
+    {
+      "id": "2026-12-08-x-83069558e7ad",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on ai",
+      "takeaway": "lfg many such cases",
+      "summary": "Dan Shipper (danshipper on X) shared 2 recent updates. lfg many such cases",
+      "url": "https://x.com/danshipper/status/2130465841376604569",
+      "publishedAt": "2026-12-09T00:53:33.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Dan Shipper"
+      ],
+      "createdAt": "2026-12-10T04:03:01.041Z"
+    },
+    {
+      "id": "2026-12-08-x-36c879f388db",
+      "date": "2026-12-08",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Claude",
+      "title": "Claude on models and tools",
+      "takeaway": "With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved.",
+      "summary": "Claude (claudeai on X) shared 2 recent updates. With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved. Available on all Claude plans in the US. Set up your QuickBooks account, connect your banks and cards, and bring in your sales from Shopify, PayPal, Stripe, and Square. Learn more:",
+      "url": "https://x.com/claudeai/status/2130290328305565878",
+      "publishedAt": "2026-12-08T13:16:07.000Z",
+      "tags": [
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Claude"
+      ],
+      "createdAt": "2026-12-10T04:03:01.041Z"
+    },
+    {
+      "id": "2026-12-08-podcast-4e951ba2ae2f",
+      "date": "2026-12-08",
+      "sourceType": "podcast",
+      "sourceName": "Latent Space",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "takeaway": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify. you get access to 100,000 of services because, like, if, if we want agents to, to, to complete ever longer jobs and more...",
+      "summary": "you get access to 100,000 of services because, like, if, if we want agents to, to, to complete ever longer jobs and more complicated ones, uh, at some point we'll have to give them money and, uh, some, uh, like, economic autonomy. And, uh, so we started in web data, so most of, most of the use cases will be still around web data, sort of which is like sort of like input into your workflows, you know. And we believe, like, the marketplace model can work well for, for web data.",
+      "url": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Latent Space",
+        "Claude",
+        "Box"
+      ],
+      "createdAt": "2026-12-10T04:03:01.041Z"
+    },
     {
       "id": "2026-12-07-x-79f16cb05877",
       "date": "2026-12-07",
