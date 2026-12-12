@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-10",
-  "generatedAt": "2026-12-11T09:40:23.661Z",
+  "generatedAt": "2026-12-12T06:28:51.342Z",
   "feedGeneratedAt": "2026-12-11T06:35:26.175Z",
   "snippets": [
     {
@@ -21,7 +21,7 @@
       "entities": [
         "Swyx"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-1107637dd447",
@@ -40,7 +40,7 @@
       "entities": [
         "Josh Woodward"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-1f0156595ffc",
@@ -63,7 +63,7 @@
         "Boris Cherny",
         "Claude"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-f507b93878f2",
@@ -83,7 +83,7 @@
       "entities": [
         "Thibault Sottiaux"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-c40bc23930b8",
@@ -104,7 +104,7 @@
       "entities": [
         "Peter Yang"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-ff65a7ab0065",
@@ -126,7 +126,7 @@
         "Nan Yu",
         "Codex"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-d0d93ea57265",
@@ -145,7 +145,7 @@
       "entities": [
         "Madhu Guru"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-b81bc977e5c3",
@@ -165,7 +165,7 @@
         "Amjad Masad",
         "Replit"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-ad70f3c493ca",
@@ -189,7 +189,7 @@
         "Guillermo Rauch",
         "Vercel"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-9e627dcfe870",
@@ -211,7 +211,7 @@
       "entities": [
         "Aaron Levie"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-09eef1141410",
@@ -231,7 +231,7 @@
       "entities": [
         "Garry Tan"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-acbb32900e8d",
@@ -255,7 +255,7 @@
         "Matt Turck",
         "Microsoft"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-bc47c59de7da",
@@ -274,7 +274,7 @@
       "entities": [
         "Nikunj Kothari"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-91cece1afec3",
@@ -293,7 +293,7 @@
       "entities": [
         "Peter Steinberger"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-e00f0dcc08d3",
@@ -313,7 +313,7 @@
       "entities": [
         "Dan Shipper"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-x-4a6a4ebe78f0",
@@ -336,7 +336,7 @@
       "entities": [
         "Claude"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     },
     {
       "id": "2026-12-10-podcast-27b62873d498",
@@ -362,7 +362,7 @@
         "Codex",
         "Google"
       ],
-      "createdAt": "2026-12-11T09:40:23.661Z"
+      "createdAt": "2026-12-12T06:28:51.342Z"
     }
   ]
 }
