@@ -1,7 +1,397 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T07:37:19.404Z",
+  "generatedAt": "2026-12-12T08:41:58.293Z",
   "snippets": [
+    {
+      "id": "2026-12-11-x-261fd5e4ac65",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on ai",
+      "takeaway": "our ai tracker is here @pangram few more takes, mostly slop - - - slop has always existed, the game is finding the signal review drive",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. our ai tracker is here @pangram few more takes, mostly slop - - - slop has always existed, the game is finding the signal review drive",
+      "url": "https://x.com/swyx/status/2131522834652692482",
+      "publishedAt": "2026-12-11T22:53:40.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Swyx"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-9ce778b4d629",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on models and tools",
+      "takeaway": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 3 recent updates. Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11. Two reasons to celebrate. Reset lands by 8pm PST. Enjoy. Happy GPT-6.3 Astra day. Reset landed. GPT-6.3 Astra answers well to time-based constraints.",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "publishedAt": "2026-12-11T21:00:18.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Thibault Sottiaux",
+        "OpenAI"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-604e29b13a3e",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on tools",
+      "takeaway": "Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes from the GTA 6 trailer using threeJS and Blender.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes from the GTA 6 trailer using threeJS and Blender. I pointed it to the video trailer itself, set it to extra high, and gave it 5 revision attempts. Here's a side by side collage. It's decent but I was expecting better. Any tips? Am I doing something wrong?",
+      "url": "https://x.com/petergyang/status/2131582821026369825",
+      "publishedAt": "2026-12-12T02:52:02.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Peter Yang"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-0e51feb7d5a6",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nan Yu",
+      "title": "Nan Yu on coding and models",
+      "takeaway": "old gf and new gf are friends At this point, the model is good enough where the most effective way to distribute single-player software is to send someone a pretty complete...",
+      "summary": "Nan Yu (thenanyu on X) shared 2 recent updates. old gf and new gf are friends At this point, the model is good enough where the most effective way to distribute single-player software is to send someone a pretty complete specification and just have their codex build it on their machine for them. If they don't like exactly how it works out of the box, just prompt a couple of times and customize to their needs.",
+      "url": "https://x.com/thenanyu/status/2131495587371712803",
+      "publishedAt": "2026-12-11T21:05:23.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Nan Yu",
+        "Codex",
+        "Box"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-7245a8c4c1b4",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Madhu Guru",
+      "title": "Madhu Guru on agents",
+      "takeaway": "How to write docs in 2026: Based: Dump your thoughts into AI. Kick off multiple parallel agents. Give increasingly nitpicky feedback.",
+      "summary": "Madhu Guru (realmadhuguru on X) shared 1 recent update. How to write docs in 2026: Based: Dump your thoughts into AI. Kick off multiple parallel agents. Give increasingly nitpicky feedback. 3 days and 50 versions later, give up and write the doc yourself. Tell everyone a fleet of agents did the heavy lifting. Cringe: Open an empty doc. Stare at it. Write every word yourself. Feel stuck. Fight through it. Finish in a day. Get called a boomer.",
+      "url": "https://x.com/realmadhuguru/status/2131527015643902347",
+      "publishedAt": "2026-12-11T23:10:17.000Z",
+      "tags": [
+        "agents"
+      ],
+      "entities": [
+        "Madhu Guru"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-2d4fe6dad9d8",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thariq",
+      "title": "Thariq on ai",
+      "takeaway": "you have to start somewhere This definitely exists in SF but it's centered towards very specific communities and I would love to see more diversity of people serving more diverse...",
+      "summary": "Thariq (trq212 on X) shared 3 recent updates. you have to start somewhere This definitely exists in SF but it's centered towards very specific communities and I would love to see more diversity of people serving more diverse causes and communities. If you have friends you think would be excellent at this, you should encourage them and back them.",
+      "url": "https://x.com/trq212/status/2131588023511032238",
+      "publishedAt": "2026-12-12T03:12:42.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thariq"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-16caa45ff583",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Google Labs",
+      "title": "Google Labs on tools",
+      "takeaway": "Did you know that anyone can experience Project Genie live? No subscription or invite required! Just sign in, drop into a live session, and help steer events in real time...",
+      "summary": "Google Labs (GoogleLabs on X) shared 1 recent update. Did you know that anyone can experience Project Genie live? No subscription or invite required! Just sign in, drop into a live session, and help steer events in real time alongside others. Ready to host your own? Google AI Ultra subscribers can pick from the livestream apps and go live today. Try it today:",
+      "url": "https://x.com/GoogleLabs/status/2131529602875174973",
+      "publishedAt": "2026-12-11T23:20:33.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Google Labs",
+        "Google"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-9f81ad85f9da",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on enterprise and models",
+      "takeaway": "I have an ML project that hit a plateau, and the models from the last 3 generations made no progress, but 6.3 Astra finally broke through!",
+      "summary": "Amjad Masad (amasad on X) shared 2 recent updates. I have an ML project that hit a plateau, and the models from the last 3 generations made no progress, but 6.3 Astra finally broke through! We’re always working to find our customers the best token at the cheapest price.",
+      "url": "https://x.com/amasad/status/2131534965041205721",
+      "publishedAt": "2026-12-11T23:41:52.000Z",
+      "tags": [
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Amjad Masad"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-82578dd6fedf",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on research",
+      "takeaway": "The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get.",
+      "summary": "Guillermo Rauch (rauchg on X) shared 2 recent updates. The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get. Remember when people questioned whether AI for coding was was worth it? 😁 Pepperidge farm remembers… Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia & Dalian University. Absolutely incredible open research contribution by @AnkaHeChen.",
+      "url": "https://x.com/rauchg/status/2131440812827525386",
+      "publishedAt": "2026-12-11T17:27:44.000Z",
+      "tags": [
+        "research"
+      ],
+      "entities": [
+        "Guillermo Rauch",
+        "Vercel"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-75601b389614",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Alex Albert",
+      "title": "Alex Albert on ai",
+      "takeaway": "They let me host a podcast If you could ask anyone at Anthropic one question, what would it be? Hard ones welcome Reply here or send a voice note to podcast at anthropic dot com...",
+      "summary": "Alex Albert (alexalbert__ on X) shared 2 recent updates. They let me host a podcast If you could ask anyone at Anthropic one question, what would it be? Hard ones welcome Reply here or send a voice note to podcast at anthropic dot com and you might end up on the show listen to the first episodes wherever you get your pods",
+      "url": "https://x.com/alexalbert__/status/2131429731061146017",
+      "publishedAt": "2026-12-11T16:43:42.000Z",
+      "tags": [
+        "research"
+      ],
+      "entities": [
+        "Alex Albert",
+        "Anthropic"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-e3152e3ab9f2",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on agents and coding",
+      "takeaway": "GPT-6.3 Astra is another insane jump in model progress across a variety of domains. The biggest implication from Astra (and the latest class of models) is that anything adjacent...",
+      "summary": "Aaron Levie (levie on X) shared 2 recent updates. GPT-6.3 Astra is another insane jump in model progress across a variety of domains. The biggest implication from Astra (and the latest class of models) is that anything adjacent to coding is going to be in for a major step up in acceleration. We tend to think of progress in code as just being related to software engineering tasks.",
+      "url": "https://x.com/levie/status/2131487204321202420",
+      "publishedAt": "2026-12-11T20:32:05.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "models",
+        "costs",
+        "product"
+      ],
+      "entities": [
+        "Aaron Levie"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-af0e01604800",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on agents",
+      "takeaway": "Protect general purpose technologies against monopoly capture, and every American wins Capy Captains changed the way I even understand how my software factory can work It is...",
+      "summary": "Garry Tan (garrytan on X) shared 3 recent updates. Protect general purpose technologies against monopoly capture, and every American wins Capy Captains changed the way I even understand how my software factory can work It is almost certainly SOTA for what it can do for your agentic coding ghardwarestack is coming :-)",
+      "url": "https://x.com/garrytan/status/2131531718616400305",
+      "publishedAt": "2026-12-11T23:28:58.000Z",
+      "tags": [
+        "agents",
+        "product"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-71426a719771",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on ai",
+      "takeaway": "New level of success in tech unlocked: are you even adorable",
+      "summary": "Matt Turck (mattturck on X) shared 1 recent update. New level of success in tech unlocked: are you even adorable",
+      "url": "https://x.com/mattturck/status/2131484834409111726",
+      "publishedAt": "2026-12-11T20:22:40.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Matt Turck"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-ff038897a57d",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on ai",
+      "takeaway": "AI is turning everyone into sameness People need a better way to express their individuality and taste latest exploration for personal website",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 2 recent updates. AI is turning everyone into sameness People need a better way to express their individuality and taste latest exploration for personal website",
+      "url": "https://x.com/zarazhangrui/status/2131493777907003718",
+      "publishedAt": "2026-12-11T20:58:12.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-53556677ce2e",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on models",
+      "takeaway": "I’m excited for 6.3 Astra but @OpenAI what in the model picker is going on here.. What’s default vs latest vs 6.3 Astra?",
+      "summary": "Nikunj Kothari (nikunj on X) shared 1 recent update. I’m excited for 6.3 Astra but @OpenAI what in the model picker is going on here.. What’s default vs latest vs 6.3 Astra? Even someone like me that spends 3 hours+ a day on models, I can no longer understand what to use for what 😅",
+      "url": "https://x.com/nikunj/status/2131605451796275568",
+      "publishedAt": "2026-12-12T04:21:57.000Z",
+      "tags": [
+        "models"
+      ],
+      "entities": [
+        "Nikunj Kothari",
+        "OpenAI"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-13592fe359be",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Steinberger",
+      "title": "Peter Steinberger on ai",
+      "takeaway": "persistent reasoning is way better than /goal",
+      "summary": "Peter Steinberger (steipete on X) shared 1 recent update. persistent reasoning is way better than /goal",
+      "url": "https://x.com/steipete/status/2131510053069087090",
+      "publishedAt": "2026-12-11T22:02:52.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Peter Steinberger"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-cadef28583f0",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on models",
+      "takeaway": "here's how Astra 6.3 writes vs other frontier models each line is a sentence as long as its word count, when a new sentence starts the line turns right.",
+      "summary": "Dan Shipper (danshipper on X) shared 3 recent updates. here's how Astra 6.3 writes vs other frontier models each line is a sentence as long as its word count, when a new sentence starts the line turns right. grey is meta commentary you can see astra has short sentences and short answers. its concision is its strenght and its weakness you can also see why people love Neon—its shapes are just fresh: Astra 6.3 seems to have more casual and relatable writing patterns than 6.",
+      "url": "https://x.com/danshipper/status/2131471022029160857",
+      "publishedAt": "2026-12-11T19:27:47.000Z",
+      "tags": [
+        "models"
+      ],
+      "entities": [
+        "Dan Shipper",
+        "Meta"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-x-c01fdc05200d",
+      "date": "2026-12-11",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Sam Altman",
+      "title": "Sam Altman on models and product",
+      "takeaway": "GPT-5.2 launched a year ago today 🫡 i love to see this check out its wave simulation lol",
+      "summary": "Sam Altman (sama on X) shared 3 recent updates. GPT-5.2 launched a year ago today 🫡 i love to see this check out its wave simulation lol",
+      "url": "https://x.com/sama/status/2131569901655429287",
+      "publishedAt": "2026-12-12T02:00:41.000Z",
+      "tags": [
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Sam Altman"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
+    {
+      "id": "2026-12-11-podcast-ab2b654bc2d1",
+      "date": "2026-12-11",
+      "sourceType": "podcast",
+      "sourceName": "The MAD Podcast with Matt Turck",
+      "title": "Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)",
+      "takeaway": "Enterprise AI is moving from chat rollout toward agentic workflows, with token budgets, rollout speed, and workflow integration becoming the practical bottlenecks.",
+      "summary": "Matin spent a decade in theoretical physics, then left to build AI agents that write software. And what we're seeing in particular in the enterprise is the reason these will be necessary is because the code underneath will have to be a fluid thing. You just spent 1,000,000,000 tokens on this thing while I was working on the exact same thing.",
+      "url": "https://www.youtube.com/@DataDrivenNYC/videos",
+      "publishedAt": "2026-12-10T12:30:00.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "The MAD Podcast with Matt Turck",
+        "OpenAI",
+        "Anthropic",
+        "Claude",
+        "Cursor",
+        "Google",
+        "Box"
+      ],
+      "createdAt": "2026-12-12T08:41:58.293Z"
+    },
     {
       "id": "2026-12-10-x-261fd5e4ac65",
       "date": "2026-12-10",
