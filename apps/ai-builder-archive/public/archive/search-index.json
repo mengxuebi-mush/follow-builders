@@ -1,7 +1,277 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T07:00:38.391Z",
+  "generatedAt": "2026-12-14T08:33:13.064Z",
   "snippets": [
+    {
+      "id": "2026-12-13-x-13634bba5b65",
+      "date": "2026-12-13",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on models and costs",
+      "takeaway": "something i didn't expect with writing @coding_career 6 years ago is that I accidentally wrote the perfect book about what still remains if you assume that coding is solved.",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. something i didn't expect with writing @coding_career 6 years ago is that I accidentally wrote the perfect book about what still remains if you assume that coding is solved. it mattered before, but it REALLY matters more now. book + audiobook is entirely free + human written + narrated online, and print versions available at cost on Amazon (synced, ported and formatted by GPT6 Astra, but otherwise it's all me)...",
+      "url": "https://x.com/swyx/status/2132179190464340183",
+      "publishedAt": "2026-12-13T18:21:47.000Z",
+      "tags": [
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Swyx"
+      ],
+      "createdAt": "2026-12-14T08:33:13.064Z"
+    },
+    {
+      "id": "2026-12-13-x-ea41bf481698",
+      "date": "2026-12-13",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on coding",
+      "takeaway": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out. Will select randomly from DMs over next hour.",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 3 recent updates. Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out. Will select randomly from DMs over next hour. Some fun things people said or tried",
+      "url": "https://x.com/thsottiaux/status/2132339476580172101",
+      "publishedAt": "2026-12-14T04:58:42.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thibault Sottiaux"
+      ],
+      "createdAt": "2026-12-14T08:33:13.064Z"
+    },
+    {
+      "id": "2026-12-13-x-5125b09bbd7e",
+      "date": "2026-12-13",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on agents and models",
+      "takeaway": "This 16 year old made a better speech about Jacky and what’s going on than any politician. He’s awesome. Alright, this time I ran GPT-6.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. This 16 year old made a better speech about Jacky and what’s going on than any politician. He’s awesome. Alright, this time I ran GPT-6.3 Astra Ultra in persistent mode to recreate these 4 shots from the GTA 6 trailer. Here's the original trailer on the top and Astra's version on the bottom. I think it did way better this time. The people in the car still look a little stiff, but pretty good for an hour of work.",
+      "url": "https://x.com/petergyang/status/2132331120750735799",
+      "publishedAt": "2026-12-14T04:25:30.000Z",
+      "tags": [
+        "agents",
+        "models",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Peter Yang"
+      ],
+      "createdAt": "2026-12-14T08:33:13.064Z"
+    },
+    {
+      "id": "2026-12-13-x-29485ab5328a",
+      "date": "2026-12-13",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nan Yu",
+      "title": "Nan Yu on ai",
+      "takeaway": "You’re not talking to someone who woke up a loser",
+      "summary": "Nan Yu (thenanyu on X) shared 1 recent update. You’re not talking to someone who woke up a loser",
+      "url": "https://x.com/thenanyu/status/2132298488021229931",
+      "publishedAt": "2026-12-14T02:15:50.000Z",
+      "tags": [
+        "coding"
+      ],
+      "entities": [
+        "Nan Yu"
+      ],
+      "createdAt": "2026-12-14T08:33:13.064Z"
+    },
+    {
+      "id": "2026-12-13-x-508e4a9a8b79",
+      "date": "2026-12-13",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thariq",
+      "title": "Thariq on coding",
+      "takeaway": "gonna need to build streamer mode into Codex Anti-vibe coding vibecoding club just trying to mess around with streaming and vibecoding with Codex",
+      "summary": "Thariq (trq212 on X) shared 3 recent updates. gonna need to build streamer mode into Codex Anti-vibe coding vibecoding club just trying to mess around with streaming and vibecoding with Codex",
+      "url": "https://x.com/trq212/status/2132281813284602212",
+      "publishedAt": "2026-12-14T01:09:34.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thariq",
+        "Codex"
+      ],
+      "createdAt": "2026-12-14T08:33:13.064Z"
+    },
+    {
+      "id": "2026-12-13-x-dd7e2729858c",
+      "date": "2026-12-13",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on ai",
+      "takeaway": "🔥 Much of the world's critical infrastructure runs on aging software because modernizing it was economically infeasible.",
+      "summary": "Amjad Masad (amasad on X) shared 2 recent updates. 🔥 Much of the world's critical infrastructure runs on aging software because modernizing it was economically infeasible. AI is changing software economics, ultimately tilting the balance of power toward cyber defenders. I wrote about the era of \"self-healing\" software in Semafor:",
+      "url": "https://x.com/amasad/status/2132060753838608810",
+      "publishedAt": "2026-12-13T10:31:10.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Amjad Masad"
+      ],
+      "createdAt": "2026-12-14T08:33:13.064Z"
+    },
+    {
+      "id": "2026-12-13-x-01f7b235360b",
+      "date": "2026-12-13",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on coding and enterprise",
+      "takeaway": "We're already seeing people who have never touched code build mind-blowing things, and we will see many more of them over time. This will make some \"experts\" extremely mad.",
+      "summary": "Guillermo Rauch (rauchg on X) shared 2 recent updates. We're already seeing people who have never touched code build mind-blowing things, and we will see many more of them over time. This will make some \"experts\" extremely mad. Many of those outspoken people never \"got it\" anyways. Steve Jobs built the iPhone by focusing on the end-user experience and working backwards to the engineering. As a parallel, engineers always debated what kind of \"testing\" was more effective.",
+      "url": "https://x.com/rauchg/status/2132198167341109454",
+      "publishedAt": "2026-12-13T19:37:12.000Z",
+      "tags": [
+        "coding",
+        "enterprise",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Guillermo Rauch"
+      ],
+      "createdAt": "2026-12-14T08:33:13.064Z"
+    },
+    {
+      "id": "2026-12-13-x-945816d0c0b2",
+      "date": "2026-12-13",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on agents and costs",
+      "takeaway": "Gaming, animation, film, architecture, physical product design, marketing, and many other creative industries are about to undergo massive transformation because of what agents...",
+      "summary": "Aaron Levie (levie on X) shared 1 recent update. Gaming, animation, film, architecture, physical product design, marketing, and many other creative industries are about to undergo massive transformation because of what agents can now do. We now have the ability to get the highest quality content, produced at a fraction of the cost, and in a fraction of the time.",
+      "url": "https://x.com/levie/status/2132346105824502059",
+      "publishedAt": "2026-12-14T05:25:03.000Z",
+      "tags": [
+        "agents",
+        "costs",
+        "product",
+        "research",
+        "tools"
+      ],
+      "entities": [
+        "Aaron Levie"
+      ],
+      "createdAt": "2026-12-14T08:33:13.064Z"
+    },
+    {
+      "id": "2026-12-13-x-a98ffea58576",
+      "date": "2026-12-13",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on agents and enterprise",
+      "takeaway": "This is a real thing And also... you still have moats. Your taste. Your agency. Your personal and company brain. Your own skill files.",
+      "summary": "Garry Tan (garrytan on X) shared 3 recent updates. This is a real thing And also... you still have moats. Your taste. Your agency. Your personal and company brain. Your own skill files. Your own deterministic tests for agent output. You really should be making your own gstack. You should be using gbrain. is hosted or you can self-host the open source: Here is the self hostable open source that works with your existing agents whatever it is",
+      "url": "https://x.com/garrytan/status/2132175412239483178",
+      "publishedAt": "2026-12-13T18:06:46.000Z",
+      "tags": [
+        "agents",
+        "enterprise",
+        "product"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2026-12-14T08:33:13.064Z"
+    },
+    {
+      "id": "2026-12-13-x-dfe956aec858",
+      "date": "2026-12-13",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on costs",
+      "takeaway": "Wow the number of computer science majors at Harvard has dropped 25% between 2025 and 2026 Whereas the number of philosophy majors is growing (From Harvard Magazine) Two best...",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 2 recent updates. Wow the number of computer science majors at Harvard has dropped 25% between 2025 and 2026 Whereas the number of philosophy majors is growing (From Harvard Magazine) Two best books I read this year",
+      "url": "https://x.com/zarazhangrui/status/2132319249083588905",
+      "publishedAt": "2026-12-14T03:38:20.000Z",
+      "tags": [
+        "costs"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-14T08:33:13.064Z"
+    },
+    {
+      "id": "2026-12-13-x-4befbb62308b",
+      "date": "2026-12-13",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on models and costs",
+      "takeaway": "Yo, what image model is this? parents-backyard-001 2027 is going to be the year where mankind will start using tokens to rewrite every single fundamental building block of...",
+      "summary": "Nikunj Kothari (nikunj on X) shared 2 recent updates. Yo, what image model is this? parents-backyard-001 2027 is going to be the year where mankind will start using tokens to rewrite every single fundamental building block of technical architecture written by humans while simultaneously using a LOT of tokens to protect and patch companies from bad actors as a stop gap.",
+      "url": "https://x.com/nikunj/status/2132128800985203068",
+      "publishedAt": "2026-12-13T15:01:33.000Z",
+      "tags": [
+        "models",
+        "costs",
+        "research"
+      ],
+      "entities": [
+        "Nikunj Kothari"
+      ],
+      "createdAt": "2026-12-14T08:33:13.064Z"
+    },
+    {
+      "id": "2026-12-13-x-41164892c622",
+      "date": "2026-12-13",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on models",
+      "takeaway": "evergreen tweet many such cases see experiment details on the @every frontier feed:",
+      "summary": "Dan Shipper (danshipper on X) shared 3 recent updates. evergreen tweet many such cases see experiment details on the @every frontier feed:",
+      "url": "https://x.com/danshipper/status/2132290190366613710",
+      "publishedAt": "2026-12-14T01:42:52.000Z",
+      "tags": [
+        "models"
+      ],
+      "entities": [
+        "Dan Shipper"
+      ],
+      "createdAt": "2026-12-14T08:33:13.064Z"
+    },
+    {
+      "id": "2026-12-13-podcast-0632bf130b1f",
+      "date": "2026-12-13",
+      "sourceType": "podcast",
+      "sourceName": "AI & I by Every",
+      "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+      "takeaway": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried. And now agents can basically one-shot a simple version of Basecamp overnight.",
+      "summary": "And now agents can basically one-shot a simple version of Basecamp overnight. And I imagine you are thinking about that because- You know, we live in a world now where you can use Fable 5.2 and get something that looks reasonably close but is not the same as Basecamp in, you know, like a few days of whatever in $10,000 tokens or whatever or $10,000 in tokens. Then it was like not token maxed, like token budget.",
+      "url": "https://www.youtube.com/watch?v=8EVMh017XPk",
+      "publishedAt": "2026-12-04T18:53:36.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "AI & I by Every",
+        "Claude",
+        "Google"
+      ],
+      "createdAt": "2026-12-14T08:33:13.064Z"
+    },
     {
       "id": "2026-12-12-x-13634bba5b65",
       "date": "2026-12-12",
