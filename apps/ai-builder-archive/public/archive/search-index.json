@@ -1,7 +1,350 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T07:56:38.608Z",
+  "generatedAt": "2026-12-14T04:20:10.783Z",
   "snippets": [
+    {
+      "id": "2026-12-12-x-1cf8ee3f889a",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on tools",
+      "takeaway": "anyone building any app with search at all should drop in @bramus' component immediately. @bramus try here",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. anyone building any app with search at all should drop in @bramus' component immediately. @bramus try here",
+      "url": "https://x.com/swyx/status/2131660072971342019",
+      "publishedAt": "2026-12-12T07:59:00.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Swyx"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-0661c77182aa",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Josh Woodward",
+      "title": "Josh Woodward on tools",
+      "takeaway": "Fun fact: some eager clickers/tappers out there have spawned 500M bananas on the home screen as of yesterday!",
+      "summary": "Josh Woodward (joshwoodward on X) shared 1 recent update. Fun fact: some eager clickers/tappers out there have spawned 500M bananas on the home screen as of yesterday! But not sure I've seen anyone post a video (yet) of how to clean them all up! Have you found it?",
+      "url": "https://x.com/joshwoodward/status/2131796260906803644",
+      "publishedAt": "2026-12-12T17:00:10.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Josh Woodward"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-bd2da4625ff6",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on coding and models",
+      "takeaway": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out.",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 3 recent updates. If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out. Speeds are back within target. Go wild. Asked Astra to pick 10 things from the thread and make an edit. \"Look through and find 10 impressive and diverse examples and make a video with music to post back on x.",
+      "url": "https://x.com/thsottiaux/status/2131982894872789205",
+      "publishedAt": "2026-12-13T05:21:47.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thibault Sottiaux"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-127a08a030e5",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on models and product",
+      "takeaway": "My review of GTA 6 after beating the game in 70 hours: 1. Jason and Lucia's banter is the heart of the game. I played them together whenever I could.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. My review of GTA 6 after beating the game in 70 hours: 1. Jason and Lucia's banter is the heart of the game. I played them together whenever I could. I love how the characters are motivated to start a new life beyond crime and how that forces you to choose where to spend your money (e.g., on family savings or new cars and guns). 2. Planning a bank heist is always thrilling.",
+      "url": "https://x.com/petergyang/status/2131891791440019772",
+      "publishedAt": "2026-12-12T23:19:46.000Z",
+      "tags": [
+        "models",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Peter Yang"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-18dd841f087b",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nan Yu",
+      "title": "Nan Yu on ai",
+      "takeaway": "Gotchu",
+      "summary": "Nan Yu (thenanyu on X) shared 1 recent update. Gotchu",
+      "url": "https://x.com/thenanyu/status/2131950127984291859",
+      "publishedAt": "2026-12-13T03:11:34.000Z",
+      "tags": [
+        "coding"
+      ],
+      "entities": [
+        "Nan Yu"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-677917cdda89",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Madhu Guru",
+      "title": "Madhu Guru on ai",
+      "takeaway": "I got sick of my toddler's illogical arguments so I formalized all her statements from the last 1 week into Lean and presented her with mathematically verifiable proofs.",
+      "summary": "Madhu Guru (realmadhuguru on X) shared 1 recent update. I got sick of my toddler's illogical arguments so I formalized all her statements from the last 1 week into Lean and presented her with mathematically verifiable proofs. holy shit she still doesn’t get it. someone talk some sense into her.",
+      "url": "https://x.com/realmadhuguru/status/2131799173200855454",
+      "publishedAt": "2026-12-12T17:11:44.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Madhu Guru"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-d16baf7b821d",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thariq",
+      "title": "Thariq on ai",
+      "takeaway": "I would love more high quality “short form” games- like I’d play for 30 min to 1 hour and pay $5",
+      "summary": "Thariq (trq212 on X) shared 1 recent update. I would love more high quality “short form” games- like I’d play for 30 min to 1 hour and pay $5",
+      "url": "https://x.com/trq212/status/2131839966821163019",
+      "publishedAt": "2026-12-12T19:53:50.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thariq"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-34461b984679",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on ai",
+      "takeaway": "Generational cloud",
+      "summary": "Guillermo Rauch (rauchg on X) shared 1 recent update. Generational cloud",
+      "url": "https://x.com/rauchg/status/2131950687844233453",
+      "publishedAt": "2026-12-13T03:13:48.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Guillermo Rauch"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-f71d0de1a54c",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on agents and coding",
+      "takeaway": "The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost of acceleration due to AI.",
+      "summary": "Aaron Levie (levie on X) shared 1 recent update. The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost of acceleration due to AI. Because we’ve spent the past few decades building digital tools for major areas of knowledge work, and because models can write code and use computers effectively now, agents are getting increasingly good at leveraging these same tools.",
+      "url": "https://x.com/levie/status/2131805294619676965",
+      "publishedAt": "2026-12-12T17:36:03.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "models",
+        "costs",
+        "product"
+      ],
+      "entities": [
+        "Aaron Levie"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-9c90710462e6",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Ryo Lu",
+      "title": "Ryo Lu on models",
+      "takeaway": "was just at 日月潭 (sun moon lake) in taiwan 🇹🇼 made this on my way back with gpt-6.3 astra runs in real time in your browser with webgpu.",
+      "summary": "Ryo Lu (ryolu_ on X) shared 1 recent update. was just at 日月潭 (sun moon lake) in taiwan 🇹🇼 made this on my way back with gpt-6.3 astra runs in real time in your browser with webgpu. turn on sound, make it rain, stay for sunset",
+      "url": "https://x.com/ryolu_/status/2131953317786083708",
+      "publishedAt": "2026-12-13T03:24:15.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Ryo Lu"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-c5e335ae1ae3",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on models",
+      "takeaway": "Using Astra 6.3 to fix every project I am working on simultaneously is way more fun than even a Saturday playing GTA6 New goals and objectives unlocked Something worth considering.",
+      "summary": "Garry Tan (garrytan on X) shared 3 recent updates. Using Astra 6.3 to fix every project I am working on simultaneously is way more fun than even a Saturday playing GTA6 New goals and objectives unlocked Something worth considering. The model itself is just the core engine of superintelligence. There is still magic in wiring up the mechanisms around it",
+      "url": "https://x.com/garrytan/status/2131933774892118036",
+      "publishedAt": "2026-12-13T02:06:36.000Z",
+      "tags": [
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-99efe497066c",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on ai",
+      "takeaway": "Years of hot takes on X only to get mogged in one day by an account named Dario Amodei’s Horse",
+      "summary": "Matt Turck (mattturck on X) shared 1 recent update. Years of hot takes on X only to get mogged in one day by an account named Dario Amodei’s Horse",
+      "url": "https://x.com/mattturck/status/2131861031291125829",
+      "publishedAt": "2026-12-12T21:17:32.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Matt Turck"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-cceb991bf23f",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on models and tools",
+      "takeaway": "I came home after 18 months, and this was the first time I could unleash all the latest models at my parent's house. In just an hour, it was able to..",
+      "summary": "Nikunj Kothari (nikunj on X) shared 2 recent updates. I came home after 18 months, and this was the first time I could unleash all the latest models at my parent's house. In just an hour, it was able to.. > spot a dead ethernet cable that was hobbling the internet, and boosted speed by 3x. updated all the network settings to ensure it's optimized for the devices.",
+      "url": "https://x.com/nikunj/status/2131728344714772732",
+      "publishedAt": "2026-12-12T12:30:17.000Z",
+      "tags": [
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Nikunj Kothari",
+        "Claude"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-4380bc0615f6",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on coding and models",
+      "takeaway": "GPT-6.3 Astra's Persistent mode visualized: This is Astra 6.3 doing the same task (a rewrite of a vibe-coded slop codebase) on high vs. xhigh vs.",
+      "summary": "Dan Shipper (danshipper on X) shared 3 recent updates. GPT-6.3 Astra's Persistent mode visualized: This is Astra 6.3 doing the same task (a rewrite of a vibe-coded slop codebase) on high vs. xhigh vs. persistent see the full experiment writeup on the @every frontier feed: see the full writeup on the @every frontier feed:",
+      "url": "https://x.com/danshipper/status/2131880392089075846",
+      "publishedAt": "2026-12-12T22:34:28.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Dan Shipper"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-4fb2e5801b29",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aditya Agarwal",
+      "title": "Aditya Agarwal on models",
+      "takeaway": "Super informative report: One takeaway: Open Models get used, Closed Models get paid.",
+      "summary": "Aditya Agarwal (adityaag on X) shared 1 recent update. Super informative report: One takeaway: Open Models get used, Closed Models get paid.",
+      "url": "https://x.com/adityaag/status/2131796031075680326",
+      "publishedAt": "2026-12-12T16:59:15.000Z",
+      "tags": [
+        "models"
+      ],
+      "entities": [
+        "Aditya Agarwal"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-x-b1d8f6f6e383",
+      "date": "2026-12-12",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Sam Altman",
+      "title": "Sam Altman on ai",
+      "takeaway": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and it can even order you a lobster salad enjoy!",
+      "summary": "Sam Altman (sama on X) shared 2 recent updates. 6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and it can even order you a lobster salad enjoy!",
+      "url": "https://x.com/sama/status/2131870791688175710",
+      "publishedAt": "2026-12-12T21:56:19.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Sam Altman"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
+    {
+      "id": "2026-12-12-podcast-f8d43dc22a8a",
+      "date": "2026-12-12",
+      "sourceType": "podcast",
+      "sourceName": "No Priors",
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "takeaway": "Enterprise AI is moving from chat rollout toward agentic workflows, with token budgets, rollout speed, and workflow integration becoming the practical bottlenecks.",
+      "summary": "And today, Scott talks with us about the agentic coding future, different types of models, the RSI, and just what's happening more generally in AI today. Our customers range from, like, massive enterprises. You know, it's great to say, oh, I've spent, like, 8,000,000,000,000 tokens, but, like, what did I get out of it?",
+      "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+      "publishedAt": "2026-12-10T11:00:00.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "No Priors",
+        "OpenAI",
+        "Anthropic",
+        "Google"
+      ],
+      "createdAt": "2026-12-14T04:20:10.783Z"
+    },
     {
       "id": "2026-12-11-x-1cf8ee3f889a",
       "date": "2026-12-11",
