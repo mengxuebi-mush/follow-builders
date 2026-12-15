@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-14",
-  "generatedAt": "2026-12-15T10:44:24.118Z",
+  "generatedAt": "2026-12-15T11:57:40.435Z",
   "feedGeneratedAt": "2026-12-15T06:35:40.457Z",
   "snippets": [
     {
@@ -21,7 +21,7 @@
       "entities": [
         "Swyx"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-ada73882467b",
@@ -42,7 +42,7 @@
       "entities": [
         "Josh Woodward"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-536a5ef4f5fe",
@@ -63,7 +63,7 @@
       "entities": [
         "Thibault Sottiaux"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-3240d37705ff",
@@ -84,7 +84,7 @@
         "Peter Yang",
         "OpenAI"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-a338f71b14ee",
@@ -103,7 +103,7 @@
       "entities": [
         "Nan Yu"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-f1f476c79735",
@@ -124,7 +124,7 @@
       "entities": [
         "Google Labs"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-6fd0a5d924fb",
@@ -144,7 +144,7 @@
         "Guillermo Rauch",
         "Vercel"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-1cde188a201e",
@@ -163,7 +163,7 @@
       "entities": [
         "Alex Albert"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-3c9e9318230c",
@@ -185,7 +185,7 @@
       "entities": [
         "Aaron Levie"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-f7649ed137fd",
@@ -205,7 +205,7 @@
       "entities": [
         "Garry Tan"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-ac3d2248a2f9",
@@ -224,7 +224,7 @@
       "entities": [
         "Matt Turck"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-6216ee3ad54d",
@@ -243,7 +243,7 @@
       "entities": [
         "Zara Zhang"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-1777ba588abc",
@@ -263,7 +263,7 @@
         "Nikunj Kothari",
         "Box"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-94e15be05bd5",
@@ -282,7 +282,7 @@
       "entities": [
         "Peter Steinberger"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-78faf0f960f3",
@@ -302,7 +302,7 @@
         "Dan Shipper",
         "OpenAI"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-e90e4339f7f9",
@@ -321,7 +321,7 @@
       "entities": [
         "Aditya Agarwal"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-cf4f9a641783",
@@ -340,7 +340,7 @@
       "entities": [
         "Sam Altman"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-x-0961002ad3df",
@@ -360,7 +360,7 @@
       "entities": [
         "Claude"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     },
     {
       "id": "2026-12-14-podcast-3a0b2ec61e62",
@@ -388,7 +388,7 @@
         "Microsoft",
         "Meta"
       ],
-      "createdAt": "2026-12-15T10:44:24.118Z"
+      "createdAt": "2026-12-15T11:57:40.435Z"
     }
   ]
 }
