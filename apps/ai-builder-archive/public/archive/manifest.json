@@ -4,13 +4,13 @@
     {
       "date": "2026-12-14",
       "title": "Issue 2026-12-14",
-      "snippetCount": 19,
+      "snippetCount": 18,
       "sourceCounts": {
-        "x": 18,
+        "x": 17,
         "podcast": 1,
         "blog": 0
       },
-      "generatedAt": "2026-12-16T06:28:24.963Z"
+      "generatedAt": "2026-12-16T07:21:08.921Z"
     },
     {
       "date": "2026-12-13",
@@ -2213,5 +2213,5 @@
       "generatedAt": "2026-05-16T18:00:00.000Z"
     }
   ],
-  "generatedAt": "2026-12-16T06:28:24.963Z"
+  "generatedAt": "2026-12-16T07:21:08.921Z"
 }

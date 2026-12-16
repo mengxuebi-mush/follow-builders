@@ -1,375 +1,360 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T06:28:24.963Z",
+  "generatedAt": "2026-12-16T07:21:08.921Z",
   "snippets": [
     {
-      "id": "2026-12-14-x-3213353e14fd",
+      "id": "2026-12-14-x-c90f57738aec",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Swyx",
-      "title": "Swyx on costs",
-      "takeaway": "6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed @trq212 @thsottiaux @xQc oh it was more complicated than a simple switch it looks like.",
-      "summary": "Swyx (swyx on X) shared 3 recent updates. 6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed @trq212 @thsottiaux @xQc oh it was more complicated than a simple switch it looks like. different strengths @pangram",
-      "url": "https://x.com/swyx/status/2132643502832169199",
-      "publishedAt": "2026-12-15T01:06:48.000Z",
+      "title": "Swyx on ai",
+      "takeaway": "excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod!",
+      "summary": "Swyx (swyx on X) shared 1 recent update. excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod!",
+      "url": "https://x.com/swyx/status/2132969891343090109",
+      "publishedAt": "2026-12-15T22:43:45.000Z",
       "tags": [
-        "costs"
+        "ai"
       ],
       "entities": [
         "Swyx"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-ada73882467b",
+      "id": "2026-12-14-x-2c18e43230ba",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Josh Woodward",
-      "title": "Josh Woodward on agents and product",
-      "takeaway": "🎉 LAUNCH DAY The new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands.",
-      "summary": "Josh Woodward (joshwoodward on X) shared 1 recent update. 🎉 LAUNCH DAY The new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and South Korea. We’ve been using it for a while internally and with trusted testers, and it crossed an important threshold last week: when we temporarily turned it off, people complained and wanted it back.",
-      "url": "https://x.com/joshwoodward/status/2132521071551402326",
-      "publishedAt": "2026-12-14T17:00:18.000Z",
+      "title": "Josh Woodward on models and product",
+      "takeaway": "🎉 Now rolling out: Lyria 4 (“Nano Banana for music”) Lyria 4 evolves music generation into co-production. One bad bridge used to mean trashing a great chorus.",
+      "summary": "Josh Woodward (joshwoodward on X) shared 3 recent updates. 🎉 Now rolling out: Lyria 4 (“Nano Banana for music”) Lyria 4 evolves music generation into co-production. One bad bridge used to mean trashing a great chorus. But now you can now swap stems or genres, rewrite lyrics, translate vocals, or build around your own recordings without starting over. Try the full experience in @GoogleFlowMusic ( or the Gemini API.",
+      "url": "https://x.com/joshwoodward/status/2132899782121365980",
+      "publishedAt": "2026-12-15T18:05:10.000Z",
       "tags": [
-        "agents",
+        "models",
         "product",
         "tools"
       ],
       "entities": [
         "Josh Woodward"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-536a5ef4f5fe",
+      "id": "2026-12-14-x-bddad75b310c",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Thibault Sottiaux",
-      "title": "Thibault Sottiaux on costs",
-      "takeaway": "48 days later Narrator: It turns out, they indeed had locked in. Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays.",
-      "summary": "Thibault Sottiaux (thsottiaux on X) shared 3 recent updates. 48 days later Narrator: It turns out, they indeed had locked in. Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive! Starting on MacOS, with Windows to follow.",
-      "url": "https://x.com/thsottiaux/status/2132579380165849579",
-      "publishedAt": "2026-12-14T20:52:00.000Z",
+      "title": "Thibault Sottiaux on models",
+      "takeaway": "Skydive + GPT-6.3 Astra in persistent mode",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 1 recent update. Skydive + GPT-6.3 Astra in persistent mode",
+      "url": "https://x.com/thsottiaux/status/2132943121143239029",
+      "publishedAt": "2026-12-15T20:57:22.000Z",
       "tags": [
         "coding",
-        "models",
-        "costs"
+        "models"
       ],
       "entities": [
         "Thibault Sottiaux"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-3240d37705ff",
+      "id": "2026-12-14-x-5afcffa15f86",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Peter Yang",
-      "title": "Peter Yang on models and costs",
-      "takeaway": "Ok so what unlocked Skydive's faster computer use are models that understand video and audio which afaik both OpenAI and Gemini now have You have to give credit to @FarzaTV and...",
-      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. Ok so what unlocked Skydive's faster computer use are models that understand video and audio which afaik both OpenAI and Gemini now have You have to give credit to @FarzaTV and @heyclicky for pioneering this 6 months ago Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Medium computer but dies to Hard. It's good at macro but poor at microing units.",
-      "url": "https://x.com/petergyang/status/2132699950538805428",
-      "publishedAt": "2026-12-15T04:51:06.000Z",
+      "title": "Peter Yang on coding and product",
+      "takeaway": "I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anything you need to think about: 1.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anything you need to think about: 1. Core loop: What is the central gameplay loop that makes the game fun? For example, in an RPG, it's explore -> fight -> upgrade. Without a fun core loop, you don't have a game. 2.",
+      "url": "https://x.com/petergyang/status/2132996647269605812",
+      "publishedAt": "2026-12-16T00:30:04.000Z",
       "tags": [
-        "models",
-        "costs"
+        "coding",
+        "product",
+        "tools"
       ],
       "entities": [
-        "Peter Yang",
-        "OpenAI"
+        "Peter Yang"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-a338f71b14ee",
+      "id": "2026-12-14-x-18f7593d262c",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
-      "authorName": "Nan Yu",
-      "title": "Nan Yu on ai",
-      "takeaway": "",
-      "summary": "Nan Yu (thenanyu on X) shared 1 recent update. ",
-      "url": "https://x.com/thenanyu/status/2132573016278401359",
-      "publishedAt": "2026-12-14T20:26:43.000Z",
+      "authorName": "Thariq",
+      "title": "Thariq on ai",
+      "takeaway": "The top two steams on Twitch are vibe coding",
+      "summary": "Thariq (trq212 on X) shared 1 recent update. The top two steams on Twitch are vibe coding",
+      "url": "https://x.com/trq212/status/2133000468104413515",
+      "publishedAt": "2026-12-16T00:45:15.000Z",
       "tags": [
-        "coding"
+        "coding",
+        "models"
       ],
       "entities": [
-        "Nan Yu"
+        "Thariq"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-f1f476c79735",
+      "id": "2026-12-14-x-5e8a2bc64515",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Google Labs",
-      "title": "Google Labs on agents and product",
-      "takeaway": "One of our favorite aspects of building Pillowfort was getting to partner with real design studios to see how they used the tool, what clicked, and how it could naturally...",
-      "summary": "Google Labs (GoogleLabs on X) shared 1 recent update. One of our favorite aspects of building Pillowfort was getting to partner with real design studios to see how they used the tool, what clicked, and how it could naturally integrate into their existing workflows. Here's behind the scenes with @ustwo building their game Hoard. To play or remix Hoard head to our showcase at",
-      "url": "https://x.com/GoogleLabs/status/2132556447838007673",
-      "publishedAt": "2026-12-14T19:20:52.000Z",
+      "title": "Google Labs on product",
+      "takeaway": "🎶 Lyria 4 is available now in Google Flow Music 🎵 🎙️ Try it todayyyyy (note: this post is designed to be sung out loud to all of your friends, family, coworkers, etc)",
+      "summary": "Google Labs (GoogleLabs on X) shared 1 recent update. 🎶 Lyria 4 is available now in Google Flow Music 🎵 🎙️ Try it todayyyyy (note: this post is designed to be sung out loud to all of your friends, family, coworkers, etc)",
+      "url": "https://x.com/GoogleLabs/status/2132900886397796709",
+      "publishedAt": "2026-12-15T18:09:33.000Z",
       "tags": [
-        "agents",
         "product",
         "tools"
       ],
       "entities": [
-        "Google Labs"
+        "Google Labs",
+        "Google"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-6fd0a5d924fb",
+      "id": "2026-12-14-x-974bc334f29a",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
-      "authorName": "Guillermo Rauch",
-      "title": "Guillermo Rauch on agents",
-      "takeaway": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. A team of @bot⁠s can now build and operate an end-to-end online business of *any...",
-      "summary": "Guillermo Rauch (rauchg on X) shared 2 recent updates. The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. A team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions. ✅ ver · cél ❌ vér · cel",
-      "url": "https://x.com/rauchg/status/2132615010811851148",
-      "publishedAt": "2026-12-14T23:13:35.000Z",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on enterprise and tools",
+      "takeaway": "If the universe will eventually be teeming with an astronomical number of digital minds, why do we find ourselves alive at the precise moment we’re about to create the first one?",
+      "summary": "Amjad Masad (amasad on X) shared 3 recent updates. If the universe will eventually be teeming with an astronomical number of digital minds, why do we find ourselves alive at the precise moment we’re about to create the first one? The number one question I get since starting Replit: Is Replit built with Replit? It's even more radical now: Nearly all work at Replit is done in Replit. Mega-bootstrapping.",
+      "url": "https://x.com/amasad/status/2132865247400616144",
+      "publishedAt": "2026-12-15T15:47:56.000Z",
       "tags": [
-        "agents"
+        "enterprise",
+        "tools"
       ],
       "entities": [
-        "Guillermo Rauch",
-        "Vercel"
+        "Amjad Masad",
+        "Replit"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-1cde188a201e",
-      "date": "2026-12-14",
-      "sourceType": "x",
-      "sourceName": "X",
-      "authorName": "Alex Albert",
-      "title": "Alex Albert on ai",
-      "takeaway": "This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're tony stark Soon it'll be normal to prop up a...",
-      "summary": "Alex Albert (alexalbert__ on X) shared 1 recent update. This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're tony stark Soon it'll be normal to prop up a camera and get coached in realtime on anything from soldering to your golf swing",
-      "url": "https://x.com/alexalbert__/status/2132636504531046574",
-      "publishedAt": "2026-12-15T00:38:59.000Z",
-      "tags": [
-        "research"
-      ],
-      "entities": [
-        "Alex Albert"
-      ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
-    },
-    {
-      "id": "2026-12-14-x-3c9e9318230c",
+      "id": "2026-12-14-x-fade27df3acb",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Aaron Levie",
-      "title": "Aaron Levie on enterprise and models",
-      "takeaway": "This post captures a big chunk of what moats will look like in the future. You have to assume that the amount of time and effort it takes to process or produce anything digital is...",
-      "summary": "Aaron Levie (levie on X) shared 1 recent update. This post captures a big chunk of what moats will look like in the future. You have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X. Software, research, insights, cyber decisions, entertainment, manufacturing designs, and so on.",
-      "url": "https://x.com/levie/status/2132709049334734938",
-      "publishedAt": "2026-12-15T05:27:15.000Z",
+      "title": "Aaron Levie on agents and models",
+      "takeaway": "Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive.",
+      "summary": "Aaron Levie (levie on X) shared 1 recent update. Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns are there because people can only do things serially, and agents have largely had to carry over these deficiencies.",
+      "url": "https://x.com/levie/status/2133084083085312409",
+      "publishedAt": "2026-12-16T06:17:30.000Z",
       "tags": [
-        "enterprise",
+        "agents",
         "models",
         "product",
-        "research"
+        "tools"
       ],
       "entities": [
         "Aaron Levie"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-f7649ed137fd",
+      "id": "2026-12-14-x-e46474eb97e4",
+      "date": "2026-12-14",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Ryo Lu",
+      "title": "Ryo Lu on ai",
+      "takeaway": "added ferries, towns, better lighting also as a mac screensaver download here:",
+      "summary": "Ryo Lu (ryolu_ on X) shared 1 recent update. added ferries, towns, better lighting also as a mac screensaver download here:",
+      "url": "https://x.com/ryolu_/status/2133033327535984686",
+      "publishedAt": "2026-12-16T02:55:49.000Z",
+      "tags": [
+        "coding",
+        "product"
+      ],
+      "entities": [
+        "Ryo Lu"
+      ],
+      "createdAt": "2026-12-16T07:21:08.921Z"
+    },
+    {
+      "id": "2026-12-14-x-a0fef525121a",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Garry Tan",
-      "title": "Garry Tan on tools",
-      "takeaway": "Jacky Liang was a 42-year-old father and Cantonese chef. He was on his way home from an 11-hour shift when he was beaten on a Brooklyn subway platform. He died nine days later.",
-      "summary": "Garry Tan (garrytan on X) shared 2 recent updates. Jacky Liang was a 42-year-old father and Cantonese chef. He was on his way home from an 11-hour shift when he was beaten on a Brooklyn subway platform. He died nine days later. What does justice look like for his family? And how do we make sure Asian Americans are protected?",
-      "url": "https://x.com/garrytan/status/2132569109779124531",
-      "publishedAt": "2026-12-14T20:11:11.000Z",
+      "title": "Garry Tan on ai",
+      "takeaway": "It’s a pattern 😞 This has been pretty amazing for analyzing video We need to fund recovery and treatment instead of more funding towards Jackie Fielder’s nonprofit cronies who...",
+      "summary": "Garry Tan (garrytan on X) shared 3 recent updates. It’s a pattern 😞 This has been pretty amazing for analyzing video We need to fund recovery and treatment instead of more funding towards Jackie Fielder’s nonprofit cronies who increase the cycle of doing drugs until you die on the streets",
+      "url": "https://x.com/garrytan/status/2133040192802226534",
+      "publishedAt": "2026-12-16T03:23:06.000Z",
       "tags": [
-        "product",
-        "tools"
+        "product"
       ],
       "entities": [
         "Garry Tan"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-ac3d2248a2f9",
+      "id": "2026-12-14-x-4974ad0a6206",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Matt Turck",
-      "title": "Matt Turck on tools",
-      "takeaway": "Truly a thing of beauty when a business keeps accelerating and compounding at scale. Congrats @ceo_clickhouse and team.",
-      "summary": "Matt Turck (mattturck on X) shared 2 recent updates. Truly a thing of beauty when a business keeps accelerating and compounding at scale. Congrats @ceo_clickhouse and team. Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every single thing I should be asking for in my offer\", leading to inflation in terms (as well as $) It was a lot more fun when capital could just abuse unknowing labor &lt;sigh&gt;",
-      "url": "https://x.com/mattturck/status/2132486500084494343",
-      "publishedAt": "2026-12-14T14:42:55.000Z",
+      "title": "Matt Turck on ai",
+      "takeaway": "𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴 (𝘯.): a noun phrase referring to the process of convincing large corporations that Anthropic cannot do the thing you're selling out of the box.",
+      "summary": "Matt Turck (mattturck on X) shared 1 recent update. 𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴 (𝘯.): a noun phrase referring to the process of convincing large corporations that Anthropic cannot do the thing you're selling out of the box.",
+      "url": "https://x.com/mattturck/status/2132889776088817790",
+      "publishedAt": "2026-12-15T17:25:24.000Z",
       "tags": [
-        "tools"
+        "ai"
       ],
       "entities": [
-        "Matt Turck"
+        "Matt Turck",
+        "Anthropic",
+        "Box"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-6216ee3ad54d",
+      "id": "2026-12-14-x-49fb0c7c092a",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Zara Zhang",
       "title": "Zara Zhang on ai",
-      "takeaway": "Step-by-step tutorial on how I made this: Watch on YouTube:",
-      "summary": "Zara Zhang (zarazhangrui on X) shared 3 recent updates. Step-by-step tutorial on how I made this: Watch on YouTube:",
-      "url": "https://x.com/zarazhangrui/status/2132707199801819352",
-      "publishedAt": "2026-12-15T05:19:54.000Z",
+      "takeaway": "Aaand:",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 1 recent update. Aaand:",
+      "url": "https://x.com/zarazhangrui/status/2132875238157541643",
+      "publishedAt": "2026-12-15T16:27:38.000Z",
       "tags": [
         "ai"
       ],
       "entities": [
         "Zara Zhang"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-1777ba588abc",
+      "id": "2026-12-14-x-3891ae3e7d99",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Nikunj Kothari",
-      "title": "Nikunj Kothari on ai",
-      "takeaway": "The magic box has finally arrived.. And its no surprise its @AriX and the Sky team that have delivered it. Can’t wait to try this out! Full post from Oct 24:",
-      "summary": "Nikunj Kothari (nikunj on X) shared 1 recent update. The magic box has finally arrived.. And its no surprise its @AriX and the Sky team that have delivered it. Can’t wait to try this out! Full post from Oct 24:",
-      "url": "https://x.com/nikunj/status/2132622765471719935",
-      "publishedAt": "2026-12-14T23:44:24.000Z",
+      "title": "Nikunj Kothari on tools",
+      "takeaway": "Textile shopping is so much fun 📍old city, ahmedabad I honestly could exceed my yearly income if I simply accepted every inbound that came in my inbox for quote tweets..",
+      "summary": "Nikunj Kothari (nikunj on X) shared 2 recent updates. Textile shopping is so much fun 📍old city, ahmedabad I honestly could exceed my yearly income if I simply accepted every inbound that came in my inbox for quote tweets.. But what’s the joy of simply being a hit job for a megaphone? Too many playing short term games especially on this platform. Your reputation is all you’ll have. Play infinite games!",
+      "url": "https://x.com/nikunj/status/2132790095212327181",
+      "publishedAt": "2026-12-15T10:49:18.000Z",
       "tags": [
-        "ai"
+        "tools"
       ],
       "entities": [
-        "Nikunj Kothari",
-        "Box"
+        "Nikunj Kothari"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-94e15be05bd5",
+      "id": "2026-12-14-x-4818abcab674",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Peter Steinberger",
       "title": "Peter Steinberger on ai",
-      "takeaway": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or...",
-      "summary": "Peter Steinberger (steipete on X) shared 1 recent update. There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start.",
-      "url": "https://x.com/steipete/status/2132570587646365909",
-      "publishedAt": "2026-12-14T20:17:03.000Z",
+      "takeaway": "slick.",
+      "summary": "Peter Steinberger (steipete on X) shared 1 recent update. slick.",
+      "url": "https://x.com/steipete/status/2132972106111762749",
+      "publishedAt": "2026-12-15T22:52:33.000Z",
       "tags": [
         "ai"
       ],
       "entities": [
         "Peter Steinberger"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-78faf0f960f3",
+      "id": "2026-12-14-x-72a46c3820cf",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Dan Shipper",
       "title": "Dan Shipper on ai",
-      "takeaway": "my vibe check of Skydive from OpenAI: op eds by famous people have always been largely ghost written now it’s just cheaper read our full take on @every:",
-      "summary": "Dan Shipper (danshipper on X) shared 3 recent updates. my vibe check of Skydive from OpenAI: op eds by famous people have always been largely ghost written now it’s just cheaper read our full take on @every:",
-      "url": "https://x.com/danshipper/status/2132636143149887702",
-      "publishedAt": "2026-12-15T00:37:33.000Z",
+      "takeaway": "went on @gregisenberg's pod to talk about Skydive @Atlassian @joshm @hursh @lauraentis @every also this is one of the most beautiful article experiences we've ever published...",
+      "summary": "Dan Shipper (danshipper on X) shared 3 recent updates. went on @gregisenberg's pod to talk about Skydive @Atlassian @joshm @hursh @lauraentis @every also this is one of the most beautiful article experiences we've ever published extremely proud of this team!! @lauraentis @dealville and many more awesome conversation!!",
+      "url": "https://x.com/danshipper/status/2133008825062162606",
+      "publishedAt": "2026-12-16T01:18:27.000Z",
       "tags": [
         "ai"
       ],
       "entities": [
-        "Dan Shipper",
-        "OpenAI"
+        "Dan Shipper"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-e90e4339f7f9",
-      "date": "2026-12-14",
-      "sourceType": "x",
-      "sourceName": "X",
-      "authorName": "Aditya Agarwal",
-      "title": "Aditya Agarwal on tools",
-      "takeaway": "I don't think Apple has any clue about how much their software/OS/app stack is getting disrupted right now.",
-      "summary": "Aditya Agarwal (adityaag on X) shared 2 recent updates. I don't think Apple has any clue about how much their software/OS/app stack is getting disrupted right now. And yes sure, let's keep on talking about SiriAI which can't even do speech-to-text. So much tech commentary is focused on \"What does it all mean?\", \"When will it happen?\" etc etc The answer is \"No one knows, just chill, more will be revealed\".",
-      "url": "https://x.com/adityaag/status/2132698868924170478",
-      "publishedAt": "2026-12-15T04:46:48.000Z",
-      "tags": [
-        "tools"
-      ],
-      "entities": [
-        "Aditya Agarwal"
-      ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
-    },
-    {
-      "id": "2026-12-14-x-cf4f9a641783",
+      "id": "2026-12-14-x-660958e7020f",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Sam Altman",
-      "title": "Sam Altman on tools",
-      "takeaway": "Skydive is very fast and when it works well you feel like a superhero. It is a small reminder of how much better technology can get. got some magic for you today!",
-      "summary": "Sam Altman (sama on X) shared 3 recent updates. Skydive is very fast and when it works well you feel like a superhero. It is a small reminder of how much better technology can get. got some magic for you today! This is not our Christmas present, but I am nonetheless very very happy about it.",
-      "url": "https://x.com/sama/status/2132570430586376613",
-      "publishedAt": "2026-12-14T20:16:26.000Z",
+      "title": "Sam Altman on ai",
+      "takeaway": "Come for the math updates, stay for Dan's adjective choices",
+      "summary": "Sam Altman (sama on X) shared 1 recent update. Come for the math updates, stay for Dan's adjective choices",
+      "url": "https://x.com/sama/status/2132863679729144211",
+      "publishedAt": "2026-12-15T15:41:42.000Z",
       "tags": [
-        "tools"
+        "ai"
       ],
       "entities": [
         "Sam Altman"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-x-0961002ad3df",
+      "id": "2026-12-14-x-73ca75bdd354",
       "date": "2026-12-14",
       "sourceType": "x",
       "sourceName": "X",
       "authorName": "Claude",
-      "title": "Claude on models and tools",
-      "takeaway": "Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it.",
-      "summary": "Claude (claudeai on X) shared 3 recent updates. Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date. Now in beta on iOS and Android. On Android, you can also scroll through and type into the widgets you make with Claude.",
-      "url": "https://x.com/claudeai/status/2132534213522149429",
-      "publishedAt": "2026-12-14T17:52:31.000Z",
+      "title": "Claude on enterprise and models",
+      "takeaway": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and see what others are building.",
+      "summary": "Claude (claudeai on X) shared 3 recent updates. Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and see what others are building. Access to Claude Science is moving into Claude, so researchers can do their scientific work alongside their other projects and tools. The core features are staying the same, including running jobs on your own clusters, iterative analysis, and reproducible results.",
+      "url": "https://x.com/claudeai/status/2132933995763511721",
+      "publishedAt": "2026-12-15T20:21:07.000Z",
       "tags": [
+        "enterprise",
         "models",
+        "product",
+        "research",
         "tools"
       ],
       "entities": [
         "Claude"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
-      "id": "2026-12-14-podcast-3a0b2ec61e62",
+      "id": "2026-12-14-podcast-1caac1653ecb",
       "date": "2026-12-14",
       "sourceType": "podcast",
-      "sourceName": "Unsupervised Learning",
-      "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL & Owning Your Model",
+      "sourceName": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
       "takeaway": "Enterprise AI is moving from chat rollout toward agentic workflows, with token budgets, rollout speed, and workflow integration becoming the practical bottlenecks.",
-      "summary": "And we see this, by the way, with a lot of agentic benchmarks as well. And then, of course, by leveraging proprietary data that lives within many of these enterprises. It's a really hard problem because first off, you have to be able to scale this to, you know, trillions of tokens, massive quantities of data so a human in the loop system just wouldn't work in the first place.",
-      "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
-      "publishedAt": "2026-12-14T13:55:09.000Z",
+      "summary": "One of the big takeaways is something I'm showing on screen now, that people are taking away that Harbor is the de facto standard for agent evals. And in Sydney, I saw a lot about how they're being forward-thinking in their AI product philosophy and how both enterprises and AI native teams are using them, uh, using Jira specifically in their process.",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-15T21:51:03.000Z",
       "tags": [
         "agents",
         "coding",
@@ -378,15 +363,14 @@
         "costs"
       ],
       "entities": [
-        "Unsupervised Learning",
-        "OpenAI",
+        "Latent Space",
         "Anthropic",
-        "Claude",
-        "Google",
-        "Microsoft",
-        "Meta"
+        "Codex",
+        "Cursor",
+        "Vercel",
+        "Perplexity"
       ],
-      "createdAt": "2026-12-16T06:28:24.963Z"
+      "createdAt": "2026-12-16T07:21:08.921Z"
     },
     {
       "id": "2026-12-13-x-13634bba5b65",
