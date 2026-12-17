@@ -1,7 +1,348 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T00:52:44.453Z",
+  "generatedAt": "2026-12-17T18:19:47.805Z",
   "snippets": [
+    {
+      "id": "2026-12-16-x-54702e07e967",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on ai",
+      "takeaway": "just caught one of the weird bot accounts on our youtube leaking their prompt why do people do this?",
+      "summary": "Swyx (swyx on X) shared 1 recent update. just caught one of the weird bot accounts on our youtube leaking their prompt why do people do this?",
+      "url": "https://x.com/swyx/status/2133250191809712613",
+      "publishedAt": "2026-12-16T17:17:34.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Swyx"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-x-f2a23e52815e",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Josh Woodward",
+      "title": "Josh Woodward on agents",
+      "takeaway": "🎉 Now rolling out: Immersive Audio Overviews in Notebook Our biggest upgrade yet to our original podcast format: - add music and sound effects - add up to 10 hosts - define their...",
+      "summary": "Josh Woodward (joshwoodward on X) shared 3 recent updates. 🎉 Now rolling out: Immersive Audio Overviews in Notebook Our biggest upgrade yet to our original podcast format: - add music and sound effects - add up to 10 hosts - define their roles (co-anchors, host+guest, etc) This is now available to Pro and Ultra users on mobile & web and rolling out to Free users over the coming weeks. Try it out and let us know what you think!",
+      "url": "https://x.com/joshwoodward/status/2133262953063534669",
+      "publishedAt": "2026-12-16T18:08:16.000Z",
+      "tags": [
+        "agents",
+        "tools"
+      ],
+      "entities": [
+        "Josh Woodward"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-x-70db2947b60c",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Boris Cherny",
+      "title": "Boris Cherny on agents and coding",
+      "takeaway": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily.",
+      "summary": "Boris Cherny (bcherny on X) shared 2 recent updates. As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.",
+      "url": "https://x.com/bcherny/status/2133385146942529738",
+      "publishedAt": "2026-12-17T02:13:50.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "models",
+        "costs",
+        "product"
+      ],
+      "entities": [
+        "Boris Cherny"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-x-c61620c68a3b",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on coding and models",
+      "takeaway": "Last year during holiday break we had a Claude Code moment where people realized how great it was and adoption massively took off.",
+      "summary": "Peter Yang (petergyang on X) shared 1 recent update. Last year during holiday break we had a Claude Code moment where people realized how great it was and adoption massively took off. This year I think all the labs - OpenAI, Anthropic, Google, and maybe Meta? - are racing to have a similar moment. So I don't think the shipping is slowly down anytime soon.",
+      "url": "https://x.com/petergyang/status/2133382542690857284",
+      "publishedAt": "2026-12-17T02:03:29.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Peter Yang",
+        "OpenAI",
+        "Anthropic",
+        "Claude",
+        "Google",
+        "Meta"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-x-f392ef65d839",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Madhu Guru",
+      "title": "Madhu Guru on ai",
+      "takeaway": "kabhi muse-y kabhi gham",
+      "summary": "Madhu Guru (realmadhuguru on X) shared 1 recent update. kabhi muse-y kabhi gham",
+      "url": "https://x.com/realmadhuguru/status/2133238866358485022",
+      "publishedAt": "2026-12-16T16:32:34.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Madhu Guru"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-x-ad8a5e3b0f4f",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thariq",
+      "title": "Thariq on agents and coding",
+      "takeaway": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes you can see this starting with the twitch streamers, but it's not just games.",
+      "summary": "Thariq (trq212 on X) shared 1 recent update. the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes you can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d art, animation, videos, etc it doesn't have to be slop, bring your own sketches, mocap footage, psd files, video clips, beats, and build on them, you can use your own tools and the agents will work with...",
+      "url": "https://x.com/trq212/status/2133367730829152601",
+      "publishedAt": "2026-12-17T01:04:37.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Thariq",
+        "Codex"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-x-8177bcfcfbd0",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on agents and coding",
+      "takeaway": "I always admired what @sdrzn and team built at Cline. They were one of the first to show the world what coding agents could do, and did it all in the open.",
+      "summary": "Amjad Masad (amasad on X) shared 2 recent updates. I always admired what @sdrzn and team built at Cline. They were one of the first to show the world what coding agents could do, and did it all in the open. We’ve been focused on bringing software dev to everyone in the enterprise. With Cline, we bring professional developers into the same workspace. Welcome to Replit! Code Reviews!",
+      "url": "https://x.com/amasad/status/2133238550019653859",
+      "publishedAt": "2026-12-16T16:31:18.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise"
+      ],
+      "entities": [
+        "Amjad Masad",
+        "Replit"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-x-147825b07d6c",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on agents",
+      "takeaway": "I feel privileged to announce that Mark Mildenberger is joining Vercel as Chief Legal Officer. As former Chief Counsel at AWS, he saw quarterly revenue grow from under $1B to $46B...",
+      "summary": "Guillermo Rauch (rauchg on X) shared 3 recent updates. I feel privileged to announce that Mark Mildenberger is joining Vercel as Chief Legal Officer. As former Chief Counsel at AWS, he saw quarterly revenue grow from under $1B to $46B over 14 years. Excited to build the next chapter of Vercel together Making the fastest deployment infrastructure in the world pushes us to improve the entire stack.",
+      "url": "https://x.com/rauchg/status/2133355992280887723",
+      "publishedAt": "2026-12-17T00:17:59.000Z",
+      "tags": [
+        "agents"
+      ],
+      "entities": [
+        "Guillermo Rauch",
+        "Vercel"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-x-5d279cdb6db8",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on agents and coding",
+      "takeaway": "Current model meta IMO Astra 6.3 CEO and science researcher Gemini Neon software engineer Opus 5.5 curdmudgeon engineering manager and adversarial neckbeard Adding Gemini...",
+      "summary": "Garry Tan (garrytan on X) shared 3 recent updates. Current model meta IMO Astra 6.3 CEO and science researcher Gemini Neon software engineer Opus 5.5 curdmudgeon engineering manager and adversarial neckbeard Adding Gemini Decisions 2 API to your AI agent to process your voice messages is very fun and interesting. Some days I literally feel like I'm building the computer in Her. This is one of those days.",
+      "url": "https://x.com/garrytan/status/2133403410716312054",
+      "publishedAt": "2026-12-17T03:26:24.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "models",
+        "costs",
+        "product"
+      ],
+      "entities": [
+        "Garry Tan",
+        "Meta"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-x-908016f47e85",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on ai",
+      "takeaway": "Made a 8-min step-by-step tutorial on how I made this (YouTube link below) so cool! Watch on YouTube:",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 3 recent updates. Made a 8-min step-by-step tutorial on how I made this (YouTube link below) so cool! Watch on YouTube:",
+      "url": "https://x.com/zarazhangrui/status/2133355046574461414",
+      "publishedAt": "2026-12-17T00:14:13.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-x-3544f5fbb621",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on ai",
+      "takeaway": "Wire sent, Series A closed, thrilled to back some exceptional humans - perfect end to this year. Expect to hear about their work in the upcoming year..",
+      "summary": "Nikunj Kothari (nikunj on X) shared 1 recent update. Wire sent, Series A closed, thrilled to back some exceptional humans - perfect end to this year. Expect to hear about their work in the upcoming year.. or maybe not since they largely crush in silence 🫡",
+      "url": "https://x.com/nikunj/status/2133348631482859976",
+      "publishedAt": "2026-12-16T23:48:44.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Nikunj Kothari"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-x-c2e571240190",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on models",
+      "takeaway": "VIBE SHIFT: When Astra 6.3 came out we said it was a good model, but no one on our team @every had switched to it. but Astra 6.",
+      "summary": "Dan Shipper (danshipper on X) shared 3 recent updates. VIBE SHIFT: When Astra 6.3 came out we said it was a good model, but no one on our team @every had switched to it. but Astra 6.3 in Persistent mode is starting to melt our cold hearts. you can do genuinely new things with it, and it's starting to feel weird not being able to say \"go work on this for 6 hours\" lfg all this and much more in today's @every:",
+      "url": "https://x.com/danshipper/status/2133336668480421945",
+      "publishedAt": "2026-12-16T23:01:11.000Z",
+      "tags": [
+        "models"
+      ],
+      "entities": [
+        "Dan Shipper"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-x-b61a36276fd8",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aditya Agarwal",
+      "title": "Aditya Agarwal on models and costs",
+      "takeaway": "I keep hearing about teams building 10x faster with AI. Yet so many of the smartest people I meet are building versions of the same idea.",
+      "summary": "Aditya Agarwal (adityaag on X) shared 2 recent updates. I keep hearing about teams building 10x faster with AI. Yet so many of the smartest people I meet are building versions of the same idea. I’m much more interested in what you’re willing to attempt today that you wouldn’t have touched two years ago. This is a big part of why we've refocused @spc exclusively on people working on frontier technologies and markets.",
+      "url": "https://x.com/adityaag/status/2133263628061049275",
+      "publishedAt": "2026-12-16T18:10:57.000Z",
+      "tags": [
+        "models",
+        "costs",
+        "product",
+        "research"
+      ],
+      "entities": [
+        "Aditya Agarwal"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-x-e70afc99c335",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Sam Altman",
+      "title": "Sam Altman on ai",
+      "takeaway": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
+      "summary": "Sam Altman (sama on X) shared 3 recent updates. We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt. (And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)",
+      "url": "https://x.com/sama/status/2133329653511401622",
+      "publishedAt": "2026-12-16T22:33:19.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Sam Altman"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-x-4de9a34f0d56",
+      "date": "2026-12-16",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Claude",
+      "title": "Claude on models",
+      "takeaway": "Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans.",
+      "summary": "Claude (claudeai on X) shared 2 recent updates. Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans. We've also added new redlining capabilities in Word, and faster deck building in PowerPoint. Read more: Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment would look like with the world’s top oncologists, plus 24/7 nursing support.",
+      "url": "https://x.com/claudeai/status/2133249367868092649",
+      "publishedAt": "2026-12-16T17:14:17.000Z",
+      "tags": [
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Claude"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
+    {
+      "id": "2026-12-16-podcast-1caac1653ecb",
+      "date": "2026-12-16",
+      "sourceType": "podcast",
+      "sourceName": "Latent Space",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "takeaway": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics. I'm always curious about, you know, what people are doing to use agentic AIs as part of their workflow.",
+      "summary": "I'm always curious about, you know, what people are doing to use agentic AIs as part of their workflow. Going back briefly to the, the conversation about agentic workflows, I find it really fascinating that one of the things that agents are enabling is the person in the wet lab doing the experiments to actually have the informatio-information they need to quickly iterate, whereas they would have r-perhaps required a feedback l-cycle with a bunch of different people before they could make a good decision.",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-17T02:22:56.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Latent Space",
+        "OpenAI",
+        "Anthropic",
+        "Claude",
+        "Google",
+        "Meta",
+        "Box"
+      ],
+      "createdAt": "2026-12-17T18:19:47.805Z"
+    },
     {
       "id": "2026-12-15-x-c90f57738aec",
       "date": "2026-12-15",
