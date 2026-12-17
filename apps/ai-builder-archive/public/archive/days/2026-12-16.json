@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-16",
-  "generatedAt": "2026-12-17T19:40:49.983Z",
+  "generatedAt": "2026-12-17T21:09:28.829Z",
   "feedGeneratedAt": "2026-12-17T06:27:19.914Z",
   "snippets": [
     {
@@ -21,7 +21,7 @@
       "entities": [
         "Swyx"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-x-f2a23e52815e",
@@ -41,7 +41,7 @@
       "entities": [
         "Josh Woodward"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-x-70db2947b60c",
@@ -64,7 +64,7 @@
       "entities": [
         "Boris Cherny"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-x-c61620c68a3b",
@@ -89,7 +89,7 @@
         "Google",
         "Meta"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-x-f392ef65d839",
@@ -108,7 +108,7 @@
       "entities": [
         "Madhu Guru"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-x-ad8a5e3b0f4f",
@@ -131,7 +131,7 @@
         "Thariq",
         "Codex"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-x-8177bcfcfbd0",
@@ -153,7 +153,7 @@
         "Amjad Masad",
         "Replit"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-x-147825b07d6c",
@@ -173,7 +173,7 @@
         "Guillermo Rauch",
         "Vercel"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-x-5d279cdb6db8",
@@ -197,7 +197,7 @@
         "Garry Tan",
         "Meta"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-x-908016f47e85",
@@ -216,7 +216,7 @@
       "entities": [
         "Zara Zhang"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-x-3544f5fbb621",
@@ -235,7 +235,7 @@
       "entities": [
         "Nikunj Kothari"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-x-c2e571240190",
@@ -254,7 +254,7 @@
       "entities": [
         "Dan Shipper"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-x-b61a36276fd8",
@@ -276,7 +276,7 @@
       "entities": [
         "Aditya Agarwal"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-x-e70afc99c335",
@@ -295,7 +295,7 @@
       "entities": [
         "Sam Altman"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-x-4de9a34f0d56",
@@ -315,7 +315,7 @@
       "entities": [
         "Claude"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     },
     {
       "id": "2026-12-16-podcast-1caac1653ecb",
@@ -343,7 +343,7 @@
         "Meta",
         "Box"
       ],
-      "createdAt": "2026-12-17T19:40:49.983Z"
+      "createdAt": "2026-12-17T21:09:28.829Z"
     }
   ]
 }
