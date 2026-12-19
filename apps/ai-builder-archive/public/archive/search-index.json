@@ -1,7 +1,279 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T22:41:53.776Z",
+  "generatedAt": "2026-12-19T17:33:04.544Z",
   "snippets": [
+    {
+      "id": "2026-12-18-x-284238b88370",
+      "date": "2026-12-18",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on agents and coding",
+      "takeaway": "My history with Atlassian goes all the way back to the 2015 IPO, when I wrote my then biggest-ever bull case thesis for why $TEAM was one of the most enduring SaaS businesses of...",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. My history with Atlassian goes all the way back to the 2015 IPO, when I wrote my then biggest-ever bull case thesis for why $TEAM was one of the most enduring SaaS businesses of all time, with an unstoppable revenue engine at $300m and growing. Now with $7.",
+      "url": "https://x.com/swyx/status/2133952036786110841",
+      "publishedAt": "2026-12-18T15:46:27.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "models",
+        "costs",
+        "tools"
+      ],
+      "entities": [
+        "Swyx",
+        "Claude",
+        "Codex",
+        "Cursor"
+      ],
+      "createdAt": "2026-12-19T17:33:04.544Z"
+    },
+    {
+      "id": "2026-12-18-x-b0974e8791b9",
+      "date": "2026-12-18",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Josh Woodward",
+      "title": "Josh Woodward on models and research",
+      "takeaway": "🎉 New in Gemini: Gemini Helium We love how fast and accurate this model is on multi-step and multi-turn tasks. Enjoy!",
+      "summary": "Josh Woodward (joshwoodward on X) shared 3 recent updates. 🎉 New in Gemini: Gemini Helium We love how fast and accurate this model is on multi-step and multi-turn tasks. Enjoy! ✅ Papercut fixed: adjust how fast Gemini talks You can now set the speaking speed between 0.75x and 2x in Settings &gt; Voice on Android and iOS. The speed applies to Gemini Live and anything Gemini reads aloud. Any 2x’ers out there? Agree",
+      "url": "https://x.com/joshwoodward/status/2133966794465632637",
+      "publishedAt": "2026-12-18T16:45:05.000Z",
+      "tags": [
+        "models",
+        "research",
+        "tools"
+      ],
+      "entities": [
+        "Josh Woodward"
+      ],
+      "createdAt": "2026-12-19T17:33:04.544Z"
+    },
+    {
+      "id": "2026-12-18-x-e8e6ee618977",
+      "date": "2026-12-18",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on models",
+      "takeaway": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. Live video and audio rolling out to ChatGPT across all paid plans.",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 3 recent updates. OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. Microsoft Windows",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "publishedAt": "2026-12-19T05:41:43.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thibault Sottiaux",
+        "Microsoft"
+      ],
+      "createdAt": "2026-12-19T17:33:04.544Z"
+    },
+    {
+      "id": "2026-12-18-x-3b304175d745",
+      "date": "2026-12-18",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on tools",
+      "takeaway": "I am very optimistic about AI but job displacement is going to be very real in 2027 around the world.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. I am very optimistic about AI but job displacement is going to be very real in 2027 around the world. The reality is that most white collar work at most companies AI can handle end to end or maybe you need 1/10th of the headcount to handle. Long term I hope it'll let us all have more fulfilling jobs. Short term there's going to be pain unfortunately.",
+      "url": "https://x.com/petergyang/status/2134078960518762551",
+      "publishedAt": "2026-12-19T00:10:48.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Peter Yang"
+      ],
+      "createdAt": "2026-12-19T17:33:04.544Z"
+    },
+    {
+      "id": "2026-12-18-x-91fba07d81cc",
+      "date": "2026-12-18",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thariq",
+      "title": "Thariq on product",
+      "takeaway": "over the holidays I’ll try and do a livestream with some cracked game design friends like @OdyLUNCHBOY (one of the creators of TFT)",
+      "summary": "Thariq (trq212 on X) shared 1 recent update. over the holidays I’ll try and do a livestream with some cracked game design friends like @OdyLUNCHBOY (one of the creators of TFT)",
+      "url": "https://x.com/trq212/status/2134084249175404705",
+      "publishedAt": "2026-12-19T00:31:49.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Thariq"
+      ],
+      "createdAt": "2026-12-19T17:33:04.544Z"
+    },
+    {
+      "id": "2026-12-18-x-dfca66889222",
+      "date": "2026-12-18",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on models",
+      "takeaway": "GPT2 could come up with more convincing AGI takeover scenarios. No better testament to Replit’s security than being trusted by the companies that secure everyone else’s software.",
+      "summary": "Amjad Masad (amasad on X) shared 3 recent updates. GPT2 could come up with more convincing AGI takeover scenarios. No better testament to Replit’s security than being trusted by the companies that secure everyone else’s software. We’ve democratized schitzoanalysis.",
+      "url": "https://x.com/amasad/status/2134106173506978244",
+      "publishedAt": "2026-12-19T01:58:56.000Z",
+      "tags": [
+        "models"
+      ],
+      "entities": [
+        "Amjad Masad",
+        "Replit"
+      ],
+      "createdAt": "2026-12-19T17:33:04.544Z"
+    },
+    {
+      "id": "2026-12-18-x-bd2df39c7863",
+      "date": "2026-12-18",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on ai",
+      "takeaway": "The legendary $5 Vercel plan of the prophecy is here. Enjoy! 🎅 It’s so fast and efficient In its first 6 weeks, Vercel Security Review has fixed 110,000+ vulnerabilities.",
+      "summary": "Guillermo Rauch (rauchg on X) shared 3 recent updates. The legendary $5 Vercel plan of the prophecy is here. Enjoy! 🎅 It’s so fast and efficient In its first 6 weeks, Vercel Security Review has fixed 110,000+ vulnerabilities. Of which 27,000 were critical or high The biggest W here is that we're preventing vulnerabilities from being shipped in the first place. Our ambition is to help you build perfect software",
+      "url": "https://x.com/rauchg/status/2134063735912460781",
+      "publishedAt": "2026-12-18T23:10:18.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Guillermo Rauch",
+        "Vercel"
+      ],
+      "createdAt": "2026-12-19T17:33:04.544Z"
+    },
+    {
+      "id": "2026-12-18-x-c9749e980fb8",
+      "date": "2026-12-18",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on tools",
+      "takeaway": "Breaking: entire venture capital industry at risk Seed investor when a startup they completely forgot about pivots and gets acquired for billions",
+      "summary": "Matt Turck (mattturck on X) shared 2 recent updates. Breaking: entire venture capital industry at risk Seed investor when a startup they completely forgot about pivots and gets acquired for billions",
+      "url": "https://x.com/mattturck/status/2134115367664406568",
+      "publishedAt": "2026-12-19T02:35:28.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Matt Turck"
+      ],
+      "createdAt": "2026-12-19T17:33:04.544Z"
+    },
+    {
+      "id": "2026-12-18-x-016d2391cf95",
+      "date": "2026-12-18",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on tools",
+      "takeaway": "Everyone should make their “2026 wrapped”:",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 1 recent update. Everyone should make their “2026 wrapped”:",
+      "url": "https://x.com/zarazhangrui/status/2133909089940062582",
+      "publishedAt": "2026-12-18T12:55:47.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-19T17:33:04.544Z"
+    },
+    {
+      "id": "2026-12-18-x-b8025c6bcaaf",
+      "date": "2026-12-18",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on ai",
+      "takeaway": "a few of my predictions for AI in 2027 very silly read the rest from the whole @every team",
+      "summary": "Dan Shipper (danshipper on X) shared 3 recent updates. a few of my predictions for AI in 2027 very silly read the rest from the whole @every team",
+      "url": "https://x.com/danshipper/status/2134048958423187788",
+      "publishedAt": "2026-12-18T22:11:35.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Dan Shipper"
+      ],
+      "createdAt": "2026-12-19T17:33:04.544Z"
+    },
+    {
+      "id": "2026-12-18-x-8486f97b52e3",
+      "date": "2026-12-18",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aditya Agarwal",
+      "title": "Aditya Agarwal on models and tools",
+      "takeaway": "My 10-year old decided to solve P=NP last week (this is not a joke). This is obviously insane and silly....but at the same time, kinda awesome?",
+      "summary": "Aditya Agarwal (adityaag on X) shared 3 recent updates. My 10-year old decided to solve P=NP last week (this is not a joke). This is obviously insane and silly....but at the same time, kinda awesome? I found out when I noticed that my browser would keep on opening a new tab called \"P = NP Relay\". When I harassed him about it, he said that he needed to access \"all the accounts he could\". His motivation?",
+      "url": "https://x.com/adityaag/status/2134088547909210272",
+      "publishedAt": "2026-12-19T00:48:53.000Z",
+      "tags": [
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Aditya Agarwal",
+        "Anthropic"
+      ],
+      "createdAt": "2026-12-19T17:33:04.544Z"
+    },
+    {
+      "id": "2026-12-18-x-a279d635f1b2",
+      "date": "2026-12-18",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Claude",
+      "title": "Claude on coding and models",
+      "takeaway": "EINDER is Boris Acket’s ongoing series about the pull between control and surrender. For this edition, Boris used Claude Code to build a 3D simulation, so he could sketch how the...",
+      "summary": "Claude (claudeai on X) shared 1 recent update. EINDER is Boris Acket’s ongoing series about the pull between control and surrender. For this edition, Boris used Claude Code to build a 3D simulation, so he could sketch how the fabric might move before it was ever hung.",
+      "url": "https://x.com/claudeai/status/2133949120301912506",
+      "publishedAt": "2026-12-18T15:34:51.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Claude"
+      ],
+      "createdAt": "2026-12-19T17:33:04.544Z"
+    },
+    {
+      "id": "2026-12-18-podcast-1caac1653ecb",
+      "date": "2026-12-18",
+      "sourceType": "podcast",
+      "sourceName": "Latent Space",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "takeaway": "Enterprise AI is moving from chat rollout toward agentic workflows, with token budgets, rollout speed, and workflow integration becoming the practical bottlenecks.",
+      "summary": "You also have AI agents that are collaborating with, with you and a human. Uh, it was the champion of the small business, you know, enterprise soft- uh, small business software, I think. Because the actual story assets are entirely based on our design system tokens.",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Latent Space",
+        "Claude",
+        "Google",
+        "Box"
+      ],
+      "createdAt": "2026-12-19T17:33:04.544Z"
+    },
     {
       "id": "2026-12-17-x-6af80c9d0f4f",
       "date": "2026-12-17",
