@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-18",
-  "generatedAt": "2026-12-19T17:33:04.544Z",
+  "generatedAt": "2026-12-19T19:03:47.106Z",
   "feedGeneratedAt": "2026-12-19T06:25:00.447Z",
   "snippets": [
     {
@@ -28,7 +28,7 @@
         "Codex",
         "Cursor"
       ],
-      "createdAt": "2026-12-19T17:33:04.544Z"
+      "createdAt": "2026-12-19T19:03:47.106Z"
     },
     {
       "id": "2026-12-18-x-b0974e8791b9",
@@ -49,7 +49,7 @@
       "entities": [
         "Josh Woodward"
       ],
-      "createdAt": "2026-12-19T17:33:04.544Z"
+      "createdAt": "2026-12-19T19:03:47.106Z"
     },
     {
       "id": "2026-12-18-x-e8e6ee618977",
@@ -70,7 +70,7 @@
         "Thibault Sottiaux",
         "Microsoft"
       ],
-      "createdAt": "2026-12-19T17:33:04.544Z"
+      "createdAt": "2026-12-19T19:03:47.106Z"
     },
     {
       "id": "2026-12-18-x-3b304175d745",
@@ -89,7 +89,7 @@
       "entities": [
         "Peter Yang"
       ],
-      "createdAt": "2026-12-19T17:33:04.544Z"
+      "createdAt": "2026-12-19T19:03:47.106Z"
     },
     {
       "id": "2026-12-18-x-91fba07d81cc",
@@ -110,7 +110,7 @@
       "entities": [
         "Thariq"
       ],
-      "createdAt": "2026-12-19T17:33:04.544Z"
+      "createdAt": "2026-12-19T19:03:47.106Z"
     },
     {
       "id": "2026-12-18-x-dfca66889222",
@@ -130,7 +130,7 @@
         "Amjad Masad",
         "Replit"
       ],
-      "createdAt": "2026-12-19T17:33:04.544Z"
+      "createdAt": "2026-12-19T19:03:47.106Z"
     },
     {
       "id": "2026-12-18-x-bd2df39c7863",
@@ -150,7 +150,7 @@
         "Guillermo Rauch",
         "Vercel"
       ],
-      "createdAt": "2026-12-19T17:33:04.544Z"
+      "createdAt": "2026-12-19T19:03:47.106Z"
     },
     {
       "id": "2026-12-18-x-c9749e980fb8",
@@ -169,7 +169,7 @@
       "entities": [
         "Matt Turck"
       ],
-      "createdAt": "2026-12-19T17:33:04.544Z"
+      "createdAt": "2026-12-19T19:03:47.106Z"
     },
     {
       "id": "2026-12-18-x-016d2391cf95",
@@ -188,7 +188,7 @@
       "entities": [
         "Zara Zhang"
       ],
-      "createdAt": "2026-12-19T17:33:04.544Z"
+      "createdAt": "2026-12-19T19:03:47.106Z"
     },
     {
       "id": "2026-12-18-x-b8025c6bcaaf",
@@ -207,7 +207,7 @@
       "entities": [
         "Dan Shipper"
       ],
-      "createdAt": "2026-12-19T17:33:04.544Z"
+      "createdAt": "2026-12-19T19:03:47.106Z"
     },
     {
       "id": "2026-12-18-x-8486f97b52e3",
@@ -228,7 +228,7 @@
         "Aditya Agarwal",
         "Anthropic"
       ],
-      "createdAt": "2026-12-19T17:33:04.544Z"
+      "createdAt": "2026-12-19T19:03:47.106Z"
     },
     {
       "id": "2026-12-18-x-a279d635f1b2",
@@ -249,7 +249,7 @@
       "entities": [
         "Claude"
       ],
-      "createdAt": "2026-12-19T17:33:04.544Z"
+      "createdAt": "2026-12-19T19:03:47.106Z"
     },
     {
       "id": "2026-12-18-podcast-1caac1653ecb",
@@ -274,7 +274,7 @@
         "Google",
         "Box"
       ],
-      "createdAt": "2026-12-19T17:33:04.544Z"
+      "createdAt": "2026-12-19T19:03:47.106Z"
     }
   ]
 }
