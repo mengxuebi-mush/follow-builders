@@ -1,7 +1,316 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T22:00:36.843Z",
+  "generatedAt": "2026-12-20T17:41:37.955Z",
   "snippets": [
+    {
+      "id": "2026-12-19-x-b1d90373e921",
+      "date": "2026-12-19",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on ai",
+      "takeaway": "thanks to everyone who came, our guy is still working on the proshot of the show but excited to share my audition song.",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. thanks to everyone who came, our guy is still working on the proshot of the show but excited to share my audition song. been roughly 1 year since i joined BOW and it’s the best thing i’ve done since moving back to SF. if you sing or play (especially brass, woodwinds), please dm, we are recruiting for 2027. shows every 6 months @ManifestHQ @_jasonwei",
+      "url": "https://x.com/swyx/status/2134336007386583532",
+      "publishedAt": "2026-12-19T17:12:12.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Swyx"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
+    {
+      "id": "2026-12-19-x-1ccdc48dcd68",
+      "date": "2026-12-19",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on ai",
+      "takeaway": "Back to 100%. What will you do this weekend?",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 1 recent update. Back to 100%. What will you do this weekend?",
+      "url": "https://x.com/thsottiaux/status/2134413765903069224",
+      "publishedAt": "2026-12-19T22:21:11.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thibault Sottiaux"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
+    {
+      "id": "2026-12-19-x-ae83502e3e1c",
+      "date": "2026-12-19",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on models and tools",
+      "takeaway": "lol it's the age of invention 😂 Can't believe I paid 2,000 yen for this GPT image 1 level AI 😂 Hey @Blizzard_Ent @StarCraft I assume you're paying attention to what's happening...",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. lol it's the age of invention 😂 Can't believe I paid 2,000 yen for this GPT image 1 level AI 😂 Hey @Blizzard_Ent @StarCraft I assume you're paying attention to what's happening in AI and gaming. Hope it won't take another 4 years to cook Starcraft at this point?",
+      "url": "https://x.com/petergyang/status/2134399561766695339",
+      "publishedAt": "2026-12-19T21:24:45.000Z",
+      "tags": [
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Peter Yang"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
+    {
+      "id": "2026-12-19-x-69cca987dc72",
+      "date": "2026-12-19",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nan Yu",
+      "title": "Nan Yu on ai",
+      "takeaway": "We are gonna reinvent remote work from first principles",
+      "summary": "Nan Yu (thenanyu on X) shared 1 recent update. We are gonna reinvent remote work from first principles",
+      "url": "https://x.com/thenanyu/status/2134403515871310011",
+      "publishedAt": "2026-12-19T21:40:28.000Z",
+      "tags": [
+        "coding"
+      ],
+      "entities": [
+        "Nan Yu"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
+    {
+      "id": "2026-12-19-x-9e4f2be524e4",
+      "date": "2026-12-19",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thariq",
+      "title": "Thariq on agents and coding",
+      "takeaway": "streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect I think...",
+      "summary": "Thariq (trq212 on X) shared 3 recent updates. streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect I think there's more we could do with the sidebar in streamer mode, but it's quite unclear what to hide all the really good vibecoded game content is on instagram and they don't say anything about AI or agents one proposal we have is that is to hide your...",
+      "url": "https://x.com/trq212/status/2134383291226787907",
+      "publishedAt": "2026-12-19T20:20:06.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thariq"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
+    {
+      "id": "2026-12-19-x-d71385fb5c86",
+      "date": "2026-12-19",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on ai",
+      "takeaway": "Reading between the lines it seems like AI is about to make pretraining significantly more efficient (cheaper) and lower barriers to entry.",
+      "summary": "Amjad Masad (amasad on X) shared 1 recent update. Reading between the lines it seems like AI is about to make pretraining significantly more efficient (cheaper) and lower barriers to entry. Which is exciting, even if it’s gate-kept for now.",
+      "url": "https://x.com/amasad/status/2134173987920113918",
+      "publishedAt": "2026-12-19T06:28:24.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Amjad Masad"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
+    {
+      "id": "2026-12-19-x-8f522c24ce50",
+      "date": "2026-12-19",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on costs and tools",
+      "takeaway": "I will give a bunch of these away for people in the replies. Free Pro + Token Pass for a month. Tell me what you want to ship ↓ Vercel 🎄🎅 ☃️ $10 bundle: Pro + Token Pass.",
+      "summary": "Guillermo Rauch (rauchg on X) shared 3 recent updates. I will give a bunch of these away for people in the replies. Free Pro + Token Pass for a month. Tell me what you want to ship ↓ Vercel 🎄🎅 ☃️ $10 bundle: Pro + Token Pass. Everything you need to ship the most ambitious projects during the holidays 😁 We've patched all Node.js 26.x Functions on Vercel, across 19 regions. No redeploy needed. Very thankful to the Vercel teams keeping the platform safe 24x7.",
+      "url": "https://x.com/rauchg/status/2134489649657852221",
+      "publishedAt": "2026-12-20T03:22:44.000Z",
+      "tags": [
+        "costs",
+        "tools"
+      ],
+      "entities": [
+        "Guillermo Rauch",
+        "Vercel"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
+    {
+      "id": "2026-12-19-x-bf27607408fe",
+      "date": "2026-12-19",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on agents and enterprise",
+      "takeaway": "The market is for sure under-appreciating how much talent will be necessary to go enable agents in enterprises.",
+      "summary": "Aaron Levie (levie on X) shared 2 recent updates. The market is for sure under-appreciating how much talent will be necessary to go enable agents in enterprises. The diffusion of agents into real workflows beyond coding won’t be able to happen without highly technical folks out there that are super AI-pilled and have an ability to drive change in organizations.",
+      "url": "https://x.com/levie/status/2134193749857042681",
+      "publishedAt": "2026-12-19T07:46:56.000Z",
+      "tags": [
+        "agents",
+        "enterprise",
+        "models",
+        "costs",
+        "product"
+      ],
+      "entities": [
+        "Aaron Levie"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
+    {
+      "id": "2026-12-19-x-cd7c756ac6ef",
+      "date": "2026-12-19",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Ryo Lu",
+      "title": "Ryo Lu on models and tools",
+      "takeaway": "you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps...",
+      "summary": "Ryo Lu (ryolu_ on X) shared 2 recent updates. you can now walk into my screensaver 日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps all in your browser made with gpt-6.3 astra play here, solo or with friends:",
+      "url": "https://x.com/ryolu_/status/2134499713105920390",
+      "publishedAt": "2026-12-20T04:02:43.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Ryo Lu"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
+    {
+      "id": "2026-12-19-x-10e31003bbf6",
+      "date": "2026-12-19",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on models and tools",
+      "takeaway": "Imagine how awesome the world could be if founders and scientists could have Model 7 The singularity happening private is a very bad thing",
+      "summary": "Garry Tan (garrytan on X) shared 2 recent updates. Imagine how awesome the world could be if founders and scientists could have Model 7 The singularity happening private is a very bad thing",
+      "url": "https://x.com/garrytan/status/2134474546413744295",
+      "publishedAt": "2026-12-20T02:22:43.000Z",
+      "tags": [
+        "models",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
+    {
+      "id": "2026-12-19-x-202fcd9a6921",
+      "date": "2026-12-19",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on tools",
+      "takeaway": "Highly recommend this as a weekend/holiday project! The dots only connect looking backward This has been happening for at least a year But the difference is that for software,...",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 3 recent updates. Highly recommend this as a weekend/holiday project! The dots only connect looking backward This has been happening for at least a year But the difference is that for software, people seem to enjoy the creation process more than the consumption. Not that any people actually consume software as content This is the cutest app I’ve used in a while, so delightful 😍",
+      "url": "https://x.com/zarazhangrui/status/2134347222343168054",
+      "publishedAt": "2026-12-19T17:56:46.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
+    {
+      "id": "2026-12-19-x-c48d5e5a6315",
+      "date": "2026-12-19",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on models and tools",
+      "takeaway": "\"What are you so afraid of?\" I had originally joined the @CommunionIndia to spend some time with @vijayshekhar.",
+      "summary": "Nikunj Kothari (nikunj on X) shared 2 recent updates. \"What are you so afraid of?\" I had originally joined the @CommunionIndia to spend some time with @vijayshekhar. But in his classic fashion, he thrust me on stage and rapid fire asked me a lot of heavy hitting questions primarily on AI, India's role, and how does one prepare for 2027.",
+      "url": "https://x.com/nikunj/status/2134288652058382737",
+      "publishedAt": "2026-12-19T14:04:02.000Z",
+      "tags": [
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Nikunj Kothari",
+        "Claude"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
+    {
+      "id": "2026-12-19-x-b190236c4838",
+      "date": "2026-12-19",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on coding and enterprise",
+      "takeaway": "this makes me quite angry morally bankrupt to say we made a thing so powerful only we can be trusted to use it.",
+      "summary": "Dan Shipper (danshipper on X) shared 1 recent update. this makes me quite angry morally bankrupt to say we made a thing so powerful only we can be trusted to use it. especially when the same move also cements your commercial position the only viable, consistent moral position here is to treat yourself with the same level of suspicion and controls as you do everyone else.",
+      "url": "https://x.com/danshipper/status/2134325134206833023",
+      "publishedAt": "2026-12-19T16:29:00.000Z",
+      "tags": [
+        "coding",
+        "enterprise"
+      ],
+      "entities": [
+        "Dan Shipper"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
+    {
+      "id": "2026-12-19-x-da3c89359431",
+      "date": "2026-12-19",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Sam Altman",
+      "title": "Sam Altman on ai",
+      "takeaway": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q: Skydive for Windows. And some access for Plus users over the holidays!",
+      "summary": "Sam Altman (sama on X) shared 2 recent updates. The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q: Skydive for Windows. And some access for Plus users over the holidays!",
+      "url": "https://x.com/sama/status/2134459705598894566",
+      "publishedAt": "2026-12-20T01:23:44.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Sam Altman"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
+    {
+      "id": "2026-12-19-podcast-52b21e3f4c65",
+      "date": "2026-12-19",
+      "sourceType": "podcast",
+      "sourceName": "Unsupervised Learning",
+      "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+      "takeaway": "Enterprise AI is moving from chat rollout toward agentic workflows, with token budgets, rollout speed, and workflow integration becoming the practical bottlenecks.",
+      "summary": "And now they have agents to help them. I think that Fireworks and Extend will try very hard to build new features that create more stickiness, more enterprise willingness to pay on top of those megawatts. I will let them do that hard work, and I will focus on being the token factory for the world.",
+      "url": "https://www.youtube.com/@RedpointAI",
+      "publishedAt": "2026-12-17T13:55:47.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Unsupervised Learning",
+        "OpenAI",
+        "Anthropic",
+        "Google"
+      ],
+      "createdAt": "2026-12-20T17:41:37.955Z"
+    },
     {
       "id": "2026-12-18-x-284238b88370",
       "date": "2026-12-18",
