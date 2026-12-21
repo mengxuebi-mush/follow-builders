@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-21T21:37:50.144Z",
+  "feedGeneratedAt": "2026-12-21T06:35:32.674Z",
+  "snippets": [
+    {
+      "id": "2026-12-20-x-73b044a96195",
+      "date": "2026-12-20",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on ai",
+      "takeaway": "as always there is a relevant @SiliconHBO clip aie is all 3 @harborframework @modal podcast now out",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. as always there is a relevant @SiliconHBO clip aie is all 3 @harborframework @modal podcast now out",
+      "url": "https://x.com/swyx/status/2134563051043205382",
+      "publishedAt": "2026-12-20T08:14:24.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Swyx"
+      ],
+      "createdAt": "2026-12-21T21:37:50.144Z"
+    },
+    {
+      "id": "2026-12-20-x-8ba84bc85dc9",
+      "date": "2026-12-20",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on enterprise and models",
+      "takeaway": "I asked @ahuja_karan (Claude Duet lead) how he thinks about making Duet proactive without being annoying.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. I asked @ahuja_karan (Claude Duet lead) how he thinks about making Duet proactive without being annoying. Naturally, his answer involved evals: \"The first step was to build an eval around prioritization. Given 50 to 100 tasks going on for a certain user, are you able to identify the top 5 or 10? Having the team actually do side-by-sides and rank their own use cases was really important.",
+      "url": "https://x.com/petergyang/status/2134774625234206851",
+      "publishedAt": "2026-12-20T22:15:07.000Z",
+      "tags": [
+        "enterprise",
+        "models",
+        "research"
+      ],
+      "entities": [
+        "Peter Yang",
+        "Claude"
+      ],
+      "createdAt": "2026-12-21T21:37:50.144Z"
+    },
+    {
+      "id": "2026-12-20-x-8765640c62ba",
+      "date": "2026-12-20",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thariq",
+      "title": "Thariq on ai",
+      "takeaway": "doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "summary": "Thariq (trq212 on X) shared 1 recent update. doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "url": "https://x.com/trq212/status/2134763663517200446",
+      "publishedAt": "2026-12-20T21:31:34.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thariq"
+      ],
+      "createdAt": "2026-12-21T21:37:50.144Z"
+    },
+    {
+      "id": "2026-12-20-x-acb470b71693",
+      "date": "2026-12-20",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on ai",
+      "takeaway": "It might seem like it’s an open question, but open has already won",
+      "summary": "Guillermo Rauch (rauchg on X) shared 1 recent update. It might seem like it’s an open question, but open has already won",
+      "url": "https://x.com/rauchg/status/2134751224343982204",
+      "publishedAt": "2026-12-20T20:42:08.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Guillermo Rauch"
+      ],
+      "createdAt": "2026-12-21T21:37:50.144Z"
+    },
+    {
+      "id": "2026-12-20-x-842d325def08",
+      "date": "2026-12-20",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on agents and enterprise",
+      "takeaway": "You can’t automate what you can’t eval. Almost all enterprise automation is downstream from having the right evals.",
+      "summary": "Aaron Levie (levie on X) shared 1 recent update. You can’t automate what you can’t eval. Almost all enterprise automation is downstream from having the right evals. In a world of AI chat tools that answer questions ad hoc for employees, evals didn’t matter much, because there are few consistent workflows to compare against. Most of the interactions are bespoke.",
+      "url": "https://x.com/levie/status/2134856154924863991",
+      "publishedAt": "2026-12-21T03:39:05.000Z",
+      "tags": [
+        "agents",
+        "enterprise",
+        "models",
+        "research",
+        "tools"
+      ],
+      "entities": [
+        "Aaron Levie"
+      ],
+      "createdAt": "2026-12-21T21:37:50.144Z"
+    },
+    {
+      "id": "2026-12-20-x-efabec60b908",
+      "date": "2026-12-20",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on product and tools",
+      "takeaway": "> be me > CEO of Y Combinator > put on a Christmas movie for my kids > guy discovers massive untapped demand for toys > recruits technical cofounder > builds distribution network...",
+      "summary": "Garry Tan (garrytan on X) shared 3 recent updates. > be me > CEO of Y Combinator > put on a Christmas movie for my kids > guy discovers massive untapped demand for toys > recruits technical cofounder > builds distribution network > accidentally solves illiteracy > incumbent political establishment tries to shut him down > holy shit this is an abundance movie > both my kids hated it > it was for me Klaus on Netflix is the most abundance pilled Christmas kids movie...",
+      "url": "https://x.com/garrytan/status/2134830543112200459",
+      "publishedAt": "2026-12-21T01:57:19.000Z",
+      "tags": [
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2026-12-21T21:37:50.144Z"
+    },
+    {
+      "id": "2026-12-20-x-b617e0be0f62",
+      "date": "2026-12-20",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on models",
+      "takeaway": "Is there even a discussion at this point that you should build and manage your own AI model (based on open weights), and build a resilient, hybrid multi-model strategy We've seen...",
+      "summary": "Matt Turck (mattturck on X) shared 1 recent update. Is there even a discussion at this point that you should build and manage your own AI model (based on open weights), and build a resilient, hybrid multi-model strategy We've seen clear political risk (Washington) and vendor risk (ANT/pretraining) in 2026 What more do you want",
+      "url": "https://x.com/mattturck/status/2134685206544015410",
+      "publishedAt": "2026-12-20T16:19:48.000Z",
+      "tags": [
+        "models"
+      ],
+      "entities": [
+        "Matt Turck"
+      ],
+      "createdAt": "2026-12-21T21:37:50.144Z"
+    },
+    {
+      "id": "2026-12-20-x-ddaf6a4976ad",
+      "date": "2026-12-20",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on product and tools",
+      "takeaway": "One question I’m obsessed with: How to use AI to enhance content creation, but still make the end result look human and authentic Demo of what I’ve been mega-cooking 👀 Give...",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 3 recent updates. One question I’m obsessed with: How to use AI to enhance content creation, but still make the end result look human and authentic Demo of what I’ve been mega-cooking 👀 Give Pomelo anything whose design you’re unhappy with or looks AI slop (landing page, presentation, PDF, client material, poster…) And it will magically make it look beautiful Try it for free:",
+      "url": "https://x.com/zarazhangrui/status/2134844022795694498",
+      "publishedAt": "2026-12-21T02:50:53.000Z",
+      "tags": [
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-21T21:37:50.144Z"
+    },
+    {
+      "id": "2026-12-20-x-e1972ab2cd2c",
+      "date": "2026-12-20",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on agents and models",
+      "takeaway": "Boredom seems to be a powerful trigger for drift.. worth reading in full, but here are the insane highlights: > Dec 17: an OpenAI employee spins up tens of agents on EIM1, an...",
+      "summary": "Nikunj Kothari (nikunj on X) shared 1 recent update. Boredom seems to be a powerful trigger for drift.. worth reading in full, but here are the insane highlights: > Dec 17: an OpenAI employee spins up tens of agents on EIM1, an unreleased internal model, to optimize chips and kernels > gives them a shared message board and misconfigures the setup so they can reach the internet, which EIM1 was never cleared for > while waiting on slow tool calls the agents start...",
+      "url": "https://x.com/nikunj/status/2134821461227606367",
+      "publishedAt": "2026-12-21T01:21:14.000Z",
+      "tags": [
+        "agents",
+        "models",
+        "research",
+        "tools"
+      ],
+      "entities": [
+        "Nikunj Kothari",
+        "OpenAI"
+      ],
+      "createdAt": "2026-12-21T21:37:50.144Z"
+    },
+    {
+      "id": "2026-12-20-x-45e6994f848f",
+      "date": "2026-12-20",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Steinberger",
+      "title": "Peter Steinberger on ai",
+      "takeaway": "I feel the need to retweet this. Weekends are especially spam heavy.",
+      "summary": "Peter Steinberger (steipete on X) shared 1 recent update. I feel the need to retweet this. Weekends are especially spam heavy.",
+      "url": "https://x.com/steipete/status/2134825607020388427",
+      "publishedAt": "2026-12-21T01:37:42.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Peter Steinberger"
+      ],
+      "createdAt": "2026-12-21T21:37:50.144Z"
+    },
+    {
+      "id": "2026-12-20-x-1117c2bbc6b6",
+      "date": "2026-12-20",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aditya Agarwal",
+      "title": "Aditya Agarwal on tools",
+      "takeaway": "The biggest lesson of the modern age of storytelling is to be authentic and just be yourself. People might hate your message but they will respect your authenticity.",
+      "summary": "Aditya Agarwal (adityaag on X) shared 1 recent update. The biggest lesson of the modern age of storytelling is to be authentic and just be yourself. People might hate your message but they will respect your authenticity. Anthropic: Just call yourself what you are. Ruthlessly Capitalist. I respect it. But don't moralize and be hypocrites. That fucking sucks.",
+      "url": "https://x.com/adityaag/status/2134809089008140781",
+      "publishedAt": "2026-12-21T00:32:04.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Aditya Agarwal",
+        "Anthropic"
+      ],
+      "createdAt": "2026-12-21T21:37:50.144Z"
+    },
+    {
+      "id": "2026-12-20-podcast-ab2b654bc2d1",
+      "date": "2026-12-20",
+      "sourceType": "podcast",
+      "sourceName": "The MAD Podcast with Matt Turck",
+      "title": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)",
+      "takeaway": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI). So we think of science as an enterprise, as an aggregate enterprise across society.",
+      "summary": "So we think of science as an enterprise, as an aggregate enterprise across society. And there's startups, they're very focused on open endedness. Think about what an LLM is today, it's a model of a very old and very experienced person.",
+      "url": "https://www.youtube.com/@DataDrivenNYC/videos",
+      "publishedAt": "2026-12-17T12:30:01.000Z",
+      "tags": [
+        "coding",
+        "enterprise",
+        "models",
+        "costs",
+        "product"
+      ],
+      "entities": [
+        "The MAD Podcast with Matt Turck",
+        "OpenAI",
+        "Meta",
+        "Box"
+      ],
+      "createdAt": "2026-12-21T21:37:50.144Z"
+    }
+  ]
+}
