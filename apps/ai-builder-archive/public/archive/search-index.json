@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T20:47:28.954Z",
+  "generatedAt": "2026-12-22T21:53:27.732Z",
   "snippets": [
     {
       "id": "2026-12-21-x-06fbf00183c7",
@@ -21,7 +21,7 @@
       "entities": [
         "Swyx"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-1cae31b20430",
@@ -42,7 +42,7 @@
         "Boris Cherny",
         "Claude"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-4c89964d4e1b",
@@ -62,7 +62,7 @@
       "entities": [
         "Thibault Sottiaux"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-98ef37f9deba",
@@ -87,7 +87,7 @@
         "Claude",
         "Codex"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-ad417fdba6d0",
@@ -108,7 +108,7 @@
         "Amanda Askell",
         "Claude"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-f444a6c9bdd7",
@@ -130,7 +130,7 @@
       "entities": [
         "Thariq"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-51cd9f78eb9c",
@@ -149,7 +149,7 @@
       "entities": [
         "Google Labs"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-1b3b9bf018d1",
@@ -169,7 +169,7 @@
         "Amjad Masad",
         "Replit"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-5c7eb2dc95f8",
@@ -189,7 +189,7 @@
         "Guillermo Rauch",
         "Vercel"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-303d3a5b2dae",
@@ -212,7 +212,7 @@
       "entities": [
         "Alex Albert"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-67ff32939d42",
@@ -235,7 +235,7 @@
       "entities": [
         "Aaron Levie"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-ecfccf9e1d00",
@@ -254,7 +254,7 @@
       "entities": [
         "Garry Tan"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-ee786da29c34",
@@ -275,7 +275,7 @@
         "Zara Zhang",
         "Claude"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-9e4d1dfb22c9",
@@ -294,7 +294,7 @@
       "entities": [
         "Peter Steinberger"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-ba9162dd4f0b",
@@ -313,7 +313,7 @@
       "entities": [
         "Dan Shipper"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-ceb4dea5e4fb",
@@ -332,7 +332,7 @@
       "entities": [
         "Aditya Agarwal"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-49c708f8113c",
@@ -351,7 +351,7 @@
       "entities": [
         "Sam Altman"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-x-dfecb5876664",
@@ -371,7 +371,7 @@
       "entities": [
         "Claude"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-21-podcast-6c8acd5bd7bb",
@@ -399,7 +399,7 @@
         "Google",
         "Supabase"
       ],
-      "createdAt": "2026-12-22T20:47:28.954Z"
+      "createdAt": "2026-12-22T21:53:27.732Z"
     },
     {
       "id": "2026-12-20-x-73b044a96195",
