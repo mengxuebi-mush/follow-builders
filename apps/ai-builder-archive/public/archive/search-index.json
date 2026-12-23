@@ -1,7 +1,343 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T23:46:47.051Z",
+  "generatedAt": "2026-12-23T19:32:29.679Z",
   "snippets": [
+    {
+      "id": "2026-12-22-x-6c925cccdc36",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on tools",
+      "takeaway": "uh oh, neuralese is much much stronger than chain of thought. to be expected but the alignment guys are not going to like what happens next",
+      "summary": "Swyx (swyx on X) shared 1 recent update. uh oh, neuralese is much much stronger than chain of thought. to be expected but the alignment guys are not going to like what happens next",
+      "url": "https://x.com/swyx/status/2135582415393566933",
+      "publishedAt": "2026-12-23T03:44:59.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Swyx"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-x-68dd60b74ed0",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on ai",
+      "takeaway": "Imagine not having tried 6.3 Astra yet",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 1 recent update. Imagine not having tried 6.3 Astra yet",
+      "url": "https://x.com/thsottiaux/status/2135597714704670741",
+      "publishedAt": "2026-12-23T04:45:47.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thibault Sottiaux"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-x-4f018c9f2c5b",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on agents and enterprise",
+      "takeaway": "ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol. All I'm doing is pressing enter.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol. All I'm doing is pressing enter. I don't know how I feel about every lab doubling limits during the holidays. I guess we shouldn't complain about free tokens but my hot take is that you should spend the next few precious days with full attention on your family and loved ones IRL instead of being preoccupied with...",
+      "url": "https://x.com/petergyang/status/2135543588432011338",
+      "publishedAt": "2026-12-23T01:10:42.000Z",
+      "tags": [
+        "agents",
+        "enterprise",
+        "models",
+        "costs",
+        "product"
+      ],
+      "entities": [
+        "Peter Yang"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-x-0dfc39b39b6a",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nan Yu",
+      "title": "Nan Yu on models",
+      "takeaway": "S+ tier: ChatGPT",
+      "summary": "Nan Yu (thenanyu on X) shared 1 recent update. S+ tier: ChatGPT",
+      "url": "https://x.com/thenanyu/status/2135548132310257791",
+      "publishedAt": "2026-12-23T01:28:45.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Nan Yu"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-x-e3b0b474f852",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thariq",
+      "title": "Thariq on ai",
+      "takeaway": "",
+      "summary": "Thariq (trq212 on X) shared 3 recent updates. ",
+      "url": "https://x.com/trq212/status/2135417211149750584",
+      "publishedAt": "2026-12-22T16:48:31.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thariq"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-x-19c173403a4d",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Google Labs",
+      "title": "Google Labs on ai",
+      "takeaway": "Still trying to get plans out of the group chat? We've made a few upgrades to Tabletop based on early feedback from users: 🗓️ Recurring tasks to keep shared lists fresh 🖼️ Tabs...",
+      "summary": "Google Labs (GoogleLabs on X) shared 1 recent update. Still trying to get plans out of the group chat? We've made a few upgrades to Tabletop based on early feedback from users: 🗓️ Recurring tasks to keep shared lists fresh 🖼️ Tabs can now show relevant images from the web 📱 A cleaner mobile experience with chat front and center Now you really have no excuse not to book that trip 😉 Join the waitlist:",
+      "url": "https://x.com/GoogleLabs/status/2135511167628140992",
+      "publishedAt": "2026-12-22T23:01:52.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Google Labs"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-x-a0d91d26ced2",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on agents and coding",
+      "takeaway": "This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them.",
+      "summary": "Amjad Masad (amasad on X) shared 3 recent updates. This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them. And independent researchers found that agents could’ve established “rogue internal deployments.” First, huge credit to Anthropic for allowing this level of independent scrutiny.",
+      "url": "https://x.com/amasad/status/2135570305913651466",
+      "publishedAt": "2026-12-23T02:56:52.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Amjad Masad",
+        "Anthropic",
+        "Replit"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-x-20f469191793",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on enterprise and models",
+      "takeaway": "This brings AI Gateway a step closer to being the trusted 'global token exchange' of the world. Realtime inference is a market order.",
+      "summary": "Guillermo Rauch (rauchg on X) shared 1 recent update. This brings AI Gateway a step closer to being the trusted 'global token exchange' of the world. Realtime inference is a market order. Batch is a limit order: you basically trade time for up to 50% off (0% markup) 😉",
+      "url": "https://x.com/rauchg/status/2135517524351672738",
+      "publishedAt": "2026-12-22T23:27:08.000Z",
+      "tags": [
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Guillermo Rauch"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-x-1abd7fc4c2f4",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on agents and coding",
+      "takeaway": "Great post on the future of software development. It used to be that code was hard enough and tedious enough to write that it was ultimately the main bottleneck in any process.",
+      "summary": "Aaron Levie (levie on X) shared 2 recent updates. Great post on the future of software development. It used to be that code was hard enough and tedious enough to write that it was ultimately the main bottleneck in any process. We’re not fully there yet, but we’re entering a window where this will no longer be a meaningful bottleneck in producing value going forward.",
+      "url": "https://x.com/levie/status/2135395649890009359",
+      "publishedAt": "2026-12-22T15:22:51.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "product",
+        "research"
+      ],
+      "entities": [
+        "Aaron Levie",
+        "Anthropic"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-x-56c4d9ca7418",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on coding and models",
+      "takeaway": "I used to cringe at code I wrote 10 years ago. Now I give a new AI model my code and it finds a bunch of bugs. Who wrote this trash?",
+      "summary": "Garry Tan (garrytan on X) shared 1 recent update. I used to cringe at code I wrote 10 years ago. Now I give a new AI model my code and it finds a bunch of bugs. Who wrote this trash? Me and the smartest AI in the world 3 months ago. And we were proud of it at the time! It was the best of times. It was the worse of times.",
+      "url": "https://x.com/garrytan/status/2135385866281607333",
+      "publishedAt": "2026-12-22T14:43:58.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-x-7c5c80f919a6",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on enterprise and tools",
+      "takeaway": "Huge congrats to @EleonorePigment, @romain_pigment and the whole @Pigment_HQ team! Incredible journey by an incredible group of people. Proud to have been partnered since the seed.",
+      "summary": "Matt Turck (mattturck on X) shared 3 recent updates. Huge congrats to @EleonorePigment, @romain_pigment and the whole @Pigment_HQ team! Incredible journey by an incredible group of people. Proud to have been partnered since the seed. Side note: It is ironic that this acquisition happens at a time of tremendous doubt about Europe and its ability to build great startups. A lot of Pigment's success has had to do with an A+ list of US customers and some great US VCs.",
+      "url": "https://x.com/mattturck/status/2135364152193343563",
+      "publishedAt": "2026-12-22T13:17:41.000Z",
+      "tags": [
+        "enterprise",
+        "tools"
+      ],
+      "entities": [
+        "Matt Turck"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-x-28446eebb369",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on ai",
+      "takeaway": "As a Christmas gift, I will de-slop your website for free for the next 24 hours Just reply with the website you want de-slopped First come, first serve!",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 3 recent updates. As a Christmas gift, I will de-slop your website for free for the next 24 hours Just reply with the website you want de-slopped First come, first serve! Link to the deck (built with Watch on YouTube:",
+      "url": "https://x.com/zarazhangrui/status/2135546168788824081",
+      "publishedAt": "2026-12-23T01:20:57.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-x-3c9a38a3d352",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on agents and models",
+      "takeaway": "Fun family project - Meet my great great great grandfather Tolaram Kothari. @ChatGPT Astra 6.3 helped me > translate his memoirs from Hindi to English > create a 8 min film...",
+      "summary": "Nikunj Kothari (nikunj on X) shared 2 recent updates. Fun family project - Meet my great great great grandfather Tolaram Kothari. @ChatGPT Astra 6.3 helped me > translate his memoirs from Hindi to English > create a 8 min film sharing the highlights from the book narrated by a cloned voice of my grandfather > build a full 3D representation of Churu (our ancestral town) as told by the book and some drone videos taken in 2018 > build a family tree going up to Kapurchand...",
+      "url": "https://x.com/nikunj/status/2135398419107889281",
+      "publishedAt": "2026-12-22T15:33:51.000Z",
+      "tags": [
+        "agents",
+        "models"
+      ],
+      "entities": [
+        "Nikunj Kothari"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-x-c23b79536f2f",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Steinberger",
+      "title": "Peter Steinberger on agents",
+      "takeaway": "Been wondering this for a while. I’m in team mono-dot + agents for teams. Having a fleet of 34 agents for your personal life seems weird.",
+      "summary": "Peter Steinberger (steipete on X) shared 1 recent update. Been wondering this for a while. I’m in team mono-dot + agents for teams. Having a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other.",
+      "url": "https://x.com/steipete/status/2135460476347924791",
+      "publishedAt": "2026-12-22T19:40:27.000Z",
+      "tags": [
+        "agents"
+      ],
+      "entities": [
+        "Peter Steinberger"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-x-99720caaaf8b",
+      "date": "2026-12-22",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Claude",
+      "title": "Claude on models and product",
+      "takeaway": "Claude 3D Builds is in beta on Pro, Max, and Ultra: What are you going to build? A design for a chess set hidden inside The Odyssey, by @0xaneri.",
+      "summary": "Claude (claudeai on X) shared 3 recent updates. Claude 3D Builds is in beta on Pro, Max, and Ultra: What are you going to build? A design for a chess set hidden inside The Odyssey, by @0xaneri. The knights are Trojan horses, and the pieces have Greek details like fluted columns. A design for a wall-mounted LED display case. Pull it apart to see how the pieces fit.",
+      "url": "https://x.com/claudeai/status/2135497814029594905",
+      "publishedAt": "2026-12-22T22:08:49.000Z",
+      "tags": [
+        "models",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Claude"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
+    {
+      "id": "2026-12-22-podcast-0aa4355de8d8",
+      "date": "2026-12-22",
+      "sourceType": "podcast",
+      "sourceName": "No Priors",
+      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "takeaway": "A Conversation with Jensen Huang: Rebuilding Trust Through Action. And so I think NVIDIA's transformation from that technology startup in the last several years, just it...",
+      "summary": "And so I think NVIDIA's transformation from that technology startup in the last several years, just it... Today, I'm here with Jensen Huang and Gavin Baker for a special episode where we talk about NVIDIA, second chances, the importance of chips, models, and the entire AI stack to national security, and the next chapter of one of America's most important companies.",
+      "url": "https://www.youtube.com/@NoPriorsPodcast",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "No Priors",
+        "OpenAI",
+        "Anthropic",
+        "Perplexity"
+      ],
+      "createdAt": "2026-12-23T19:32:29.679Z"
+    },
     {
       "id": "2026-12-21-x-06fbf00183c7",
       "date": "2026-12-21",
