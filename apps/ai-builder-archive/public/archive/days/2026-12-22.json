@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-22",
-  "generatedAt": "2026-12-23T19:32:29.679Z",
+  "generatedAt": "2026-12-23T20:35:59.878Z",
   "feedGeneratedAt": "2026-12-23T06:28:15.233Z",
   "snippets": [
     {
@@ -21,7 +21,7 @@
       "entities": [
         "Swyx"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-x-68dd60b74ed0",
@@ -41,7 +41,7 @@
       "entities": [
         "Thibault Sottiaux"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-x-4f018c9f2c5b",
@@ -64,7 +64,7 @@
       "entities": [
         "Peter Yang"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-x-0dfc39b39b6a",
@@ -84,7 +84,7 @@
       "entities": [
         "Nan Yu"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-x-e3b0b474f852",
@@ -104,7 +104,7 @@
       "entities": [
         "Thariq"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-x-19c173403a4d",
@@ -123,7 +123,7 @@
       "entities": [
         "Google Labs"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-x-a0d91d26ced2",
@@ -148,7 +148,7 @@
         "Anthropic",
         "Replit"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-x-20f469191793",
@@ -169,7 +169,7 @@
       "entities": [
         "Guillermo Rauch"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-x-1abd7fc4c2f4",
@@ -193,7 +193,7 @@
         "Aaron Levie",
         "Anthropic"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-x-56c4d9ca7418",
@@ -214,7 +214,7 @@
       "entities": [
         "Garry Tan"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-x-7c5c80f919a6",
@@ -234,7 +234,7 @@
       "entities": [
         "Matt Turck"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-x-28446eebb369",
@@ -253,7 +253,7 @@
       "entities": [
         "Zara Zhang"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-x-3c9a38a3d352",
@@ -273,7 +273,7 @@
       "entities": [
         "Nikunj Kothari"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-x-c23b79536f2f",
@@ -292,7 +292,7 @@
       "entities": [
         "Peter Steinberger"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-x-99720caaaf8b",
@@ -313,7 +313,7 @@
       "entities": [
         "Claude"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     },
     {
       "id": "2026-12-22-podcast-0aa4355de8d8",
@@ -338,7 +338,7 @@
         "Anthropic",
         "Perplexity"
       ],
-      "createdAt": "2026-12-23T19:32:29.679Z"
+      "createdAt": "2026-12-23T20:35:59.878Z"
     }
   ]
 }
