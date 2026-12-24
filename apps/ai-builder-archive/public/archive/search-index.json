@@ -1,7 +1,388 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T23:41:50.669Z",
+  "generatedAt": "2026-12-24T19:28:53.088Z",
   "snippets": [
+    {
+      "id": "2026-12-23-x-948f9bcb412d",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on coding and models",
+      "takeaway": "i may be the last person in the world to find out that skydive is run with a gpt 6.1 terra model, not some fancy new jalapeño astra codesigned thingy (don’t get me wrong its great...",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. i may be the last person in the world to find out that skydive is run with a gpt 6.1 terra model, not some fancy new jalapeño astra codesigned thingy (don’t get me wrong its great and world is much better off with it!!) jev is suspected to be a 35BA3B MoE not surprised (50% of ai engineering is “hey idiot you don’t need a frontier llm for that”) but also feels a little bit of a letdown everytime “fast ai” just turns...",
+      "url": "https://x.com/swyx/status/2135818653023256763",
+      "publishedAt": "2026-12-23T19:23:43.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "product",
+        "research",
+        "tools"
+      ],
+      "entities": [
+        "Swyx"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-a13c7a399a51",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Josh Woodward",
+      "title": "Josh Woodward on tools",
+      "takeaway": "This year we co-created with people from around the world, including several deep collabs with Japan's artists, filmmakers, and game devs to shape our generative media tools.",
+      "summary": "Josh Woodward (joshwoodward on X) shared 1 recent update. This year we co-created with people from around the world, including several deep collabs with Japan's artists, filmmakers, and game devs to shape our generative media tools. Looking forward to more in 2027!",
+      "url": "https://x.com/joshwoodward/status/2135761903712600315",
+      "publishedAt": "2026-12-23T15:38:13.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Josh Woodward"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-9a78e8d32b26",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Boris Cherny",
+      "title": "Boris Cherny on coding and models",
+      "takeaway": "Hope this was helpful! What are your tips for using Claude Code? 11/ I love asking Claude for explanatory videos and artifacts When I work in new codebases or have Claude build...",
+      "summary": "Boris Cherny (bcherny on X) shared 3 recent updates. Hope this was helpful! What are your tips for using Claude Code? 11/ I love asking Claude for explanatory videos and artifacts When I work in new codebases or have Claude build complex systems, I like using interactive artifacts and videos to get a high level understanding of the code. Claude is really good at generating these! It feels like pairing with someone on a whiteboard.",
+      "url": "https://x.com/bcherny/status/2135821806426837235",
+      "publishedAt": "2026-12-23T19:36:14.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Boris Cherny",
+        "Claude"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-53dd931be66a",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on coding",
+      "takeaway": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now).",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 3 recent updates. Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before. Code can do it all in the hands of a skilled operator My dot knows my kind of humor",
+      "url": "https://x.com/thsottiaux/status/2135894450614550969",
+      "publishedAt": "2026-12-24T00:24:54.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thibault Sottiaux"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-fe7f5be3d99f",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on models",
+      "takeaway": "I feel like we are stuck in some prisoner’s dilemma situation before we birth some super intelligence that will make the competition between the labs and countries look trivial...",
+      "summary": "Peter Yang (petergyang on X) shared 2 recent updates. I feel like we are stuck in some prisoner’s dilemma situation before we birth some super intelligence that will make the competition between the labs and countries look trivial Has anyone clearly explained how AI safety and alignment works? Maybe people don’t want to do this for competitive reasons? I find this whole thing fascinating. How did we train the models to show us their chain of thought?",
+      "url": "https://x.com/petergyang/status/2135673383497109810",
+      "publishedAt": "2026-12-23T09:46:28.000Z",
+      "tags": [
+        "models"
+      ],
+      "entities": [
+        "Peter Yang"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-6d9efd6b96c7",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Madhu Guru",
+      "title": "Madhu Guru on agents and enterprise",
+      "takeaway": "I'm begging you to beg me... this makes a few assumptions, some of which were never true and some no longer true.",
+      "summary": "Madhu Guru (realmadhuguru on X) shared 2 recent updates. I'm begging you to beg me... this makes a few assumptions, some of which were never true and some no longer true. 1/ iteration with care and collective focus - most saas company iteration has historically focused on winning their next target customer segment while retaining existing customers. the result has been atrocious UX for all, with customers staying cos they’re stuck with the product.",
+      "url": "https://x.com/realmadhuguru/status/2135968691317854229",
+      "publishedAt": "2026-12-24T05:19:55.000Z",
+      "tags": [
+        "agents",
+        "enterprise",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Madhu Guru"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-90b7faddbb60",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thariq",
+      "title": "Thariq on coding",
+      "takeaway": "really great for making games! if you want more control over the sound, try giving Codex a recording of a beat or effect as a reference (even just you making funny noises with...",
+      "summary": "Thariq (trq212 on X) shared 1 recent update. really great for making games! if you want more control over the sound, try giving Codex a recording of a beat or effect as a reference (even just you making funny noises with your mouth)",
+      "url": "https://x.com/trq212/status/2135902019483480122",
+      "publishedAt": "2026-12-24T00:54:59.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thariq",
+        "Codex"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-fbafa6b2ec51",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on agents",
+      "takeaway": "average employee had 440 agents working for them 🤯 I prefer Asimov's robot laws If you want to agentify your business!",
+      "summary": "Amjad Masad (amasad on X) shared 3 recent updates. average employee had 440 agents working for them 🤯 I prefer Asimov's robot laws If you want to agentify your business!",
+      "url": "https://x.com/amasad/status/2135860101206716477",
+      "publishedAt": "2026-12-23T22:08:25.000Z",
+      "tags": [
+        "agents"
+      ],
+      "entities": [
+        "Amjad Masad"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-3c34a981ef54",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on agents and enterprise",
+      "takeaway": "It’s hard to overstate the change humanity is going through. Intelligence used to be something you were born with and improved upon with years of hard work and study.",
+      "summary": "Guillermo Rauch (rauchg on X) shared 1 recent update. It’s hard to overstate the change humanity is going through. Intelligence used to be something you were born with and improved upon with years of hard work and study. By organizing with others and building companies, you could extend your intelligence. By delegating, mentoring, collaborating, advising, partnering, humans could aggregate and amplify intelligence.",
+      "url": "https://x.com/rauchg/status/2135878253055508813",
+      "publishedAt": "2026-12-23T23:20:32.000Z",
+      "tags": [
+        "agents",
+        "enterprise",
+        "costs"
+      ],
+      "entities": [
+        "Guillermo Rauch",
+        "Vercel"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-96c3f760feaa",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on agents and enterprise",
+      "takeaway": "We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of the frontier.",
+      "summary": "Aaron Levie (levie on X) shared 2 recent updates. We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of the frontier. Agents will be involved in most financial decisions, running every major industrial system in the world, be used in all of cyber, healthcare, biopharma, law, and more. These are clearly the most important aspects of our lives and the economy.",
+      "url": "https://x.com/levie/status/2135847534958682299",
+      "publishedAt": "2026-12-23T21:18:29.000Z",
+      "tags": [
+        "agents",
+        "enterprise",
+        "models",
+        "costs",
+        "product"
+      ],
+      "entities": [
+        "Aaron Levie"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-04864424e8cb",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on models",
+      "takeaway": "Add now *velvet rope* risk: GPT-Ada, OpenAI's gated reasoning model, by invitation only. 2027 will need to be a big year for open weights, local AI, managed post-training, small...",
+      "summary": "Matt Turck (mattturck on X) shared 1 recent update. Add now *velvet rope* risk: GPT-Ada, OpenAI's gated reasoning model, by invitation only. 2027 will need to be a big year for open weights, local AI, managed post-training, small models and multi-vendor strategies.",
+      "url": "https://x.com/mattturck/status/2135847386505150970",
+      "publishedAt": "2026-12-23T21:17:53.000Z",
+      "tags": [
+        "models"
+      ],
+      "entities": [
+        "Matt Turck",
+        "OpenAI"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-9ed176b9b45c",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on product and tools",
+      "takeaway": "Wow just crossed 100k followers 🥹 Thanks everyone! I have learned so much & met so many wonderful people on this platform over the past year Quickly redesigned this :) Merry...",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 3 recent updates. Wow just crossed 100k followers 🥹 Thanks everyone! I have learned so much & met so many wonderful people on this platform over the past year Quickly redesigned this :) Merry Christmas! Redesigned with DM me for the link @SohunSanka",
+      "url": "https://x.com/zarazhangrui/status/2135976056138105291",
+      "publishedAt": "2026-12-24T05:49:10.000Z",
+      "tags": [
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-fec424525842",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on agents and enterprise",
+      "takeaway": "This is the playbook you need to speedrun a $100B product first company (aka companies that don’t start as a “neolab”) in 2027.. > built an agent wrapper doing some useful work.",
+      "summary": "Nikunj Kothari (nikunj on X) shared 2 recent updates. This is the playbook you need to speedrun a $100B product first company (aka companies that don’t start as a “neolab”) in 2027.. > built an agent wrapper doing some useful work. market it as swarms since every CIO has heard agents before. > in reality, though it’s just an AI coworker that you get to some pmf > get the trend setter logos, companies that are popular and AI native. ideally couple of enterprises.",
+      "url": "https://x.com/nikunj/status/2135740963196678213",
+      "publishedAt": "2026-12-23T14:15:00.000Z",
+      "tags": [
+        "agents",
+        "enterprise",
+        "models",
+        "costs",
+        "product"
+      ],
+      "entities": [
+        "Nikunj Kothari"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-01ca1fbe5909",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on ai",
+      "takeaway": "INSANE I think the week between Christmas and New Year’s is probably the best time to get AI-native. Especially with the resets.",
+      "summary": "Dan Shipper (danshipper on X) shared 3 recent updates. INSANE I think the week between Christmas and New Year’s is probably the best time to get AI-native. Especially with the resets. It’s hard to rethink how you do your job while you’re busy doing it. So we pulled together this year’s most popular @Every guides, camps, and skills to help you figure it out while you’ve got some downtime: (plus 40% off your first year through Jan 15!) extremely sick",
+      "url": "https://x.com/danshipper/status/2135809206556983377",
+      "publishedAt": "2026-12-23T18:46:10.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Dan Shipper"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-5b8c6d82c7c6",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aditya Agarwal",
+      "title": "Aditya Agarwal on agents and models",
+      "takeaway": "Effective multi-agent coordination is the next frontier for AI, and their work on TeamCUA captures that learning signal through complex open-ended work across real teams.",
+      "summary": "Aditya Agarwal (adityaag on X) shared 2 recent updates. Effective multi-agent coordination is the next frontier for AI, and their work on TeamCUA captures that learning signal through complex open-ended work across real teams.",
+      "url": "https://x.com/adityaag/status/2135801740507435092",
+      "publishedAt": "2026-12-23T18:16:30.000Z",
+      "tags": [
+        "agents",
+        "models"
+      ],
+      "entities": [
+        "Aditya Agarwal"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-a62b10411d31",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Sam Altman",
+      "title": "Sam Altman on models and research",
+      "takeaway": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.",
+      "summary": "Sam Altman (sama on X) shared 1 recent update. This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI.",
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "publishedAt": "2026-12-23T20:56:00.000Z",
+      "tags": [
+        "models",
+        "research",
+        "tools"
+      ],
+      "entities": [
+        "Sam Altman",
+        "OpenAI"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-x-23b921ba8c72",
+      "date": "2026-12-23",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Claude",
+      "title": "Claude on models and tools",
+      "takeaway": "New in Claude widgets on iPhone and Android: • Ask Claude Opus 5.6 for a style, and get a widget to match • Add them to your Lock Screen, Control Center, or the Action button on...",
+      "summary": "Claude (claudeai on X) shared 1 recent update. New in Claude widgets on iPhone and Android: • Ask Claude Opus 5.6 for a style, and get a widget to match • Add them to your Lock Screen, Control Center, or the Action button on iPhone • Change their settings, like city or °F/°C Update the Claude app to try them.",
+      "url": "https://x.com/claudeai/status/2135828725987987575",
+      "publishedAt": "2026-12-23T20:03:44.000Z",
+      "tags": [
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Claude"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
+    {
+      "id": "2026-12-23-podcast-357c04af2d05",
+      "date": "2026-12-23",
+      "sourceType": "podcast",
+      "sourceName": "AI & I by Every",
+      "title": "How Sahil Lavingia Built an IRS App With Claude",
+      "takeaway": "How Sahil Lavingia Built an IRS App With Claude. Do you know how many tokens you've burned building this app? And that's kind of why I did startups, right?",
+      "summary": "Do you know how many tokens you've burned building this app? And that's kind of why I did startups, right?",
+      "url": "https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL",
+      "publishedAt": "2026-12-23T14:00:00.000Z",
+      "tags": [
+        "coding",
+        "enterprise",
+        "models",
+        "costs",
+        "product"
+      ],
+      "entities": [
+        "AI & I by Every",
+        "OpenAI",
+        "Anthropic",
+        "Claude",
+        "Google",
+        "Box"
+      ],
+      "createdAt": "2026-12-24T19:28:53.088Z"
+    },
     {
       "id": "2026-12-22-x-6c925cccdc36",
       "date": "2026-12-22",
