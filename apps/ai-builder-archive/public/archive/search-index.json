@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T20:34:45.136Z",
+  "generatedAt": "2026-12-24T21:57:07.031Z",
   "snippets": [
     {
       "id": "2026-12-23-x-948f9bcb412d",
@@ -23,7 +23,7 @@
       "entities": [
         "Swyx"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-a13c7a399a51",
@@ -42,7 +42,7 @@
       "entities": [
         "Josh Woodward"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-9a78e8d32b26",
@@ -64,7 +64,7 @@
         "Boris Cherny",
         "Claude"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-53dd931be66a",
@@ -84,7 +84,7 @@
       "entities": [
         "Thibault Sottiaux"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-fe7f5be3d99f",
@@ -103,7 +103,7 @@
       "entities": [
         "Peter Yang"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-6d9efd6b96c7",
@@ -125,7 +125,7 @@
       "entities": [
         "Madhu Guru"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-90b7faddbb60",
@@ -146,7 +146,7 @@
         "Thariq",
         "Codex"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-fbafa6b2ec51",
@@ -165,7 +165,7 @@
       "entities": [
         "Amjad Masad"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-3c34a981ef54",
@@ -187,7 +187,7 @@
         "Guillermo Rauch",
         "Vercel"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-96c3f760feaa",
@@ -210,7 +210,7 @@
       "entities": [
         "Aaron Levie"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-04864424e8cb",
@@ -230,7 +230,7 @@
         "Matt Turck",
         "OpenAI"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-9ed176b9b45c",
@@ -250,7 +250,7 @@
       "entities": [
         "Zara Zhang"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-fec424525842",
@@ -273,7 +273,7 @@
       "entities": [
         "Nikunj Kothari"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-01ca1fbe5909",
@@ -292,7 +292,7 @@
       "entities": [
         "Dan Shipper"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-5b8c6d82c7c6",
@@ -312,7 +312,7 @@
       "entities": [
         "Aditya Agarwal"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-a62b10411d31",
@@ -334,7 +334,7 @@
         "Sam Altman",
         "OpenAI"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-x-23b921ba8c72",
@@ -354,7 +354,7 @@
       "entities": [
         "Claude"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-23-podcast-357c04af2d05",
@@ -381,7 +381,7 @@
         "Google",
         "Box"
       ],
-      "createdAt": "2026-12-24T20:34:45.136Z"
+      "createdAt": "2026-12-24T21:57:07.031Z"
     },
     {
       "id": "2026-12-22-x-6c925cccdc36",
