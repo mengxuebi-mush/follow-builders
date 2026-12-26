@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-25",
-  "generatedAt": "2026-12-26T17:59:49.061Z",
+  "generatedAt": "2026-12-26T19:23:02.893Z",
   "feedGeneratedAt": "2026-12-26T06:26:12.629Z",
   "snippets": [
     {
@@ -21,7 +21,7 @@
       "entities": [
         "Boris Cherny"
       ],
-      "createdAt": "2026-12-26T17:59:49.061Z"
+      "createdAt": "2026-12-26T19:23:02.893Z"
     },
     {
       "id": "2026-12-25-x-04d69c9547a5",
@@ -41,7 +41,7 @@
       "entities": [
         "Thibault Sottiaux"
       ],
-      "createdAt": "2026-12-26T17:59:49.061Z"
+      "createdAt": "2026-12-26T19:23:02.893Z"
     },
     {
       "id": "2026-12-25-x-b3382a3ea1e9",
@@ -64,7 +64,7 @@
         "Peter Yang",
         "Claude"
       ],
-      "createdAt": "2026-12-26T17:59:49.061Z"
+      "createdAt": "2026-12-26T19:23:02.893Z"
     },
     {
       "id": "2026-12-25-x-aad6bc8eca81",
@@ -83,7 +83,7 @@
       "entities": [
         "Guillermo Rauch"
       ],
-      "createdAt": "2026-12-26T17:59:49.061Z"
+      "createdAt": "2026-12-26T19:23:02.893Z"
     },
     {
       "id": "2026-12-25-x-ecc50df51577",
@@ -103,7 +103,7 @@
       "entities": [
         "Garry Tan"
       ],
-      "createdAt": "2026-12-26T17:59:49.061Z"
+      "createdAt": "2026-12-26T19:23:02.893Z"
     },
     {
       "id": "2026-12-25-x-14ef44cb4526",
@@ -122,7 +122,7 @@
       "entities": [
         "Zara Zhang"
       ],
-      "createdAt": "2026-12-26T17:59:49.061Z"
+      "createdAt": "2026-12-26T19:23:02.893Z"
     },
     {
       "id": "2026-12-25-x-2e3aa432789f",
@@ -141,7 +141,7 @@
       "entities": [
         "Nikunj Kothari"
       ],
-      "createdAt": "2026-12-26T17:59:49.061Z"
+      "createdAt": "2026-12-26T19:23:02.893Z"
     },
     {
       "id": "2026-12-25-x-378482b90745",
@@ -160,7 +160,7 @@
       "entities": [
         "Dan Shipper"
       ],
-      "createdAt": "2026-12-26T17:59:49.061Z"
+      "createdAt": "2026-12-26T19:23:02.893Z"
     },
     {
       "id": "2026-12-25-x-2ef54ea6a49e",
@@ -179,7 +179,7 @@
       "entities": [
         "Aditya Agarwal"
       ],
-      "createdAt": "2026-12-26T17:59:49.061Z"
+      "createdAt": "2026-12-26T19:23:02.893Z"
     },
     {
       "id": "2026-12-25-podcast-18d5bb17442d",
@@ -204,7 +204,7 @@
         "Anthropic",
         "Claude"
       ],
-      "createdAt": "2026-12-26T17:59:49.061Z"
+      "createdAt": "2026-12-26T19:23:02.893Z"
     }
   ]
 }
