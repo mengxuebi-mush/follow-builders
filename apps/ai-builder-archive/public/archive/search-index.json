@@ -1,7 +1,194 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T22:49:56.175Z",
+  "generatedAt": "2026-12-28T23:18:47.909Z",
   "snippets": [
+    {
+      "id": "2026-12-27-x-4ce5bcd10cf5",
+      "date": "2026-12-27",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on agents and research",
+      "takeaway": "seeking 200m to buy a hotel (i have a very specific hotel in mind, want to start high end) HN's single box architecture is completely unchanged in the last 10 years, now handling...",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. seeking 200m to buy a hotel (i have a very specific hotel in mind, want to start high end) HN's single box architecture is completely unchanged in the last 10 years, now handling 70M visits/day from humans and agents. CPU: Intel(R) Xeon(R) CPU E5-2637 v4 @ 3.50GHz (3500.",
+      "url": "https://x.com/swyx/status/2137264037499129965",
+      "publishedAt": "2026-12-27T19:07:09.000Z",
+      "tags": [
+        "agents",
+        "research"
+      ],
+      "entities": [
+        "Swyx",
+        "Box"
+      ],
+      "createdAt": "2026-12-28T23:18:47.909Z"
+    },
+    {
+      "id": "2026-12-27-x-81eff82a3df8",
+      "date": "2026-12-27",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on ai",
+      "takeaway": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 1 recent update. At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "url": "https://x.com/thsottiaux/status/2137338978378641753",
+      "publishedAt": "2026-12-28T00:04:56.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thibault Sottiaux"
+      ],
+      "createdAt": "2026-12-28T23:18:47.909Z"
+    },
+    {
+      "id": "2026-12-27-x-97914c863090",
+      "date": "2026-12-27",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on models and product",
+      "takeaway": "Nothing makes me roll my eyes more than seeing all the gamers on Reddit say AI can't create anything good. How much of a luddite do you have to be to be so in denial.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. Nothing makes me roll my eyes more than seeing all the gamers on Reddit say AI can't create anything good. How much of a luddite do you have to be to be so in denial. Claude Projects is great for coding apps and games because it lets you work on multiple features at once. I’m not sure I like it for knowledge work though as I often want to go deep on an individual thread there. Building a Japan (Kyoto!",
+      "url": "https://x.com/petergyang/status/2137339572547883505",
+      "publishedAt": "2026-12-28T00:07:18.000Z",
+      "tags": [
+        "models",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Peter Yang",
+        "Claude"
+      ],
+      "createdAt": "2026-12-28T23:18:47.909Z"
+    },
+    {
+      "id": "2026-12-27-x-6a42087c7723",
+      "date": "2026-12-27",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on ai",
+      "takeaway": "Bro created a virtual H1-B body shop 😭",
+      "summary": "Amjad Masad (amasad on X) shared 1 recent update. Bro created a virtual H1-B body shop 😭",
+      "url": "https://x.com/amasad/status/2137255081410220336",
+      "publishedAt": "2026-12-27T18:31:34.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Amjad Masad"
+      ],
+      "createdAt": "2026-12-28T23:18:47.909Z"
+    },
+    {
+      "id": "2026-12-27-x-e3b9fe87ed9d",
+      "date": "2026-12-27",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on product",
+      "takeaway": "Mountain Dew solved P vs NP. This must be the zk-SNARK of their Lean proof Vercel’s 2027 product lineup is mouth-watering.",
+      "summary": "Guillermo Rauch (rauchg on X) shared 2 recent updates. Mountain Dew solved P vs NP. This must be the zk-SNARK of their Lean proof Vercel’s 2027 product lineup is mouth-watering. Some things you’ve been longing for, some that will surprise you. Let’s ship ▲",
+      "url": "https://x.com/rauchg/status/2137359316642562251",
+      "publishedAt": "2026-12-28T01:25:45.000Z",
+      "tags": [
+        "product"
+      ],
+      "entities": [
+        "Guillermo Rauch",
+        "Vercel"
+      ],
+      "createdAt": "2026-12-28T23:18:47.909Z"
+    },
+    {
+      "id": "2026-12-27-x-cce322ddd3bc",
+      "date": "2026-12-27",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on agents and models",
+      "takeaway": "The agent bitter lesson is a very real thing. The half-life on the scaffolding you build to make your agents effective is nothing like anything we’ve seen in tech before.",
+      "summary": "Aaron Levie (levie on X) shared 1 recent update. The agent bitter lesson is a very real thing. The half-life on the scaffolding you build to make your agents effective is nothing like anything we’ve seen in tech before. Your agent architecture is probably changing in very fundamental ways every 3-6 months because the latest capabilities of models obliterate the need for many of the crutches you put in place to make agents effective.",
+      "url": "https://x.com/levie/status/2137398295471509893",
+      "publishedAt": "2026-12-28T04:00:39.000Z",
+      "tags": [
+        "agents",
+        "models",
+        "product",
+        "research"
+      ],
+      "entities": [
+        "Aaron Levie"
+      ],
+      "createdAt": "2026-12-28T23:18:47.909Z"
+    },
+    {
+      "id": "2026-12-27-x-412f1bb91039",
+      "date": "2026-12-27",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on ai",
+      "takeaway": "If you’re working on updating your portfolio over the holidays, here’s a complete walkthrough of how I did mine… ( Museで作った、かわいくて便利なダッシュボードを紹介する動画を日本語で撮りました @zarazhangjp",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 3 recent updates. If you’re working on updating your portfolio over the holidays, here’s a complete walkthrough of how I did mine… ( Museで作った、かわいくて便利なダッシュボードを紹介する動画を日本語で撮りました @zarazhangjp",
+      "url": "https://x.com/zarazhangrui/status/2137260966073315378",
+      "publishedAt": "2026-12-27T18:54:57.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-28T23:18:47.909Z"
+    },
+    {
+      "id": "2026-12-27-x-dda85f0f6625",
+      "date": "2026-12-27",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on ai",
+      "takeaway": "as a 90s kid this is how the actors in the new Harry Potter look to me",
+      "summary": "Dan Shipper (danshipper on X) shared 1 recent update. as a 90s kid this is how the actors in the new Harry Potter look to me",
+      "url": "https://x.com/danshipper/status/2137112234497323150",
+      "publishedAt": "2026-12-27T09:03:56.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Dan Shipper"
+      ],
+      "createdAt": "2026-12-28T23:18:47.909Z"
+    },
+    {
+      "id": "2026-12-27-podcast-52b21e3f4c65",
+      "date": "2026-12-27",
+      "sourceType": "podcast",
+      "sourceName": "Unsupervised Learning",
+      "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+      "takeaway": "Enterprise AI is moving from chat rollout toward agentic workflows, with token budgets, rollout speed, and workflow integration becoming the practical bottlenecks.",
+      "summary": "And now they have agents to help them. I think that Fireworks and Extend will try very hard to build new features that create more stickiness, more enterprise willingness to pay on top of those megawatts. I will let them do that hard work, and I will focus on being the token factory for the world.",
+      "url": "https://www.youtube.com/@RedpointAI",
+      "publishedAt": "2026-12-17T13:55:47.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Unsupervised Learning",
+        "OpenAI",
+        "Anthropic",
+        "Google"
+      ],
+      "createdAt": "2026-12-28T23:18:47.909Z"
+    },
     {
       "id": "2026-12-26-x-3c1645726b83",
       "date": "2026-12-26",
