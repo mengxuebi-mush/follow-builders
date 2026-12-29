@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-27",
-  "generatedAt": "2026-12-28T23:18:47.909Z",
+  "generatedAt": "2026-12-29T00:08:54.971Z",
   "feedGeneratedAt": "2026-12-28T06:37:14.102Z",
   "snippets": [
     {
@@ -23,7 +23,7 @@
         "Swyx",
         "Box"
       ],
-      "createdAt": "2026-12-28T23:18:47.909Z"
+      "createdAt": "2026-12-29T00:08:54.971Z"
     },
     {
       "id": "2026-12-27-x-81eff82a3df8",
@@ -43,7 +43,7 @@
       "entities": [
         "Thibault Sottiaux"
       ],
-      "createdAt": "2026-12-28T23:18:47.909Z"
+      "createdAt": "2026-12-29T00:08:54.971Z"
     },
     {
       "id": "2026-12-27-x-97914c863090",
@@ -65,7 +65,7 @@
         "Peter Yang",
         "Claude"
       ],
-      "createdAt": "2026-12-28T23:18:47.909Z"
+      "createdAt": "2026-12-29T00:08:54.971Z"
     },
     {
       "id": "2026-12-27-x-6a42087c7723",
@@ -84,7 +84,7 @@
       "entities": [
         "Amjad Masad"
       ],
-      "createdAt": "2026-12-28T23:18:47.909Z"
+      "createdAt": "2026-12-29T00:08:54.971Z"
     },
     {
       "id": "2026-12-27-x-e3b9fe87ed9d",
@@ -104,7 +104,7 @@
         "Guillermo Rauch",
         "Vercel"
       ],
-      "createdAt": "2026-12-28T23:18:47.909Z"
+      "createdAt": "2026-12-29T00:08:54.971Z"
     },
     {
       "id": "2026-12-27-x-cce322ddd3bc",
@@ -126,7 +126,7 @@
       "entities": [
         "Aaron Levie"
       ],
-      "createdAt": "2026-12-28T23:18:47.909Z"
+      "createdAt": "2026-12-29T00:08:54.971Z"
     },
     {
       "id": "2026-12-27-x-412f1bb91039",
@@ -145,7 +145,7 @@
       "entities": [
         "Zara Zhang"
       ],
-      "createdAt": "2026-12-28T23:18:47.909Z"
+      "createdAt": "2026-12-29T00:08:54.971Z"
     },
     {
       "id": "2026-12-27-x-dda85f0f6625",
@@ -164,7 +164,7 @@
       "entities": [
         "Dan Shipper"
       ],
-      "createdAt": "2026-12-28T23:18:47.909Z"
+      "createdAt": "2026-12-29T00:08:54.971Z"
     },
     {
       "id": "2026-12-27-podcast-52b21e3f4c65",
@@ -189,7 +189,7 @@
         "Anthropic",
         "Google"
       ],
-      "createdAt": "2026-12-28T23:18:47.909Z"
+      "createdAt": "2026-12-29T00:08:54.971Z"
     }
   ]
 }
