@@ -1,7 +1,254 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T02:19:16.966Z",
+  "generatedAt": "2026-12-29T20:43:54.157Z",
   "snippets": [
+    {
+      "id": "2026-12-28-x-7faab0bcfac2",
+      "date": "2026-12-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on tools",
+      "takeaway": "anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decade (for the record i think some of this is overreacting but the...",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decade (for the record i think some of this is overreacting but the sentiment is what it is and some of these are def own goals as @lulumeservey has pointed out) nice list of game qualities here but i like a good collaborative game",
+      "url": "https://x.com/swyx/status/2137692204474978510",
+      "publishedAt": "2026-12-28T23:28:32.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Swyx",
+        "Anthropic"
+      ],
+      "createdAt": "2026-12-29T20:43:54.157Z"
+    },
+    {
+      "id": "2026-12-28-x-b3a2eec7837a",
+      "date": "2026-12-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on ai",
+      "takeaway": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 1 recent update. We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "publishedAt": "2026-12-28T23:03:48.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thibault Sottiaux"
+      ],
+      "createdAt": "2026-12-29T20:43:54.157Z"
+    },
+    {
+      "id": "2026-12-28-x-bb3f96581e7e",
+      "date": "2026-12-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on coding and product",
+      "takeaway": "I think the Anthropic leaders in charge of shipping this change should listen to folks like @addyosmani and @edwinarbus who have built their whole careers on being developer first.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. I think the Anthropic leaders in charge of shipping this change should listen to folks like @addyosmani and @edwinarbus who have built their whole careers on being developer first. I hope they can understand that they've lost alot of trust with devs (and not just devs on X) and should be careful shipping stuff that damages it further.",
+      "url": "https://x.com/petergyang/status/2137716606306504907",
+      "publishedAt": "2026-12-29T01:05:30.000Z",
+      "tags": [
+        "coding",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Peter Yang",
+        "Anthropic"
+      ],
+      "createdAt": "2026-12-29T20:43:54.157Z"
+    },
+    {
+      "id": "2026-12-28-x-914e8079e25f",
+      "date": "2026-12-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nan Yu",
+      "title": "Nan Yu on costs and tools",
+      "takeaway": "Soon skydive is the greatest anti-procrastination tool. whatever stupid computer-based admin you were putting off, just ask skydive to do it i like it when my dot answers my...",
+      "summary": "Nan Yu (thenanyu on X) shared 3 recent updates. Soon skydive is the greatest anti-procrastination tool. whatever stupid computer-based admin you were putting off, just ask skydive to do it i like it when my dot answers my question with \"honestly...\" and hits me with the hard truth. feels aligned",
+      "url": "https://x.com/thenanyu/status/2137715369255334260",
+      "publishedAt": "2026-12-29T01:00:35.000Z",
+      "tags": [
+        "coding",
+        "costs",
+        "tools"
+      ],
+      "entities": [
+        "Nan Yu"
+      ],
+      "createdAt": "2026-12-29T20:43:54.157Z"
+    },
+    {
+      "id": "2026-12-28-x-cee2eeef36ba",
+      "date": "2026-12-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thariq",
+      "title": "Thariq on coding",
+      "takeaway": "I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin off work or write notes when I’m done.",
+      "summary": "Thariq (trq212 on X) shared 3 recent updates. I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin off work or write notes when I’m done. japanese vibe coders are on another level this uses an iOS-compatible runtime for the browser, so you don't need to use xcode- kind of nuts",
+      "url": "https://x.com/trq212/status/2137611137617400167",
+      "publishedAt": "2026-12-28T18:06:24.000Z",
+      "tags": [
+        "coding",
+        "models"
+      ],
+      "entities": [
+        "Thariq"
+      ],
+      "createdAt": "2026-12-29T20:43:54.157Z"
+    },
+    {
+      "id": "2026-12-28-x-58c1344fa9d5",
+      "date": "2026-12-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on product",
+      "takeaway": "At least the last generation of Big Tech spied on you but gave you the product for free. This new Big Tech will spy on you AND make you pay for it.",
+      "summary": "Amjad Masad (amasad on X) shared 1 recent update. At least the last generation of Big Tech spied on you but gave you the product for free. This new Big Tech will spy on you AND make you pay for it. You’d have to have no self-respect to be okay with such a deal.",
+      "url": "https://x.com/amasad/status/2137584473013453165",
+      "publishedAt": "2026-12-28T16:20:27.000Z",
+      "tags": [
+        "product"
+      ],
+      "entities": [
+        "Amjad Masad"
+      ],
+      "createdAt": "2026-12-29T20:43:54.157Z"
+    },
+    {
+      "id": "2026-12-28-x-1bec66e1d131",
+      "date": "2026-12-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on ai",
+      "takeaway": "Show me your best ship of 2026 Auto routing that actually works 😎",
+      "summary": "Guillermo Rauch (rauchg on X) shared 2 recent updates. Show me your best ship of 2026 Auto routing that actually works 😎",
+      "url": "https://x.com/rauchg/status/2137739150040383817",
+      "publishedAt": "2026-12-29T02:35:05.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Guillermo Rauch"
+      ],
+      "createdAt": "2026-12-29T20:43:54.157Z"
+    },
+    {
+      "id": "2026-12-28-x-7e0112916882",
+      "date": "2026-12-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on agents and coding",
+      "takeaway": "Been in software for 25 years and in less than 1 year the entire thing has flipped. The entirety of creating software since the beginning was that you were constrained on how hard...",
+      "summary": "Aaron Levie (levie on X) shared 1 recent update. Been in software for 25 years and in less than 1 year the entire thing has flipped. The entirety of creating software since the beginning was that you were constrained on how hard it was to write code, so shipping could never outrun the design and planning process even if you tried your hardest. The long pole was generally always the time it took to build what you were imagining. Now it’s all inverted.",
+      "url": "https://x.com/levie/status/2137792466636152922",
+      "publishedAt": "2026-12-29T06:06:56.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Aaron Levie"
+      ],
+      "createdAt": "2026-12-29T20:43:54.157Z"
+    },
+    {
+      "id": "2026-12-28-x-35db8f3d3f1f",
+      "date": "2026-12-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on product and tools",
+      "takeaway": "Yes! Quickly redesigned it with Pomelo :) Wow @catherineee_md made this beautiful website that allows you to print out your 2026 Wrapped as a receipt It has gone viral on...",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 3 recent updates. Yes! Quickly redesigned it with Pomelo :) Wow @catherineee_md made this beautiful website that allows you to print out your 2026 Wrapped as a receipt It has gone viral on Instagram with 180k views! (made with Pomelo, link below) @catherineee_md Link:",
+      "url": "https://x.com/zarazhangrui/status/2137733242610708827",
+      "publishedAt": "2026-12-29T02:11:36.000Z",
+      "tags": [
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-29T20:43:54.157Z"
+    },
+    {
+      "id": "2026-12-28-x-8cdcb9a247f9",
+      "date": "2026-12-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on ai",
+      "takeaway": "Ranakpur 🙏",
+      "summary": "Nikunj Kothari (nikunj on X) shared 1 recent update. Ranakpur 🙏",
+      "url": "https://x.com/nikunj/status/2137720917497397300",
+      "publishedAt": "2026-12-29T01:22:38.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Nikunj Kothari"
+      ],
+      "createdAt": "2026-12-29T20:43:54.157Z"
+    },
+    {
+      "id": "2026-12-28-x-23086289920f",
+      "date": "2026-12-28",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on ai",
+      "takeaway": "my body feels this total wordcel victory this but unironically",
+      "summary": "Dan Shipper (danshipper on X) shared 3 recent updates. my body feels this total wordcel victory this but unironically",
+      "url": "https://x.com/danshipper/status/2137572478738419777",
+      "publishedAt": "2026-12-28T15:32:47.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Dan Shipper"
+      ],
+      "createdAt": "2026-12-29T20:43:54.157Z"
+    },
+    {
+      "id": "2026-12-28-podcast-ab2b654bc2d1",
+      "date": "2026-12-28",
+      "sourceType": "podcast",
+      "sourceName": "The MAD Podcast with Matt Turck",
+      "title": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)",
+      "takeaway": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI). So we think of science as an enterprise, as an aggregate enterprise across society.",
+      "summary": "So we think of science as an enterprise, as an aggregate enterprise across society. And there's startups, they're very focused on open endedness. Think about what an LLM is today, it's a model of a very old and very experienced person.",
+      "url": "https://www.youtube.com/@DataDrivenNYC/videos",
+      "publishedAt": "2026-12-17T12:30:01.000Z",
+      "tags": [
+        "coding",
+        "enterprise",
+        "models",
+        "costs",
+        "product"
+      ],
+      "entities": [
+        "The MAD Podcast with Matt Turck",
+        "OpenAI",
+        "Meta",
+        "Box"
+      ],
+      "createdAt": "2026-12-29T20:43:54.157Z"
+    },
     {
       "id": "2026-12-27-x-4ce5bcd10cf5",
       "date": "2026-12-27",
