@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-28",
-  "generatedAt": "2026-12-29T22:40:46.796Z",
+  "generatedAt": "2026-12-30T00:25:40.892Z",
   "feedGeneratedAt": "2026-12-29T06:28:18.122Z",
   "snippets": [
     {
@@ -22,7 +22,7 @@
         "Swyx",
         "Anthropic"
       ],
-      "createdAt": "2026-12-29T22:40:46.796Z"
+      "createdAt": "2026-12-30T00:25:40.892Z"
     },
     {
       "id": "2026-12-28-x-b3a2eec7837a",
@@ -42,7 +42,7 @@
       "entities": [
         "Thibault Sottiaux"
       ],
-      "createdAt": "2026-12-29T22:40:46.796Z"
+      "createdAt": "2026-12-30T00:25:40.892Z"
     },
     {
       "id": "2026-12-28-x-bb3f96581e7e",
@@ -64,7 +64,7 @@
         "Peter Yang",
         "Anthropic"
       ],
-      "createdAt": "2026-12-29T22:40:46.796Z"
+      "createdAt": "2026-12-30T00:25:40.892Z"
     },
     {
       "id": "2026-12-28-x-914e8079e25f",
@@ -85,7 +85,7 @@
       "entities": [
         "Nan Yu"
       ],
-      "createdAt": "2026-12-29T22:40:46.796Z"
+      "createdAt": "2026-12-30T00:25:40.892Z"
     },
     {
       "id": "2026-12-28-x-cee2eeef36ba",
@@ -105,7 +105,7 @@
       "entities": [
         "Thariq"
       ],
-      "createdAt": "2026-12-29T22:40:46.796Z"
+      "createdAt": "2026-12-30T00:25:40.892Z"
     },
     {
       "id": "2026-12-28-x-58c1344fa9d5",
@@ -124,7 +124,7 @@
       "entities": [
         "Amjad Masad"
       ],
-      "createdAt": "2026-12-29T22:40:46.796Z"
+      "createdAt": "2026-12-30T00:25:40.892Z"
     },
     {
       "id": "2026-12-28-x-1bec66e1d131",
@@ -143,7 +143,7 @@
       "entities": [
         "Guillermo Rauch"
       ],
-      "createdAt": "2026-12-29T22:40:46.796Z"
+      "createdAt": "2026-12-30T00:25:40.892Z"
     },
     {
       "id": "2026-12-28-x-7e0112916882",
@@ -166,7 +166,7 @@
       "entities": [
         "Aaron Levie"
       ],
-      "createdAt": "2026-12-29T22:40:46.796Z"
+      "createdAt": "2026-12-30T00:25:40.892Z"
     },
     {
       "id": "2026-12-28-x-35db8f3d3f1f",
@@ -186,7 +186,7 @@
       "entities": [
         "Zara Zhang"
       ],
-      "createdAt": "2026-12-29T22:40:46.796Z"
+      "createdAt": "2026-12-30T00:25:40.892Z"
     },
     {
       "id": "2026-12-28-x-8cdcb9a247f9",
@@ -205,7 +205,7 @@
       "entities": [
         "Nikunj Kothari"
       ],
-      "createdAt": "2026-12-29T22:40:46.796Z"
+      "createdAt": "2026-12-30T00:25:40.892Z"
     },
     {
       "id": "2026-12-28-x-23086289920f",
@@ -224,7 +224,7 @@
       "entities": [
         "Dan Shipper"
       ],
-      "createdAt": "2026-12-29T22:40:46.796Z"
+      "createdAt": "2026-12-30T00:25:40.892Z"
     },
     {
       "id": "2026-12-28-podcast-ab2b654bc2d1",
@@ -249,7 +249,7 @@
         "Meta",
         "Box"
       ],
-      "createdAt": "2026-12-29T22:40:46.796Z"
+      "createdAt": "2026-12-30T00:25:40.892Z"
     }
   ]
 }
