@@ -1,7 +1,256 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T00:25:40.892Z",
+  "generatedAt": "2026-12-30T20:11:01.202Z",
   "snippets": [
+    {
+      "id": "2026-12-29-x-f8910eedc40c",
+      "date": "2026-12-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on coding and models",
+      "takeaway": "assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to die in 2027.",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and needs to die in 2027. it's an embarrassment that Codex/ClaudeCode/etc still have it to this day* slow agi is artificial intelligence but is not artificial life CoT/looping reasoning is getting more efficient every generation, but is a dead end for use by the general population...",
+      "url": "https://x.com/swyx/status/2138042198377803999",
+      "publishedAt": "2026-12-29T22:39:17.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Swyx",
+        "Codex",
+        "Google"
+      ],
+      "createdAt": "2026-12-30T20:11:01.202Z"
+    },
+    {
+      "id": "2026-12-29-x-1a2a87c4f442",
+      "date": "2026-12-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on tools",
+      "takeaway": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. Morning. What should we improve first thing next year?",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 3 recent updates. OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should? When is a good time?",
+      "url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "publishedAt": "2026-12-30T01:37:03.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Thibault Sottiaux"
+      ],
+      "createdAt": "2026-12-30T20:11:01.202Z"
+    },
+    {
+      "id": "2026-12-29-x-3239d6f3455a",
+      "date": "2026-12-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on ai",
+      "takeaway": "Folks in Japan are very nice to my 2 girls except when they accidentally step on wooden floors without taking off their shoes then some of older folks really get freaked out.",
+      "summary": "Peter Yang (petergyang on X) shared 1 recent update. Folks in Japan are very nice to my 2 girls except when they accidentally step on wooden floors without taking off their shoes then some of older folks really get freaked out. Lesson learned.",
+      "url": "https://x.com/petergyang/status/2138035394331758634",
+      "publishedAt": "2026-12-29T22:12:15.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Peter Yang"
+      ],
+      "createdAt": "2026-12-30T20:11:01.202Z"
+    },
+    {
+      "id": "2026-12-29-x-09ff3bd06e07",
+      "date": "2026-12-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nan Yu",
+      "title": "Nan Yu on tools",
+      "takeaway": "If you can’t think of anything else to do right now, just have skydive get rid of all those old addresses and expired credit cards that Apple keeps trying to auto fill for you Now...",
+      "summary": "Nan Yu (thenanyu on X) shared 2 recent updates. If you can’t think of anything else to do right now, just have skydive get rid of all those old addresses and expired credit cards that Apple keeps trying to auto fill for you Now we can get Luka",
+      "url": "https://x.com/thenanyu/status/2138059920809632148",
+      "publishedAt": "2026-12-29T23:49:43.000Z",
+      "tags": [
+        "coding",
+        "tools"
+      ],
+      "entities": [
+        "Nan Yu"
+      ],
+      "createdAt": "2026-12-30T20:11:01.202Z"
+    },
+    {
+      "id": "2026-12-29-x-e5a96edb4320",
+      "date": "2026-12-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on ai",
+      "takeaway": "If a Riemann Hypothesis is solved and no one is around to understand it, is it still solved? AI alignment with theft and genocide. 3D slop era.",
+      "summary": "Amjad Masad (amasad on X) shared 3 recent updates. If a Riemann Hypothesis is solved and no one is around to understand it, is it still solved? AI alignment with theft and genocide. 3D slop era.",
+      "url": "https://x.com/amasad/status/2137803751914405904",
+      "publishedAt": "2026-12-29T06:51:47.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Amjad Masad"
+      ],
+      "createdAt": "2026-12-30T20:11:01.202Z"
+    },
+    {
+      "id": "2026-12-29-x-294af0c49c30",
+      "date": "2026-12-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on agents and coding",
+      "takeaway": "I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them. I think 100% of the time it’s been expert and seasoned engineers who spend every...",
+      "summary": "Guillermo Rauch (rauchg on X) shared 2 recent updates. I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them. I think 100% of the time it’s been expert and seasoned engineers who spend every day and night thinking about software. From systems engineering breakthroughs, to cybersecurity discoveries. There’s probably a carve out for games, where the artistic component shines through.",
+      "url": "https://x.com/rauchg/status/2138007487752372594",
+      "publishedAt": "2026-12-29T20:21:21.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "costs",
+        "product",
+        "research"
+      ],
+      "entities": [
+        "Guillermo Rauch"
+      ],
+      "createdAt": "2026-12-30T20:11:01.202Z"
+    },
+    {
+      "id": "2026-12-29-x-153b493edc2c",
+      "date": "2026-12-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on enterprise",
+      "takeaway": "My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud. The quote is \"We're such retards.\" We. He's including himself.",
+      "summary": "Garry Tan (garrytan on X) shared 2 recent updates. My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud. The quote is \"We're such retards.\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. I disagree that AI makes founders obsolete. I think it makes way more of them. AI will be better than us at a lot of the work of building a company. That's why there will be more founders.",
+      "url": "https://x.com/garrytan/status/2138036358736392320",
+      "publishedAt": "2026-12-29T22:16:05.000Z",
+      "tags": [
+        "enterprise",
+        "product"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2026-12-30T20:11:01.202Z"
+    },
+    {
+      "id": "2026-12-29-x-90fe8ea4b1ed",
+      "date": "2026-12-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on ai",
+      "takeaway": "France has the best marketing strategy. The amount of time people on X spend disparaging it, praising it, ridiculing it, hating it, loving it, vacationing to it, and otherwise...",
+      "summary": "Matt Turck (mattturck on X) shared 1 recent update. France has the best marketing strategy. The amount of time people on X spend disparaging it, praising it, ridiculing it, hating it, loving it, vacationing to it, and otherwise reacting to and interacting with it is wild, for a country that represents &lt;1% of the world population.",
+      "url": "https://x.com/mattturck/status/2137916819474419864",
+      "publishedAt": "2026-12-29T14:21:04.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Matt Turck"
+      ],
+      "createdAt": "2026-12-30T20:11:01.202Z"
+    },
+    {
+      "id": "2026-12-29-x-ab5a8bf08d0d",
+      "date": "2026-12-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on ai",
+      "takeaway": "A Chinese style 2027 calendar that helps you make & save money. Printable too Insane rabbit hole Link:",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 3 recent updates. A Chinese style 2027 calendar that helps you make & save money. Printable too Insane rabbit hole Link:",
+      "url": "https://x.com/zarazhangrui/status/2138022547883241856",
+      "publishedAt": "2026-12-29T21:21:12.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-30T20:11:01.202Z"
+    },
+    {
+      "id": "2026-12-29-x-2c82c8aaf2f4",
+      "date": "2026-12-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on ai",
+      "takeaway": "Impt thing to grok in this era: Taste is not a “thing”. Once it becomes a thing it is no longer taste. few",
+      "summary": "Dan Shipper (danshipper on X) shared 2 recent updates. Impt thing to grok in this era: Taste is not a “thing”. Once it becomes a thing it is no longer taste. few",
+      "url": "https://x.com/danshipper/status/2137837529751494941",
+      "publishedAt": "2026-12-29T09:06:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Dan Shipper"
+      ],
+      "createdAt": "2026-12-30T20:11:01.202Z"
+    },
+    {
+      "id": "2026-12-29-x-edc40d861bbd",
+      "date": "2026-12-29",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aditya Agarwal",
+      "title": "Aditya Agarwal on ai",
+      "takeaway": "",
+      "summary": "Aditya Agarwal (adityaag on X) shared 1 recent update. ",
+      "url": "https://x.com/adityaag/status/2137973938475147596",
+      "publishedAt": "2026-12-29T18:08:03.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Aditya Agarwal"
+      ],
+      "createdAt": "2026-12-30T20:11:01.202Z"
+    },
+    {
+      "id": "2026-12-29-podcast-1caac1653ecb",
+      "date": "2026-12-29",
+      "sourceType": "podcast",
+      "sourceName": "Latent Space",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "takeaway": "Enterprise AI is moving from chat rollout toward agentic workflows, with token budgets, rollout speed, and workflow integration becoming the practical bottlenecks.",
+      "summary": "Um, the world has been trending towards very long-running, more reasoning, multi-day, ten-thousand-agent type, uninterpretable, very inhuman behavior-type models for a long time. What the VCs in the Valley say is that voice for enterprise is the second fastest-growing use case behind coding agents for LLMs. Reasoning models, they emit a bunch of tokens to give you a good answer, and if you benchmark GPT 41 against today's models with reasoning turned off, they're a little better, but they're not much better.",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-29T21:57:06.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Latent Space",
+        "OpenAI",
+        "Anthropic",
+        "Claude",
+        "Codex",
+        "Google",
+        "Meta"
+      ],
+      "createdAt": "2026-12-30T20:11:01.202Z"
+    },
     {
       "id": "2026-12-28-x-7faab0bcfac2",
       "date": "2026-12-28",
