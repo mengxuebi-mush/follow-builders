@@ -1,7 +1,258 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T00:25:18.051Z",
+  "generatedAt": "2026-12-31T20:29:31.952Z",
   "snippets": [
+    {
+      "id": "2026-12-30-x-a01761775128",
+      "date": "2026-12-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on coding and models",
+      "takeaway": "guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??!",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you need to accumulate to have a \"100%\" confidence its written by ai*? i can't believe you guys want to believe so hard that you buy that bullshit and bully this poor man into submission over a faulty** tool.",
+      "url": "https://x.com/swyx/status/2138456364330443216",
+      "publishedAt": "2026-12-31T02:05:02.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "product",
+        "research",
+        "tools"
+      ],
+      "entities": [
+        "Swyx",
+        "Anthropic",
+        "Vercel"
+      ],
+      "createdAt": "2026-12-31T20:29:31.952Z"
+    },
+    {
+      "id": "2026-12-30-x-f56f4e6a87d1",
+      "date": "2026-12-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on coding and models",
+      "takeaway": "I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 1 recent update. I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were. We gave you 3X the usage on Astra.",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "publishedAt": "2026-12-31T04:13:28.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Thibault Sottiaux",
+        "Codex"
+      ],
+      "createdAt": "2026-12-31T20:29:31.952Z"
+    },
+    {
+      "id": "2026-12-30-x-cf1bb284a39a",
+      "date": "2026-12-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on models and product",
+      "takeaway": "I predict that the new Harry Potter on HBO will be more popular than Game of Thrones when it's all finished (and they can't screw up the ending either since it's written already).",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. I predict that the new Harry Potter on HBO will be more popular than Game of Thrones when it's all finished (and they can't screw up the ending either since it's written already). It's also great to have an HBO show that I can watch with my kids. For most normal people, I don't think intelligence is actually as important a model attribute as folks think.",
+      "url": "https://x.com/petergyang/status/2138460521330598397",
+      "publishedAt": "2026-12-31T02:21:33.000Z",
+      "tags": [
+        "models",
+        "product"
+      ],
+      "entities": [
+        "Peter Yang"
+      ],
+      "createdAt": "2026-12-31T20:29:31.952Z"
+    },
+    {
+      "id": "2026-12-30-x-8cfbf0ad13f6",
+      "date": "2026-12-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Madhu Guru",
+      "title": "Madhu Guru on research and tools",
+      "takeaway": "A leading indicator of AI's impact on healthcare might be the quality of questions patients bring to their doctors after researching their conditions with AI.",
+      "summary": "Madhu Guru (realmadhuguru on X) shared 1 recent update. A leading indicator of AI's impact on healthcare might be the quality of questions patients bring to their doctors after researching their conditions with AI. I wonder if doctors are already noticing an increase in the depth, breadth and rigor of these conversations - esp around hard to pin down health conditions.",
+      "url": "https://x.com/realmadhuguru/status/2138414517575107061",
+      "publishedAt": "2026-12-30T23:18:45.000Z",
+      "tags": [
+        "research",
+        "tools"
+      ],
+      "entities": [
+        "Madhu Guru"
+      ],
+      "createdAt": "2026-12-31T20:29:31.952Z"
+    },
+    {
+      "id": "2026-12-30-x-ef1dcfdf7c53",
+      "date": "2026-12-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on tools",
+      "takeaway": "It shouldn’t be any surprise that many working on AI are expressly misanthropic and want to destroy everything you hold dear.",
+      "summary": "Amjad Masad (amasad on X) shared 1 recent update. It shouldn’t be any surprise that many working on AI are expressly misanthropic and want to destroy everything you hold dear. This is partly why I came to the defense of Jensen Huang. Strikes me as one of the few leaders that believes that AI can and should be a tool under human control, accessible to everyone. And that AI safety is a solvable technical problem. Especially if you didn’t wake up a loser.",
+      "url": "https://x.com/amasad/status/2138187559565971732",
+      "publishedAt": "2026-12-30T08:16:54.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Amjad Masad"
+      ],
+      "createdAt": "2026-12-31T20:29:31.952Z"
+    },
+    {
+      "id": "2026-12-30-x-b50ea10e389b",
+      "date": "2026-12-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on ai",
+      "takeaway": "Vercel’s got your back 🔒 Each grain of sand is a merged PR. 2026 saw a massive acceleration. 2027 will be even faster. Updated with the latest guidance.",
+      "summary": "Guillermo Rauch (rauchg on X) shared 3 recent updates. Vercel’s got your back 🔒 Each grain of sand is a merged PR. 2026 saw a massive acceleration. 2027 will be even faster. Updated with the latest guidance. P-256/Ed25519 now officially deprecated.",
+      "url": "https://x.com/rauchg/status/2138454083388518872",
+      "publishedAt": "2026-12-31T01:55:58.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Guillermo Rauch",
+        "Vercel"
+      ],
+      "createdAt": "2026-12-31T20:29:31.952Z"
+    },
+    {
+      "id": "2026-12-30-x-c23099291c03",
+      "date": "2026-12-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on enterprise",
+      "takeaway": "It’s not immediately obvious which professions have this same type of experience, but coding is one area where it’s hard to find a lot of experts that want to go back to the way...",
+      "summary": "Aaron Levie (levie on X) shared 1 recent update. It’s not immediately obvious which professions have this same type of experience, but coding is one area where it’s hard to find a lot of experts that want to go back to the way things were. The majority of the time you spend coding is not on the glamorous parts that are about solving interesting problems, but often tedious yet necessary work that the customer eventually gets very little direct value from.",
+      "url": "https://x.com/levie/status/2138161568659677228",
+      "publishedAt": "2026-12-30T06:33:37.000Z",
+      "tags": [
+        "enterprise"
+      ],
+      "entities": [
+        "Aaron Levie"
+      ],
+      "createdAt": "2026-12-31T20:29:31.952Z"
+    },
+    {
+      "id": "2026-12-30-x-5012b7a7e44b",
+      "date": "2026-12-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on ai",
+      "takeaway": "The self-reinforcing loop of top institutions: * Ivy league schools admit the most pre-validated kids * Top VCs pick the most legible founders * Top investment banks select the...",
+      "summary": "Matt Turck (mattturck on X) shared 1 recent update. The self-reinforcing loop of top institutions: * Ivy league schools admit the most pre-validated kids * Top VCs pick the most legible founders * Top investment banks select the companies most likely to be acquired Pre-ordained success reinforces the brand Rinse & repeat",
+      "url": "https://x.com/mattturck/status/2138332816811450601",
+      "publishedAt": "2026-12-30T17:54:06.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Matt Turck"
+      ],
+      "createdAt": "2026-12-31T20:29:31.952Z"
+    },
+    {
+      "id": "2026-12-30-x-bde74db83ffd",
+      "date": "2026-12-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on product",
+      "takeaway": "Made some cute printable calendars for 2027! We redesigned 20+ people's website as a Christmas gift! All were done in just 48 hours Link:",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 3 recent updates. Made some cute printable calendars for 2027! We redesigned 20+ people's website as a Christmas gift! All were done in just 48 hours Link:",
+      "url": "https://x.com/zarazhangrui/status/2138401350375633297",
+      "publishedAt": "2026-12-30T22:26:26.000Z",
+      "tags": [
+        "product"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2026-12-31T20:29:31.952Z"
+    },
+    {
+      "id": "2026-12-30-x-d4cbb2c83bba",
+      "date": "2026-12-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on ai",
+      "takeaway": "See you next time Udaipur. Thankful to get the chance to have the four generations together 👋",
+      "summary": "Nikunj Kothari (nikunj on X) shared 1 recent update. See you next time Udaipur. Thankful to get the chance to have the four generations together 👋",
+      "url": "https://x.com/nikunj/status/2138301538154291267",
+      "publishedAt": "2026-12-30T15:49:49.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Nikunj Kothari"
+      ],
+      "createdAt": "2026-12-31T20:29:31.952Z"
+    },
+    {
+      "id": "2026-12-30-x-d58be347f4ca",
+      "date": "2026-12-30",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on agents and coding",
+      "takeaway": "One year ago, I made a bunch of predictions for 2026 in AI. We graded what I got right and what I got wrong: 0:00 Introduction 1:32 Dan's case for 2026 as the year of agent-native...",
+      "summary": "Dan Shipper (danshipper on X) shared 1 recent update. One year ago, I made a bunch of predictions for 2026 in AI. We graded what I got right and what I got wrong: 0:00 Introduction 1:32 Dan's case for 2026 as the year of agent-native software 9:22 AI subscriptions as the new phone data plan 11:24 The Cursor prediction Dan got wrong 15:49 Knowledge workers leave the terminal behind 22:33 Proof goes viral, crashes, and becomes an Every benchmark 30:09 The two-slice team:...",
+      "url": "https://x.com/danshipper/status/2138273921585774879",
+      "publishedAt": "2026-12-30T14:00:04.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "research"
+      ],
+      "entities": [
+        "Dan Shipper",
+        "Cursor"
+      ],
+      "createdAt": "2026-12-31T20:29:31.952Z"
+    },
+    {
+      "id": "2026-12-30-podcast-1caac1653ecb",
+      "date": "2026-12-30",
+      "sourceType": "podcast",
+      "sourceName": "Latent Space",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "takeaway": "Enterprise AI is moving from chat rollout toward agentic workflows, with token budgets, rollout speed, and workflow integration becoming the practical bottlenecks.",
+      "summary": "For us, our agents handle most of the billing work now. Commure was, was incubated within General Catalyst, and it was always designed to serve the largest enterprises in, in the country. So what are those modules of deep specialization that we need to build so that we can just connect them together and build a, a proper integration to fit into h-healthcare workflows?",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-30T22:38:12.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Latent Space",
+        "Anthropic",
+        "Claude",
+        "Google",
+        "Microsoft"
+      ],
+      "createdAt": "2026-12-31T20:29:31.952Z"
+    },
     {
       "id": "2026-12-29-x-f8910eedc40c",
       "date": "2026-12-29",
