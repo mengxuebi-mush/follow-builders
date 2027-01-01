@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T20:48:28.801Z",
+  "feedGeneratedAt": "2027-01-01T06:29:02.608Z",
+  "snippets": [
+    {
+      "id": "2026-12-31-x-8ed7f507acb9",
+      "date": "2026-12-31",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Swyx",
+      "title": "Swyx on ai",
+      "takeaway": "Grok 5 \"explain how a car works\" oneshot output @mntruell @amanrsanger cooked today i was randomly reminded that i vibe named my own neighborhood of san francisco and the nytimes...",
+      "summary": "Swyx (swyx on X) shared 3 recent updates. Grok 5 \"explain how a car works\" oneshot output @mntruell @amanrsanger cooked today i was randomly reminded that i vibe named my own neighborhood of san francisco and the nytimes just rolled with it and made it official without crediting me lol @mntruell @amanrsanger trash chutes (one shot). compare with",
+      "url": "https://x.com/swyx/status/2138852796338524384",
+      "publishedAt": "2027-01-01T04:20:19.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Swyx"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    },
+    {
+      "id": "2026-12-31-x-6da0e1ebd4c4",
+      "date": "2026-12-31",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Josh Woodward",
+      "title": "Josh Woodward on tools",
+      "takeaway": "Happy New Year!",
+      "summary": "Josh Woodward (joshwoodward on X) shared 1 recent update. Happy New Year!",
+      "url": "https://x.com/joshwoodward/status/2138744417746125163",
+      "publishedAt": "2026-12-31T21:09:39.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Josh Woodward"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    },
+    {
+      "id": "2026-12-31-x-1554ef2c83ce",
+      "date": "2026-12-31",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Thibault Sottiaux",
+      "title": "Thibault Sottiaux on agents and coding",
+      "takeaway": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+      "summary": "Thibault Sottiaux (thsottiaux on X) shared 3 recent updates. Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. 5pm PST On First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "publishedAt": "2027-01-01T01:10:43.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "models",
+        "product",
+        "tools"
+      ],
+      "entities": [
+        "Thibault Sottiaux",
+        "Codex"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    },
+    {
+      "id": "2026-12-31-x-5a1472556a61",
+      "date": "2026-12-31",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Peter Yang",
+      "title": "Peter Yang on coding and models",
+      "takeaway": "Spending New Year's Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all on high) to independently review my mom's CT scans, debate, and then give me a recommendation.",
+      "summary": "Peter Yang (petergyang on X) shared 3 recent updates. Spending New Year's Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all on high) to independently review my mom's CT scans, debate, and then give me a recommendation. I made some cool 3D demos too but this is where (I hope) AI can really make a difference. Happy New Year! Rather than share a self-congratulatory post, I'll just share what I'm grateful for: 1.",
+      "url": "https://x.com/petergyang/status/2138860397189124410",
+      "publishedAt": "2027-01-01T04:50:31.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "tools"
+      ],
+      "entities": [
+        "Peter Yang",
+        "Google"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    },
+    {
+      "id": "2026-12-31-x-daf9388f2b75",
+      "date": "2026-12-31",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nan Yu",
+      "title": "Nan Yu on ai",
+      "takeaway": "Homework then watch Buffy then Dawson’s Creek then talk to your friends on the phone about it for hours",
+      "summary": "Nan Yu (thenanyu on X) shared 1 recent update. Homework then watch Buffy then Dawson’s Creek then talk to your friends on the phone about it for hours",
+      "url": "https://x.com/thenanyu/status/2138523793622478983",
+      "publishedAt": "2026-12-31T06:32:58.000Z",
+      "tags": [
+        "coding"
+      ],
+      "entities": [
+        "Nan Yu"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    },
+    {
+      "id": "2026-12-31-x-36d14f9dabb0",
+      "date": "2026-12-31",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Amjad Masad",
+      "title": "Amjad Masad on costs",
+      "takeaway": "Watching a 60 Minutes segment on BYD with my 6-year-old. He got so pissed that China was winning by so much that he suggested we start bombing them.",
+      "summary": "Amjad Masad (amasad on X) shared 3 recent updates. Watching a 60 Minutes segment on BYD with my 6-year-old. He got so pissed that China was winning by so much that he suggested we start bombing them. Suddenly I understood how some of our politicians think. US open-weights FTW! Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish.",
+      "url": "https://x.com/amasad/status/2138763898761490819",
+      "publishedAt": "2026-12-31T22:27:04.000Z",
+      "tags": [
+        "costs"
+      ],
+      "entities": [
+        "Amjad Masad",
+        "Anthropic"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    },
+    {
+      "id": "2026-12-31-x-01321a3d565f",
+      "date": "2026-12-31",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Guillermo Rauch",
+      "title": "Guillermo Rauch on coding and models",
+      "takeaway": "This is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it. This feels like the thing that defines the AI race.",
+      "summary": "Guillermo Rauch (rauchg on X) shared 3 recent updates. This is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it. This feels like the thing that defines the AI race. Incredible This is the research that grounds something as simple and beautiful as that visualization. You'd have to read 10 papers, 1 book, 1 technical note, a blog post, and have in-depth WebGL / GLSL and audio programming knowledge to build it from scratch",
+      "url": "https://x.com/rauchg/status/2138769433577611699",
+      "publishedAt": "2026-12-31T22:49:04.000Z",
+      "tags": [
+        "coding",
+        "models",
+        "research"
+      ],
+      "entities": [
+        "Guillermo Rauch"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    },
+    {
+      "id": "2026-12-31-x-8daba95c0b36",
+      "date": "2026-12-31",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Alex Albert",
+      "title": "Alex Albert on ai",
+      "takeaway": "What are your predictions for AI in 2027? 2025 thread 2026 thread",
+      "summary": "Alex Albert (alexalbert__ on X) shared 3 recent updates. What are your predictions for AI in 2027? 2025 thread 2026 thread",
+      "url": "https://x.com/alexalbert__/status/2138674043381583896",
+      "publishedAt": "2026-12-31T16:30:01.000Z",
+      "tags": [
+        "research"
+      ],
+      "entities": [
+        "Alex Albert"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    },
+    {
+      "id": "2026-12-31-x-981e04ec4808",
+      "date": "2026-12-31",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Aaron Levie",
+      "title": "Aaron Levie on agents and coding",
+      "takeaway": "Here are a few thoughts on what the diffusion of enterprise AI looks like in 2027: Cybersecurity dominates: this will be the #1 topic in enterprise AI in 2027.",
+      "summary": "Aaron Levie (levie on X) shared 1 recent update. Here are a few thoughts on what the diffusion of enterprise AI looks like in 2027: Cybersecurity dominates: this will be the #1 topic in enterprise AI in 2027. The first major component is the need to protect your enterprise from all new cybersecurity attack vectors that agents are enabling.",
+      "url": "https://x.com/levie/status/2138684821333537222",
+      "publishedAt": "2026-12-31T17:12:50.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Aaron Levie"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    },
+    {
+      "id": "2026-12-31-x-889a4aa5f8ed",
+      "date": "2026-12-31",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Garry Tan",
+      "title": "Garry Tan on agents and models",
+      "takeaway": "I've cut gstack down significantly in the last month and use evals to make sure we only keep context that improves the model outcomes over bare no-skill runs If you want to use my...",
+      "summary": "Garry Tan (garrytan on X) shared 3 recent updates. I've cut gstack down significantly in the last month and use evals to make sure we only keep context that improves the model outcomes over bare no-skill runs If you want to use my default software factory, I use Capy + OpenClaw plus GStack, which you can just paste to your agent to say \"use garry's software factory\" Lmao",
+      "url": "https://x.com/garrytan/status/2138824894683271242",
+      "publishedAt": "2027-01-01T02:29:26.000Z",
+      "tags": [
+        "agents",
+        "models",
+        "product",
+        "research"
+      ],
+      "entities": [
+        "Garry Tan"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    },
+    {
+      "id": "2026-12-31-x-70951fe8ec2b",
+      "date": "2026-12-31",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Matt Turck",
+      "title": "Matt Turck on ai",
+      "takeaway": "Ivan got flak for tweeting this last holiday season, but fast forward to the 2026/27 holidays, turns out he was onto something",
+      "summary": "Matt Turck (mattturck on X) shared 1 recent update. Ivan got flak for tweeting this last holiday season, but fast forward to the 2026/27 holidays, turns out he was onto something",
+      "url": "https://x.com/mattturck/status/2138712457728172170",
+      "publishedAt": "2026-12-31T19:02:39.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Matt Turck"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    },
+    {
+      "id": "2026-12-31-x-feac38038cee",
+      "date": "2026-12-31",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Zara Zhang",
+      "title": "Zara Zhang on ai",
+      "takeaway": "One of the best use cases for Muse 👌 Taste is a skill that can be cultivated through practice Great list",
+      "summary": "Zara Zhang (zarazhangrui on X) shared 3 recent updates. One of the best use cases for Muse 👌 Taste is a skill that can be cultivated through practice Great list",
+      "url": "https://x.com/zarazhangrui/status/2138751899969245523",
+      "publishedAt": "2026-12-31T21:39:23.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Zara Zhang"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    },
+    {
+      "id": "2026-12-31-x-8b288da791fa",
+      "date": "2026-12-31",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Nikunj Kothari",
+      "title": "Nikunj Kothari on tools",
+      "takeaway": "May your ambitions fly high in 2027. Happy New Year 🪁 Heading to Dubai, after a decade, for the weekend on the way back to SF.. First time with kids (5/2).",
+      "summary": "Nikunj Kothari (nikunj on X) shared 2 recent updates. May your ambitions fly high in 2027. Happy New Year 🪁 Heading to Dubai, after a decade, for the weekend on the way back to SF.. First time with kids (5/2). Any recommendations on must do things? Or places to eat?",
+      "url": "https://x.com/nikunj/status/2138624397745553880",
+      "publishedAt": "2026-12-31T13:12:44.000Z",
+      "tags": [
+        "tools"
+      ],
+      "entities": [
+        "Nikunj Kothari"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    },
+    {
+      "id": "2026-12-31-x-d81d429f99f8",
+      "date": "2026-12-31",
+      "sourceType": "x",
+      "sourceName": "X",
+      "authorName": "Dan Shipper",
+      "title": "Dan Shipper on ai",
+      "takeaway": "recording my 2027 AI predictions pod today with @NataliaZarina what do you want to hear about?",
+      "summary": "Dan Shipper (danshipper on X) shared 1 recent update. recording my 2027 AI predictions pod today with @NataliaZarina what do you want to hear about?",
+      "url": "https://x.com/danshipper/status/2138706645165203738",
+      "publishedAt": "2026-12-31T18:39:34.000Z",
+      "tags": [
+        "ai"
+      ],
+      "entities": [
+        "Dan Shipper"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    },
+    {
+      "id": "2026-12-31-podcast-1caac1653ecb",
+      "date": "2026-12-31",
+      "sourceType": "podcast",
+      "sourceName": "Latent Space",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "takeaway": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review). I, I know the every detail of, like, H100s versus A100s versus whatever, and that...",
+      "summary": "I, I know the every detail of, like, H100s versus A100s versus whatever, and that translates to me building better AI applications, or that translates to me building better agents. Um, that is pretty much something that we ended up referring to again and again, most recently with the Atlassian CEO, Mike Cannon-Brookes, where we talked about how we don't wanna turn off the dart factory, and I think that is something that a lot of people have come to, uh, that people have c- gone through the token maxing, the...",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "publishedAt": "2026-12-31T21:37:40.000Z",
+      "tags": [
+        "agents",
+        "coding",
+        "enterprise",
+        "models",
+        "costs"
+      ],
+      "entities": [
+        "Latent Space",
+        "OpenAI",
+        "Anthropic",
+        "Claude",
+        "Cursor",
+        "Google",
+        "Meta",
+        "Supabase"
+      ],
+      "createdAt": "2027-01-01T20:48:28.801Z"
+    }
+  ]
+}
